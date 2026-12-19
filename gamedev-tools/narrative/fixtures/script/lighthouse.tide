@@ -1,0 +1,79 @@
+// The Bellstone Light: prologue of "The Saltglass Reach" (original setting).
+// Wren Halloway, apprentice lighthouse keeper of Brinehollow, must relight
+// the Bellstone Light before the storm-smuggler Corvan wrecks another ship.
+
+var trust = 0 in 0..3
+var has_jar = false
+var storm = 2 in 0..3
+
+== harbor
+> Rain needles the quay of Brinehollow. Up on the cliff, the Bellstone Light is dark.
+@Wren: The lamp is out again. Third night running. #harbor_dark
+@Ibbet: Lamps go out when someone wants them out, girl. #harbor_ibbet
+* [Ask Ibbet what she means] -> ibbet ~ trust += 1
+* [Run to Tessaly's cottage] -> cottage
+* [Climb the cliff path alone] -> cliff
+
+== ibbet
+@Ibbet: Corvan's been buying storm jars. Empty ones. #ibbet_jars
+@Wren: Nobody buys empty jars. #ibbet_wren
+* [Borrow her spare jar] -> cottage ~ has_jar = true
+* [Thank her and leave] -> cottage
+
+== cottage
+@Tessaly: You smell of brine and bad ideas. #cottage_greet
+? trust >= 1 and has_jar -> cottage_ready
+@Tessaly: Go up if you must, but take nothing you can't carry back. #cottage_warn
+* [Climb the cliff] -> cliff
+* [Stay and mend nets till dawn] -> dawn
+
+== cottage_ready
+@Tessaly: Ibbet's jar. Clever. A storm fits in a jar if it's tired enough. #cottage_jar
+~ trust += 1
+-> cliff
+
+== cliff
+> The wind grows teeth on the cliff path.
+~ storm += 1
+@Corvan: Little keeper. The sea pays better than the light ever did. #cliff_corvan
+* [Light the lamp by hand] -> lamp
+* [Bottle the storm] {has_jar} -> bottle
+* [Bargain with Corvan] {trust < 2} -> bargain
+* [Retreat] -> dawn
+
+== lamp
+? storm >= 3 -> lamp_fail
+@Wren: Burn, you stubborn thing! #lamp_burn
+-> ending_light
+
+== lamp_fail
+> The flame gutters out in the gale.
+@Corvan: You see? The sea always wins. #lamp_fail_corvan
+-> ending_dark
+
+== bottle
+@Wren: Into the jar with you. #bottle_wren
+~ storm -= 2
+-> lamp
+
+== bargain
+@Corvan: Leave the lamp dark one more night, and your harbor gets its share. #bargain_offer
+* [Accept] -> ending_smuggler
+* [Refuse] -> lamp
+
+== dawn
+> Dawn comes grey. Two hulls lie broken on the Teeth.
+-> ending_dark
+
+== ending_light
+> The Bellstone Light blazes across the Reach.
+@Tessaly: Keeper Halloway. It suits you. #end_light
+-> END
+
+== ending_dark
+@Wren: I should have been faster. #end_dark
+-> END
+
+== ending_smuggler
+@Ibbet: Welcome to the trade, keeper. #end_smuggler
+-> END

@@ -1,0 +1,15 @@
+# Cache manifest for the texture/material cook step.
+name = "cook-materials"
+root = "../project"
+inputs = ["materials/**/*.json", "textures/*.png"]
+exclude = ["textures/unused_*"]
+normalize_eol = true
+
+[tools]
+texconv = "2.3.1"
+matcook = "0.9.0"
+
+[settings]
+format = "bc7"
+quality = 90
+mips = true

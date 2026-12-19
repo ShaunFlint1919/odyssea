@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "slot": "Old build save",
+  "player": { "name": "Wren Halloway", "level": 6, "xp": 450, "gold": 99 },
+  "flags": { "met_ibbet": false, "corvan_seen": true },
+  "inventory": [
+    { "item": "lantern_oil_v1", "qty": 3 },
+    { "item": "storm_jar", "qty": 9 },
+    { "item": "brass_key", "qty": 0 }
+  ],
+  "quests": {
+    "q_dark_lamp": "done",
+    "q_empty_jars": "active",
+    "q_tidewright": "done",
+    "q_old_tutorial": "done",
+    "q_gull_cloak": "finished"
+  }
+}

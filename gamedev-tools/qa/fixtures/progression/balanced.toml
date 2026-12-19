@@ -1,0 +1,68 @@
+# Progression rules for a generic action-RPG-ish loop (genre agnostic).
+max_level = 20
+level_xp_base = 120
+level_xp_growth = 1.12
+horizon_minutes = 480
+
+[[action]]
+name = "defeat_enemy"
+xp = 12
+
+[[action]]
+name = "complete_quest"
+xp = 80
+
+[[action]]
+name = "craft"
+xp = 6
+requires_unlock = "workbench"
+
+[[action]]
+name = "fish"
+xp = 4
+requires_unlock = "fishing_rod"
+
+[[unlock]]
+name = "workbench"
+at_level = 3
+
+[[unlock]]
+name = "fishing_rod"
+by_achievement = "handy"
+
+[[unlock]]
+name = "mount"
+at_level = 10
+
+[[achievement]]
+name = "first_steps"
+counters = { defeat_enemy = 1 }
+target_p50_minutes = 5
+
+[[achievement]]
+name = "handy"
+counters = { craft = 10 }
+target_p50_minutes = 90
+
+[[achievement]]
+name = "angler"
+counters = { fish = 25 }
+requires_achievements = ["handy"]
+
+[[achievement]]
+name = "rider"
+requires_unlocks = ["mount"]
+target_p50_minutes = 300
+
+[[achievement]]
+name = "veteran"
+min_level = 15
+counters = { complete_quest = 20 }
+
+[[player_model]]
+name = "casual"
+rates = { defeat_enemy = 0.8, complete_quest = 0.05, craft = 0.15, fish = 0.3 }
+
+[[player_model]]
+name = "grinder"
+rates = { defeat_enemy = 2.5, complete_quest = 0.1, craft = 0.4, fish = 0.2 }

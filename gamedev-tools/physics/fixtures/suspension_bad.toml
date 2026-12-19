@@ -1,0 +1,16 @@
+# bouncy rear and a race spring that is unstable at 30 Hz physics
+game_dt = 0.033333
+
+[[corner]]
+name = "rear_bouncy"
+mass = 300.0
+frequency = 1.2
+damping_ratio = 0.08
+max_overshoot = 20.0
+max_settle = 1.5
+
+[[corner]]
+name = "race_stiff"
+mass = 50.0
+frequency = 12.0
+damping_ratio = 0.7

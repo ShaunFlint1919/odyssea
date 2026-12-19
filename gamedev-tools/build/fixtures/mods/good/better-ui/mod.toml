@@ -1,0 +1,10 @@
+id = "better-ui"
+name = "Better UI"
+version = "2.1.0"
+game_version = "^1.4"
+entry = "ui/layout.json"
+files = ["ui/layout.json"]
+conflicts = ["old-ui"]
+
+[dependencies]
+core-lib = "^1.2"

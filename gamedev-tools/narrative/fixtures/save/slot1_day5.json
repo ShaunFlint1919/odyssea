@@ -1,0 +1,21 @@
+{
+  "version": 3,
+  "slot": "Wren - Day 5",
+  "player": { "name": "Wren Halloway", "level": 5, "xp": 760, "gold": 18 },
+  "flags": { "met_ibbet": true, "borrowed_jar": true, "corvan_seen": true },
+  "inventory": [
+    { "item": "brass_key", "qty": 1 },
+    { "item": "storm_jar", "qty": 3 },
+    { "item": "saltglass_shard", "qty": 4 },
+    { "item": "tide_charm", "qty": 1 },
+    { "item": "kelp_rope", "qty": 2 }
+  ],
+  "quests": {
+    "q_dark_lamp": "done",
+    "q_empty_jars": "done",
+    "q_bottle_storm": "done",
+    "q_ibbets_debt": "done",
+    "q_gull_cloak": "available",
+    "q_tidewright": "active"
+  }
+}

@@ -1,0 +1,43 @@
+# Deliberately broken quest database.
+
+[curve]
+kind = "exponential"
+base = 100.0
+growth = 1.3
+max_level = 20
+
+[[quest]]
+id = "q_dark_lamp"
+level = 1
+xp = 120
+
+[[quest]]
+id = "q_lost_bell"
+level = 2
+xp = 90
+requires = ["q_sunken_chapel"]
+
+[[quest]]
+id = "q_sunken_chapel"
+level = 2
+xp = 90
+requires = ["q_lost_bell"]
+
+[[quest]]
+id = "q_ghost_ship"
+level = 3
+xp = 100
+requires = ["q_tutorial_removed"]
+
+[[quest]]
+id = "q_after_ghost"
+level = 3
+xp = 100
+requires = ["q_ghost_ship"]
+
+[[quest]]
+id = "q_leviathan"
+level = 15
+xp = 5000
+requires = ["q_dark_lamp"]
+rewards = ["leviathan_scale"]

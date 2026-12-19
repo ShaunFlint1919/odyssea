@@ -1,0 +1,58 @@
+# Save schema migrations: v1 -> v2 -> v3.
+version_field = "version"
+target_version = 3
+
+[[migration]]
+from = 1
+to = 2
+note = "player block restructure"
+op = [
+  { op = "rename", from = "player.hp", to = "player.health" },
+  { op = "move", from = "gold", to = "inventory.gold" },
+  { op = "move", from = "items", to = "inventory.items" },
+  { op = "default", path = "settings.difficulty", value = "normal" },
+]
+
+[[migration]]
+from = 2
+to = 3
+note = "health in tenths, numeric difficulty, drop debug flags"
+op = [
+  { op = "transform", path = "player.health", func = "scale", arg = 10 },
+  { op = "transform", path = "settings.difficulty", func = "map", arg = { easy = 0, normal = 1, hard = 2 } },
+  { op = "transform", path = "player.name", func = "to_string" },
+  { op = "delete", path = "debug" },
+  { op = "default", path = "settings.subtitles", value = true },
+]
+
+[schema]
+forbidden = ["debug", "player.hp", "gold"]
+
+[[schema.field]]
+path = "player.name"
+type = "string"
+
+[[schema.field]]
+path = "player.health"
+type = "integer"
+min = 0
+max = 1000
+
+[[schema.field]]
+path = "inventory.gold"
+type = "integer"
+min = 0
+
+[[schema.field]]
+path = "inventory.items"
+type = "array"
+required = false
+
+[[schema.field]]
+path = "settings.difficulty"
+type = "integer"
+allowed = [0, 1, 2]
+
+[[schema.field]]
+path = "settings.subtitles"
+type = "bool"

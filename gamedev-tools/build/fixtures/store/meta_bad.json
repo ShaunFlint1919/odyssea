@@ -1,0 +1,29 @@
+{
+  "title": { "en": "Odyssey of Lights: The Extended Director's Cut Anniversary Edition", "fr": "L'Odyssee des Lumieres" },
+  "short_description": { "en": "TODO write pitch", "fr": "A faire", "de": "Kurz" },
+  "description": { "en": "Long text.", "fr": "Texte.", "de": "Text." },
+  "icons": ["icons/store_256.png", "icons/not_a_png.png"],
+  "achievements": [
+    {
+      "id": "first_light",
+      "name": { "en": "First Light", "fr": "Premiere lumiere", "de": "Erstes Licht" },
+      "description": { "en": "Light a lantern.", "fr": "Allumez une lanterne.", "de": "Entzuende eine Laterne." },
+      "points": 600,
+      "icon": "icons/ach_32.png"
+    },
+    {
+      "id": "first_light",
+      "name": { "en": "Duplicate", "fr": "Doublon", "de": "Duplikat" },
+      "description": { "en": "Oops.", "fr": "Oups.", "de": "Hoppla." },
+      "points": 600,
+      "icon": "icons/ach_64.png"
+    },
+    {
+      "id": "Secret-Boss",
+      "name": { "en": "Secret Boss", "fr": "Boss secret", "de": "Geheimer Boss" },
+      "description": { "en": "Defeat the hidden boss.", "fr": "Battez le boss cache.", "de": "Besiege den Boss." },
+      "hidden": true,
+      "icon": "icons/ach_64.png"
+    }
+  ]
+}

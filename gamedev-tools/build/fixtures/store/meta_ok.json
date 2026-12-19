@@ -1,0 +1,32 @@
+{
+  "title": { "en": "Odyssey of Lights", "fr": "L'Odyssee des Lumieres", "de": "Odyssee der Lichter" },
+  "short_description": {
+    "en": "Guide a lantern through a living forest.",
+    "fr": "Guidez une lanterne a travers une foret vivante.",
+    "de": "Fuehre eine Laterne durch einen lebendigen Wald."
+  },
+  "description": {
+    "en": "A calm exploration game about light, shadow and the creatures in between.",
+    "fr": "Un jeu d'exploration calme sur la lumiere, l'ombre et les creatures entre les deux.",
+    "de": "Ein ruhiges Erkundungsspiel ueber Licht, Schatten und die Wesen dazwischen."
+  },
+  "icons": ["icons/store_256.png", "icons/store_64.png"],
+  "achievements": [
+    {
+      "id": "first_light",
+      "name": { "en": "First Light", "fr": "Premiere lumiere", "de": "Erstes Licht" },
+      "description": { "en": "Light your first lantern.", "fr": "Allumez votre premiere lanterne.", "de": "Entzuende deine erste Laterne." },
+      "points": 10,
+      "icon": "icons/ach_64.png"
+    },
+    {
+      "id": "the_last_shadow",
+      "name": { "en": "The Last Shadow", "fr": "La derniere ombre", "de": "Der letzte Schatten" },
+      "description": { "en": "Defeat the Shadow King.", "fr": "Battez le Roi des Ombres.", "de": "Besiege den Schattenkoenig." },
+      "hidden": true,
+      "hidden_description": { "en": "A secret achievement.", "fr": "Un succes secret.", "de": "Ein geheimer Erfolg." },
+      "points": 90,
+      "icon": "icons/ach_64.png"
+    }
+  ]
+}

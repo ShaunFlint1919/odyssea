@@ -1,0 +1,9 @@
+id = "map-pack"
+name = "Extra Maps"
+version = "0.4.2"
+game_version = "~1.5"
+files = ["maps/canyon.map.json"]
+
+[dependencies]
+core-lib = ">=1.0.0"
+better-ui = "^2.0"

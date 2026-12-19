@@ -1,0 +1,21 @@
+# Per-store metadata rules (illustrative limits).
+[store.pc-store]
+title_max = 60
+short_description_max = 200
+description_max = 2000
+required_locales = ["en", "fr", "de"]
+icon_sizes = ["256x256", "64x64"]
+achievement_icon_size = "64x64"
+max_achievements = 100
+
+[store.console-store]
+title_max = 40
+short_description_max = 120
+description_max = 1500
+required_locales = ["en", "fr", "de"]
+icon_sizes = ["256x256"]
+achievement_icon_size = "64x64"
+max_achievements = 50
+points_cap = 1000
+require_points = true
+achievement_name_max = 44

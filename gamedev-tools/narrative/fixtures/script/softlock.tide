@@ -1,0 +1,23 @@
+// Compiles, but the explorer finds a softlock: spend all the oil searching
+// the drawer without taking the key and the lamp-room door can never open.
+var key = false
+var oil = 0 in 0..2
+
+== gate
+@Wren: The lamp-room door. Locked, of course. #gate_locked
+* [Search the drawer] -> drawer
+* [Try the door] -> door
+
+== drawer
+~ oil += 1
+> Oil-soaked rags, a gull feather, a brass key.
+* [Take the brass key] {oil >= 2} -> door ~ key = true
+* [Back to the door] -> door
+
+== door
+* [Unlock] {key} -> lit
+* [Search the drawer again] {oil < 2} -> drawer
+
+== lit
+@Wren: Light, at last. #lit_wren
+-> END

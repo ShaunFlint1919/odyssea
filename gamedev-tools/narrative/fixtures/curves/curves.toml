@@ -1,0 +1,30 @@
+# Progression curves for the Saltglass Reach.
+
+[model]
+# (level, XP earned per hour of play) — interpolated between points.
+xp_per_hour = [[1, 400], [5, 900], [10, 2000], [20, 6000]]
+
+[[curve]]
+name = "keeper_xp"
+kind = "exponential"
+base = 100.0
+growth = 1.3
+levels = 20
+xp = true
+max_delta_ratio = 1.4
+max_total_hours = 40
+
+[[curve]]
+name = "wren_hp"
+kind = "polynomial"
+coeffs = [60.0, 12.0, 0.5]
+levels = 20
+max_delta_ratio = 1.5
+
+[[curve]]
+name = "lamp_radius"
+kind = "piecewise"
+points = [[1, 4], [10, 12], [20, 18]]
+levels = 20
+round = false
+max_delta_ratio = 1.8

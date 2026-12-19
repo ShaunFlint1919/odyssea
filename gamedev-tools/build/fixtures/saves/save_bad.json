@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "player": { "name": "Cy", "health": 250 },
+  "inventory": { "gold": -5 },
+  "settings": { "difficulty": "nightmare" }
+}

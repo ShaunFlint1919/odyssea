@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "player": { "name": "Ari", "hp": 85 },
+  "gold": 1200,
+  "items": ["sword", "lantern"],
+  "debug": { "godmode": false }
+}

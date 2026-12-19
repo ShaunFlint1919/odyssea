@@ -1,0 +1,9 @@
+id = "evil-mod"
+name = "Totally Safe Mod"
+version = "1.0"
+game_version = ">=1.0.0"
+entry = "../../game/data/boot.lua"
+files = ["bin/payload.exe", "/etc/passwd"]
+
+[dependencies]
+ghost-lib = "^1.0"

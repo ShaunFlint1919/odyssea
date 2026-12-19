@@ -1,0 +1,28 @@
+# Fails: missing ESRB, invalid PEGI, missing 64x64 icon, oversized save,
+# missing French system string, no suspend/resume, slow boot (warning).
+title = "Odyssey of Lights"
+publisher = "Example Studio"
+locales = ["en", "fr"]
+
+[rating]
+pegi = 13
+
+[[icons]]
+path = "icons/icon_256.png"
+
+[save]
+max_slot_bytes = 2097152
+slots = [ { name = "auto", bytes = 2097152 }, { name = "m1", bytes = 2097152 }, { name = "m2", bytes = 2097152 } ]
+
+[strings.en]
+SAVE_IN_PROGRESS = "Saving..."
+SAVE_FAILED = "Save failed."
+CONTROLLER_DISCONNECTED = "Controller disconnected."
+
+[strings.fr]
+SAVE_IN_PROGRESS = "Sauvegarde..."
+SAVE_FAILED = ""
+
+[lifecycle]
+suspend_resume = false
+boot_seconds = 35

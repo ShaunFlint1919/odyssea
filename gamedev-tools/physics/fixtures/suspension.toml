@@ -1,0 +1,17 @@
+game_dt = 0.016666667
+
+[[corner]]
+name = "front"
+mass = 350.0
+frequency = 1.6
+damping_ratio = 0.35
+max_overshoot = 35.0
+max_settle = 1.5
+
+[[corner]]
+name = "rear"
+mass = 300.0
+frequency = 1.8
+damping_ratio = 0.4
+max_overshoot = 30.0
+max_settle = 1.5

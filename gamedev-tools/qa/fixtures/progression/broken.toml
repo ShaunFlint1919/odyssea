@@ -1,0 +1,49 @@
+# Contains design bugs: a level cap below an achievement, a circular
+# prerequisite, an item gated behind an unreachable achievement, and an
+# overly optimistic time target.
+max_level = 10
+level_xp_base = 100
+level_xp_growth = 1.25
+horizon_minutes = 240
+
+[[action]]
+name = "defeat_enemy"
+xp = 10
+
+[[action]]
+name = "dive"
+xp = 15
+requires_unlock = "scuba_gear"
+
+[[unlock]]
+name = "scuba_gear"
+by_achievement = "deep_diver"
+
+[[achievement]]
+name = "first_steps"
+counters = { defeat_enemy = 1 }
+
+[[achievement]]
+name = "legend"
+min_level = 50
+
+[[achievement]]
+name = "deep_diver"
+counters = { dive = 5 }
+
+[[achievement]]
+name = "chicken"
+requires_achievements = ["egg"]
+
+[[achievement]]
+name = "egg"
+requires_achievements = ["chicken"]
+
+[[achievement]]
+name = "slayer"
+counters = { defeat_enemy = 500 }
+target_p50_minutes = 60
+
+[[player_model]]
+name = "casual"
+rates = { defeat_enemy = 1.0, dive = 0.5 }

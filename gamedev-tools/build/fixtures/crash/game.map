@@ -1,0 +1,12 @@
+# Linker map (simplified): address size symbol [object]
+image odyssey.exe base 0x140000000
+0x140001000 0x0400 main main.obj
+0x140001400 0x0200 Game::Tick(float) game.obj
+0x140001600 0x0300 World::Update(float) world.obj
+0x140001900 0x0180 Physics::Step(World&) physics.obj
+0x140001a80 0x0100 Physics::SolveContacts() physics.obj
+0x140001b80 0x0200 Renderer::Submit(DrawList const&) render.obj
+0x140001d80 0x0080 Texture::Upload(Image const&) render.obj
+0x140001e00 0x0100 Crash::Report() crash.obj
+0x140001f00 0x0040 abort libc.lib
+0x140002000 0x0300 Audio::Mix(float*, int) audio.obj

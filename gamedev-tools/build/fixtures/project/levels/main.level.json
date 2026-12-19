@@ -1,0 +1,7 @@
+{
+  "name": "main",
+  "entities": [
+    { "mesh": "meshes/rock.obj", "material": "materials/rock.mat.json" }
+  ],
+  "next": { "level": "./forest.level.json" }
+}

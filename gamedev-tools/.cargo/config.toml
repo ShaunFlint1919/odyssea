@@ -14,7 +14,7 @@ opt-level = 2
 opt-level = 3
 lto = "fat"
 codegen-units = 1
-panic = "abort"
+panic = "unwind"   # net-fuzz-proto and similar tools catch panics deliberately
 debug = false
 strip = "symbols"
 

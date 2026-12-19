@@ -1,0 +1,6 @@
+{
+  "version": 2,
+  "player": { "name": "Bo", "health": 40 },
+  "inventory": { "gold": 30 },
+  "settings": { "difficulty": "hard" }
+}

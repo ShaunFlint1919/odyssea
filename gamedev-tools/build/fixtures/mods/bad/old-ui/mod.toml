@@ -1,0 +1,4 @@
+id = "old-ui"
+version = "1.0.0"
+game_version = ">=1.0.0, <1.5.0"
+entry = "ui/layout.json"

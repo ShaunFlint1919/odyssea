@@ -1,0 +1,23 @@
+# Deliberately broken curves.
+
+[model]
+xp_per_hour = [[1, 200], [20, 400]]
+
+[[curve]]
+name = "spiky_xp"
+kind = "piecewise"
+points = [[1, 0], [5, 800], [6, 780], [7, 4000], [12, 5000]]
+levels = 12
+xp = true
+max_delta_ratio = 2.0
+max_total_hours = 10
+
+[[curve]]
+name = "grindwall"
+kind = "exponential"
+base = 50.0
+growth = 2.4
+levels = 15
+xp = true
+max_delta_ratio = 2.0
+max_total_hours = 100

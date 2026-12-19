@@ -1,0 +1,6 @@
+id = "needs-new-core"
+version = "0.1.0"
+game_version = "*"
+
+[dependencies]
+core-lib = "^2.0"

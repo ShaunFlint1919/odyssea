@@ -1,0 +1,18 @@
+# Battle-royale density on a mobile cap: must fail (down cap + MTU fragmentation)
+[[scenario]]
+name = "br-mobile"
+platform = "mobile"
+tick_rate = 30
+players = 100
+visible_entities = 120
+input_rate = 30
+input_bytes = 10
+input_redundancy = 4
+ipv6 = true
+server_cap_mbps = 20
+fields = [
+  { name = "position", bits = 54, change_rate = 0.9 },
+  { name = "rotation", bits = 16, change_rate = 0.7 },
+  { name = "velocity", bits = 30, change_rate = 0.6 },
+  { name = "equipment", bits = 24, change_rate = 0.05 },
+]

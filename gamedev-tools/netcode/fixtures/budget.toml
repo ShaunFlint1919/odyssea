@@ -1,0 +1,33 @@
+[[scenario]]
+name = "arena-shooter-pc"
+platform = "pc"
+tick_rate = 60
+snapshot_rate = 30
+players = 12
+visible_entities = 24
+input_rate = 60
+input_bytes = 8
+input_redundancy = 3
+server_cap_mbps = 50
+fields = [
+  { name = "position", bits = 54, change_rate = 0.9 },
+  { name = "rotation", bits = 16, change_rate = 0.7 },
+  { name = "velocity", bits = 30, change_rate = 0.6 },
+  { name = "anim", bits = 12, change_rate = 0.2 },
+  { name = "health", bits = 8, change_rate = 0.05 },
+]
+
+[[scenario]]
+name = "coop-mobile"
+platform = "mobile"
+tick_rate = 20
+players = 4
+visible_entities = 40
+input_rate = 20
+input_bytes = 6
+input_redundancy = 2
+fields = [
+  { name = "position", bits = 40, change_rate = 0.7 },
+  { name = "rotation", bits = 8, change_rate = 0.5 },
+  { name = "state", bits = 6, change_rate = 0.1 },
+]

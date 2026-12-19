@@ -1,0 +1,8 @@
+# Crash reports from a newer build: addresses no longer match game.map
+=== CRASH live-9 ===
+reason: EXCEPTION_ACCESS_VIOLATION
+load_base: 0x7ff6a0000000
+#0 0x7ff6a0009f10
+#1 0x7ff6a000ae20
+#2 0x7ff6a0001ab4
+#3 0x7ff6a000c920

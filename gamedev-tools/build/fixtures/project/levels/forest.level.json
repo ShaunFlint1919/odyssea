@@ -1,0 +1,5 @@
+{
+  "name": "forest",
+  "script": "scripts/forest.txt",
+  "entities": [ { "mesh": "meshes/rock.obj", "material": "materials/rock.mat.json" } ]
+}

@@ -1,0 +1,12 @@
+# len_field refers to a later field: schema error (exit 2)
+name = "broken"
+max_size = 64
+
+[[fields]]
+name = "body"
+kind = "bytes"
+len_field = "body_len"
+
+[[fields]]
+name = "body_len"
+kind = "u8"

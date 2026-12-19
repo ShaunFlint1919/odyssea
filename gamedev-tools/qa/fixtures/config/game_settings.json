@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "player": { "name": "Player One", "fov": 90, "sensitivity": 1.25, "invert_y": false },
+  "graphics": { "resolution": [1920, 1080], "vsync": true, "quality": "high", "max_fps": 144 },
+  "audio": { "master": 0.8, "music": 0.6, "sfx": 1.0, "device": "default" },
+  "keybinds": { "jump": "Space", "interact": "E", "menu": "Escape" },
+  "difficulty_curve": [1.0, 1.2, 1.5, 2.0],
+  "telemetry": null
+}

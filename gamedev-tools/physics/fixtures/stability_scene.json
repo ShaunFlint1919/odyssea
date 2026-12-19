@@ -1,0 +1,14 @@
+{
+  "solver": {"dt": 0.016666667, "velocity_iterations": 8, "position_iterations": 3, "substeps": 1},
+  "bodies": [
+    {"name": "ground", "size": [50, 1, 50], "static": true},
+    {"name": "crate1", "mass": 20, "size": [1, 1, 1], "position": [0, 1, 0]},
+    {"name": "crate2", "mass": 20, "size": [1, 1, 1], "position": [0, 2, 0]},
+    {"name": "crate3", "mass": 10, "size": [1, 1, 1], "position": [0, 3, 0]},
+    {"name": "door",   "mass": 25, "size": [1, 2, 0.08], "position": [4, 1, 0]},
+    {"name": "frame",  "mass": 50, "size": [1.2, 2.2, 0.2], "position": [4, 1.1, 0]},
+    {"name": "ball",   "mass": 0.5, "size": [0.25, 0.25, 0.25], "position": [2, 4, 0], "velocity": [3, 0, 0]}
+  ],
+  "joints": [{"a": "door", "b": "frame"}],
+  "stacks": [["ground", "crate1", "crate2", "crate3"]]
+}

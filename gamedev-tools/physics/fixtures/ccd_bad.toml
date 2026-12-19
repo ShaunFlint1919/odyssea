@@ -1,0 +1,21 @@
+# a grenade and an arrow without CCD against thin geometry: fails
+timestep = 0.033333
+substeps = 1
+
+[[mover]]
+name = "arrow"
+speed = 70.0
+radius = 0.01
+
+[[mover]]
+name = "grenade"
+speed = 25.0
+radius = 0.05
+
+[[collider]]
+name = "glass"
+thickness = 0.01
+
+[[collider]]
+name = "door"
+thickness = 0.05

@@ -1,0 +1,3 @@
+# forest ambience script
+#include ./common.txt
+play res://audio/forest.ogg loop

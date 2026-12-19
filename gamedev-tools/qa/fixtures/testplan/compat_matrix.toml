@@ -1,0 +1,36 @@
+# Release compatibility matrix. Pairwise coverage of every parameter pair.
+[parameters]
+platform = ["windows", "macos", "linux", "switch", "ps5"]
+renderer = ["dx12", "vulkan", "metal", "nvn", "gnm"]
+language = ["en", "fr", "de", "ja", "ar"]
+display = ["1080p", "1440p", "4k", "handheld"]
+input = ["kbm", "gamepad", "touch"]
+save_state = ["fresh", "legacy_v1", "cloud_conflict"]
+
+[[exclude]]
+platform = "macos"
+renderer = ["dx12", "vulkan", "nvn", "gnm"]
+
+[[exclude]]
+platform = ["windows", "linux"]
+renderer = ["metal", "nvn", "gnm"]
+
+[[exclude]]
+platform = "switch"
+renderer = ["dx12", "metal", "gnm", "vulkan"]
+
+[[exclude]]
+platform = "ps5"
+renderer = ["dx12", "metal", "nvn", "vulkan"]
+
+[[exclude]]
+platform = ["windows", "macos", "linux", "ps5"]
+display = "handheld"
+
+[[exclude]]
+platform = ["switch", "ps5"]
+input = ["kbm", "touch"]
+
+[[exclude]]
+platform = "switch"
+display = ["1440p", "4k"]

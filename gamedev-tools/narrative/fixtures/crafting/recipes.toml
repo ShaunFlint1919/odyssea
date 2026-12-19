@@ -1,0 +1,69 @@
+# Crafting graph for the Saltglass Reach.
+
+[[resource]]
+id = "saltglass_sand"
+cost = 1.0
+
+[[resource]]
+id = "kelp"
+cost = 0.5
+
+[[resource]]
+id = "brass_scrap"
+cost = 3.0
+
+[[resource]]
+id = "whale_oil"
+cost = 4.0
+
+[[resource]]
+id = "gull_feather"
+cost = 0.8
+
+[[recipe]]
+id = "melt_saltglass"
+output = "saltglass_pane"
+inputs = { saltglass_sand = 3 }
+station = "kiln"
+
+[[recipe]]
+id = "cut_fittings"
+output = "brass_fitting"
+qty = 2
+inputs = { brass_scrap = 2 }
+station = "workbench"
+
+[[recipe]]
+id = "blow_storm_jar"
+output = "storm_jar"
+inputs = { saltglass_pane = 2, brass_fitting = 1 }
+station = "kiln"
+
+[[recipe]]
+id = "twist_rope"
+output = "kelp_rope"
+inputs = { kelp = 4 }
+
+[[recipe]]
+id = "braid_wick"
+output = "lamp_wick"
+qty = 3
+inputs = { kelp = 1, whale_oil = 1 }
+
+[[recipe]]
+id = "assemble_lantern"
+output = "keeper_lantern"
+inputs = { saltglass_pane = 4, brass_fitting = 2, lamp_wick = 1 }
+station = "workbench"
+
+[[recipe]]
+id = "salvage_lantern"
+output = "keeper_lantern"
+inputs = { brass_scrap = 12, saltglass_sand = 15 }
+station = "workbench"
+
+[[recipe]]
+id = "sew_cloak"
+output = "gull_feather_cloak"
+inputs = { gull_feather = 10, kelp_rope = 2 }
+station = "loom"

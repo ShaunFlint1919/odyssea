@@ -1,0 +1,61 @@
+# same schema, budget far too tight -> must fail
+tick_rate = 30
+entities = 64
+ticks = 600
+budget_kbps = 40
+packet_header_bytes = 8
+
+[[fields]]
+name = "pos_x"
+kind = "float"
+min = -2048
+max = 2048
+precision = 0.02
+drift = 0.0005
+change_prob = 0.5
+
+[[fields]]
+name = "pos_y"
+kind = "float"
+min = -2048
+max = 2048
+precision = 0.02
+drift = 0.0005
+change_prob = 0.5
+
+[[fields]]
+name = "pos_z"
+kind = "float"
+min = -64
+max = 256
+precision = 0.02
+drift = 0.0005
+change_prob = 0.1
+
+[[fields]]
+name = "yaw"
+kind = "float"
+min = 0
+max = 360
+precision = 0.5
+drift = 0.01
+change_prob = 0.4
+
+[[fields]]
+name = "health"
+kind = "int"
+min = 0
+max = 200
+change_prob = 0.01
+
+[[fields]]
+name = "anim_state"
+kind = "int"
+min = 0
+max = 31
+change_prob = 0.05
+
+[[fields]]
+name = "crouching"
+kind = "bool"
+change_prob = 0.02

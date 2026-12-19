@@ -1,0 +1,34 @@
+# Deliberately broken crafting graph.
+
+[[resource]]
+id = "saltglass_sand"
+cost = 1.0
+
+[[resource]]
+id = "coral_dust"
+cost = 2.0
+
+[[recipe]]
+id = "melt_saltglass"
+output = "saltglass_pane"
+inputs = { saltglass_sand = 3 }
+
+[[recipe]]
+id = "temper_glass"
+output = "tempered_glass"
+inputs = { storm_glass = 1 }
+
+[[recipe]]
+id = "charge_glass"
+output = "storm_glass"
+inputs = { tempered_glass = 1, saltglass_pane = 1 }
+
+[[recipe]]
+id = "forge_moon_lens"
+output = "moon_lens"
+inputs = { moonsilver = 2, saltglass_pane = 1 }
+
+[[recipe]]
+id = "endless_jar"
+output = "storm_jar"
+inputs = { storm_jar = 1 }

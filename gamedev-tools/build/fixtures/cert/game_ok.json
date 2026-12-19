@@ -1,0 +1,16 @@
+{
+  "title": "Odyssey of Lights",
+  "publisher": "Example Studio",
+  "rating": { "pegi": 12, "esrb": "T" },
+  "icons": [ { "path": "icons/icon_256.png" }, { "path": "icons/icon_64.png" } ],
+  "save": {
+    "max_slot_bytes": 524288,
+    "slots": [ { "name": "auto", "bytes": 524288 }, { "name": "manual1", "bytes": 524288 } ]
+  },
+  "locales": ["en", "fr"],
+  "strings": {
+    "en": { "SAVE_IN_PROGRESS": "Saving...", "SAVE_FAILED": "Save failed.", "CONTROLLER_DISCONNECTED": "Controller disconnected." },
+    "fr": { "SAVE_IN_PROGRESS": "Sauvegarde...", "SAVE_FAILED": "Echec de la sauvegarde.", "CONTROLLER_DISCONNECTED": "Manette deconnectee." }
+  },
+  "lifecycle": { "suspend_resume": true, "boot_seconds": 12 }
+}

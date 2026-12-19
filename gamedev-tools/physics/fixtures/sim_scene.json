@@ -1,0 +1,15 @@
+{
+  "gravity": [0, -9.81],
+  "dt": 0.016666666666666666,
+  "iterations": 10,
+  "bodies": [
+    {"name": "ground", "shape": {"type": "box", "half": [10, 0.5]}, "pos": [0, -0.5]},
+    {"name": "wallL",  "shape": {"type": "box", "half": [0.5, 5]},  "pos": [-6, 5]},
+    {"name": "wallR",  "shape": {"type": "box", "half": [0.5, 5]},  "pos": [6, 5]},
+    {"name": "ball1",  "shape": {"type": "circle", "radius": 0.5}, "pos": [-2, 4], "vel": [3, 0], "mass": 1, "restitution": 0.4, "friction": 0.6},
+    {"name": "ball2",  "shape": {"type": "circle", "radius": 0.3}, "pos": [1, 6], "vel": [-1, 2], "mass": 0.5, "restitution": 0.6},
+    {"name": "crate1", "shape": {"type": "box", "half": [0.5, 0.5]}, "pos": [2, 0.5], "mass": 4},
+    {"name": "crate2", "shape": {"type": "box", "half": [0.4, 0.4]}, "pos": [2.1, 2.0], "mass": 2},
+    {"name": "pebble", "shape": {"type": "circle", "radius": 0.15}, "pos": [-4, 2], "vel": [6, 4], "angular_velocity": 3, "mass": 0.1, "restitution": 0.3}
+  ]
+}

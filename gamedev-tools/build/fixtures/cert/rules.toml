@@ -1,0 +1,66 @@
+# Generic platform certification checklist (illustrative, not any real platform's).
+platform = "generic-console"
+
+[[rule]]
+id = "META-001"
+description = "Title metadata and age ratings present"
+kind = "required_fields"
+fields = ["title", "publisher", "rating.pegi", "rating.esrb"]
+
+[[rule]]
+id = "META-002"
+description = "Title fits the system menu"
+kind = "max_length"
+field = "title"
+max = 40
+
+[[rule]]
+id = "RATE-001"
+description = "PEGI rating is a valid category"
+kind = "one_of"
+field = "rating.pegi"
+values = [3, 7, 12, 16, 18]
+
+[[rule]]
+id = "ICON-001"
+description = "Required system icons"
+kind = "icon_sizes"
+field = "icons"
+sizes = ["256x256", "64x64"]
+
+[[rule]]
+id = "SAVE-001"
+description = "Save data per slot within quota"
+kind = "max_value"
+field = "save.max_slot_bytes"
+max = 1048576
+
+[[rule]]
+id = "SAVE-002"
+description = "Total save quota"
+kind = "sum_max"
+field = "save.slots"
+item_field = "bytes"
+max = 4194304
+
+[[rule]]
+id = "SYS-001"
+description = "Required localized system strings"
+kind = "required_strings"
+field = "strings"
+locales_field = "locales"
+keys = ["SAVE_IN_PROGRESS", "SAVE_FAILED", "CONTROLLER_DISCONNECTED"]
+
+[[rule]]
+id = "LIFE-001"
+description = "Suspend/resume handled"
+kind = "bool_true"
+field = "lifecycle.suspend_resume"
+
+[[rule]]
+id = "LIFE-002"
+description = "Boot time within budget (seconds)"
+kind = "max_value"
+severity = "warning"
+field = "lifecycle.boot_seconds"
+max = 20

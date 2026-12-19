@@ -1,0 +1,118 @@
+# Item database for the Saltglass Reach.
+
+[rarity.common]
+stat_min = 0
+stat_max = 5
+budget = 8
+price_min = 1
+price_max = 60
+
+[rarity.rare]
+stat_min = 2
+stat_max = 12
+budget = 20
+price_min = 40
+price_max = 400
+
+[rarity.relic]
+stat_min = 5
+stat_max = 25
+budget = 45
+price_min = 300
+price_max = 3000
+
+[[item]]
+id = "storm_jar"
+name = "Storm Jar"
+rarity = "common"
+kind = "tool"
+stats = { capacity = 3 }
+buy = 25
+sell = 8
+icon = "icons/storm_jar.png"
+loc_key = "item.storm_jar.name"
+max_stack = 5
+
+[[item]]
+id = "saltglass_shard"
+name = "Saltglass Shard"
+rarity = "common"
+kind = "material"
+buy = 4
+sell = 1
+icon = "icons/saltglass_shard.png"
+loc_key = "item.saltglass_shard.name"
+max_stack = 99
+
+[[item]]
+id = "kelp_rope"
+name = "Kelp Rope"
+rarity = "common"
+kind = "tool"
+stats = { grip = 2 }
+buy = 12
+sell = 4
+icon = "icons/kelp_rope.png"
+loc_key = "item.kelp_rope.name"
+max_stack = 10
+
+[[item]]
+id = "brass_key"
+name = "Lamp-Room Key"
+rarity = "common"
+kind = "key"
+buy = 0
+sell = 0
+quest_item = true
+icon = "icons/brass_key.png"
+loc_key = "item.brass_key.name"
+max_stack = 1
+
+[[item]]
+id = "tide_charm"
+name = "Tide Charm"
+rarity = "rare"
+kind = "trinket"
+stats = { warding = 6, luck = 4 }
+buy = 180
+sell = 60
+icon = "icons/tide_charm.png"
+loc_key = "item.tide_charm.name"
+
+[[item]]
+id = "gull_feather_cloak"
+name = "Gull-Feather Cloak"
+rarity = "rare"
+kind = "armor"
+stats = { armor = 8, evasion = 5 }
+buy = 240
+sell = 80
+icon = "icons/gull_feather_cloak.png"
+loc_key = "item.gull_feather_cloak.name"
+
+[[item]]
+id = "keeper_lantern"
+name = "Keeper's Lantern"
+rarity = "relic"
+kind = "weapon"
+stats = { light = 20, warding = 15 }
+buy = 1200
+sell = 400
+icon = "icons/keeper_lantern.png"
+loc_key = "item.keeper_lantern.name"
+
+[[item]]
+id = "corvan_compass"
+name = "Corvan's Compass"
+rarity = "relic"
+kind = "trinket"
+stats = { navigation = 18, luck = 10 }
+buy = 900
+sell = 300
+icon = "icons/corvan_compass.png"
+loc_key = "item.corvan_compass.name"
+
+[[set]]
+id = "keepers_regalia"
+items = ["keeper_lantern", "gull_feather_cloak", "tide_charm"]
+bonus = { warding = 10 }

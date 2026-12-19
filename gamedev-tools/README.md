@@ -50,7 +50,7 @@ All workspaces share one target directory (`.cargo/config.toml`), so dependencie
 
 ```bash
 cd gamedev-tools/<field>
-cargo build --release              # fat LTO, codegen-units=1, panic=abort
+cargo build --release              # fat LTO, codegen-units=1
 scripts/smoke.sh                   # every tool, pass + fail cases
 cargo run --release --bin <tool> -- --help
 

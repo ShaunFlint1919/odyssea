@@ -1,0 +1,27 @@
+# Valid encoding can reach 2+4+3+2000+5 bytes: exceeds the 1200-byte MTU budget -> must fail
+name = "chunk_upload"
+max_size = 1200
+
+[[fields]]
+name = "magic"
+kind = "u16"
+expect = 4660
+
+[[fields]]
+name = "offset"
+kind = "u32"
+
+[[fields]]
+name = "len"
+kind = "varint"
+max = 2000
+
+[[fields]]
+name = "data"
+kind = "bytes"
+len_field = "len"
+
+[[fields]]
+name = "crc"
+kind = "bytes"
+len = 5

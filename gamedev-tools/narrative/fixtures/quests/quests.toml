@@ -1,0 +1,66 @@
+# Quest chain for the Saltglass Reach prologue.
+
+[curve]
+kind = "exponential"
+base = 100.0
+growth = 1.3
+max_level = 20
+
+[[quest]]
+id = "q_dark_lamp"
+name = "The Dark Lamp"
+level = 1
+xp = 120
+rewards = ["brass_key"]
+main = true
+
+[[quest]]
+id = "q_empty_jars"
+name = "Empty Jars"
+level = 1
+xp = 80
+requires = ["q_dark_lamp"]
+rewards = ["storm_jar"]
+main = true
+
+[[quest]]
+id = "q_ibbets_debt"
+name = "Ibbet's Debt"
+level = 2
+xp = 150
+requires = ["q_empty_jars"]
+rewards = ["kelp_rope"]
+
+[[quest]]
+id = "q_bottle_storm"
+name = "Bottle the Storm"
+level = 2
+xp = 250
+requires = ["q_empty_jars"]
+rewards = ["storm_jar", "tide_charm"]
+main = true
+
+[[quest]]
+id = "q_gull_cloak"
+name = "Feathers for the Widow"
+level = 2
+xp = 100
+rewards = ["gull_feather_cloak"]
+
+[[quest]]
+id = "q_tidewright"
+name = "The Tidewright's Bargain"
+level = 4
+xp = 400
+requires = ["q_bottle_storm", "q_ibbets_debt"]
+rewards = ["corvan_compass"]
+main = true
+
+[[quest]]
+id = "q_relight_reach"
+name = "Relight the Reach"
+level = 5
+xp = 600
+requires = ["q_tidewright"]
+rewards = ["keeper_lantern"]
+main = true

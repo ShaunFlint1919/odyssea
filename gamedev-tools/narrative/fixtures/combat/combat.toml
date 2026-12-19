@@ -1,0 +1,76 @@
+# Combat balance for the Saltglass Reach.
+
+[formula]
+armor_k = 100.0
+variance = 0.1
+min_hit = 0.05
+
+[[unit]]
+id = "wren"
+hp = 120.0
+atk = 22.0
+armor = 20.0
+speed = 14.0
+crit_chance = 0.1
+crit_mult = 1.8
+evasion = 0.10
+
+[[unit]]
+id = "ibbet"
+hp = 150.0
+atk = 28.0
+armor = 35.0
+speed = 11.0
+crit_chance = 0.05
+
+[[unit]]
+id = "tessaly"
+hp = 90.0
+atk = 12.0
+damage_type = "light"
+speed = 9.0
+heal = 30.0
+
+[[unit]]
+id = "drowned_sailor"
+hp = 80.0
+atk = 18.0
+armor = 10.0
+speed = 8.0
+
+[[unit]]
+id = "brine_wisp"
+hp = 45.0
+atk = 20.0
+damage_type = "frost"
+speed = 16.0
+evasion = 0.25
+resist = { frost = 0.8, light = -0.5 }
+
+[[unit]]
+id = "corvan"
+hp = 520.0
+atk = 30.0
+armor = 60.0
+speed = 12.0
+damage_type = "storm"
+crit_chance = 0.15
+crit_mult = 2.0
+resist = { light = 0.3 }
+
+[[encounter]]
+name = "quay_ambush"
+party = ["wren", "ibbet", "tessaly"]
+enemies = ["drowned_sailor", "drowned_sailor", "brine_wisp"]
+trials = 2000
+seed = 7
+target_winrate = [0.85, 1.0]
+
+[[encounter]]
+name = "tidewright_duel"
+party = ["wren", "ibbet", "tessaly"]
+enemies = ["corvan", "brine_wisp"]
+trials = 2000
+seed = 11
+max_rounds = 40
+target_winrate = [0.55, 0.90]

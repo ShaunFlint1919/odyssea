@@ -1,0 +1,14 @@
+{
+  "bodies": [
+    {"name": "torso", "mass": 40, "inertia": [0.5, 0.5, 2.0]},
+    {"name": "hand",  "mass": 0.3},
+    {"name": "arm",   "mass": 2,  "shape": {"type": "capsule", "radius": 0.04, "length": 0.3}},
+    {"name": "orphan", "mass": 1, "shape": {"type": "sphere", "radius": 0.1}}
+  ],
+  "joints": [
+    {"name": "shoulder", "parent": "torso", "child": "arm", "type": "cone", "swing": [200, 30]},
+    {"name": "wrist", "parent": "arm", "child": "hand", "type": "hinge", "limit": [60, -60]},
+    {"name": "weird", "parent": "hand", "child": "arm", "type": "slider"}
+  ],
+  "ignore_collisions": [["torso", "leg"]]
+}

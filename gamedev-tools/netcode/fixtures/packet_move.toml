@@ -1,0 +1,36 @@
+name = "player_move"
+max_size = 256
+
+[[fields]]
+name = "magic"
+kind = "u16"
+expect = 48879
+
+[[fields]]
+name = "version"
+kind = "u8"
+max = 3
+
+[[fields]]
+name = "seq"
+kind = "u32"
+
+[[fields]]
+name = "input_count"
+kind = "varint"
+max = 64
+
+[[fields]]
+name = "inputs"
+kind = "bytes"
+len_field = "input_count"
+
+[[fields]]
+name = "player_tag"
+kind = "str"
+max = 24
+
+[[fields]]
+name = "crc"
+kind = "bytes"
+len = 4

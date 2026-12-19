@@ -1,0 +1,35 @@
+# Deliberately broken item database.
+
+[rarity.common]
+stat_min = 0
+stat_max = 5
+budget = 8
+
+[[item]]
+id = "storm_jar"
+rarity = "common"
+stats = { capacity = 9 }
+buy = 25
+sell = 30
+icon = "icons/storm_jar.png"
+loc_key = "item.storm_jar.name"
+
+[[item]]
+id = "storm_jar"
+rarity = "common"
+buy = 5
+sell = 1
+icon = "icons/storm_jar2.png"
+loc_key = "item.storm_jar.name"
+
+[[item]]
+id = "Brass Key"
+rarity = "legendary"
+quest_item = true
+buy = 0
+sell = 5
+loc_key = "item.brass_key.untranslated"
+
+[[set]]
+id = "drowned_set"
+items = ["storm_jar", "drowned_crown"]

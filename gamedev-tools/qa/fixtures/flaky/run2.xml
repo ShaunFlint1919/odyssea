@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- nightly run 2 -->
+<testsuites name="nightly-2">
+  <testsuite name="core.Math" tests="2">
+    <testcase classname="core.Math" name="vec_normalize" time="0.22"/>
+    <testcase classname="core.Math" name="quat_slerp" time="0.22"/>
+  </testsuite>
+  <testsuite name="game.Inventory" tests="2">
+    <testcase classname="game.Inventory" name="stack_merge" time="0.22"/>
+    <testcase classname="game.Inventory" name="drop_item" time="1.5">
+      <failure message="expected &lt;ok&gt; got &quot;err&quot;"><![CDATA[assert at line 42: left != right]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="net.Lobby" tests="2">
+    <testcase classname="net.Lobby" name="join_timeout" time="0.22"/>
+    <testcase classname="net.Lobby" name="host_migration" time="0.22"/>
+  </testsuite>
+  <testsuite name="render.Shaders" tests="1">
+    <testcase classname="render.Shaders" name="compile_all" time="0.22"/>
+  </testsuite>
+  <testsuite name="save.Slots" tests="1">
+    <testcase classname="save.Slots" name="corrupt_recovery" time="1.5">
+      <failure message="expected &lt;ok&gt; got &quot;err&quot;"><![CDATA[assert at line 42: left != right]]></failure>
+    </testcase>
+  </testsuite>
+  <testsuite name="ui.Menu" tests="1">
+    <testcase classname="ui.Menu" name="localized_strings"><skipped message="needs locale pack"/></testcase>
+  </testsuite>
+  <testsuite name="audio.Mixer" tests="1">
+    <testcase classname="audio.Mixer" name="voice_steal" time="0.22"/>
+  </testsuite>
+</testsuites>

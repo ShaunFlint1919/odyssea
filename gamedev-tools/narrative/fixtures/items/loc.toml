@@ -1,0 +1,16 @@
+[item.storm_jar]
+name = "Storm Jar"
+[item.saltglass_shard]
+name = "Saltglass Shard"
+[item.kelp_rope]
+name = "Kelp Rope"
+[item.brass_key]
+name = "Lamp-Room Key"
+[item.tide_charm]
+name = "Tide Charm"
+[item.gull_feather_cloak]
+name = "Gull-Feather Cloak"
+[item.keeper_lantern]
+name = "Keeper's Lantern"
+[item.corvan_compass]
+name = "Corvan's Compass"

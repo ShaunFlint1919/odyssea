@@ -1,0 +1,57 @@
+# Lore glossary for the Saltglass Reach.
+era = "AT"   # "After the Tide" calendar
+
+[[term]]
+canonical = "Brinehollow"
+forbidden = ["Brine Hollow", "Brinehallow", "brinehollow"]
+
+[[term]]
+canonical = "Bellstone Light"
+forbidden = ["Bell Stone Light", "Bellstone Lighthouse"]
+
+[[term]]
+canonical = "Saltglass Reach"
+forbidden = ["Salt Glass Reach", "Saltglass Reaches"]
+
+[[character]]
+name = "Wren Halloway"
+aliases = ["Wren"]
+born = 1004
+forbidden = ["Wren Holloway"]
+
+[[character]]
+name = "Tessaly Vane"
+aliases = ["Tessaly"]
+born = 951
+died = 1031
+
+[[character]]
+name = "Ibbet Moor"
+aliases = ["Ibbet"]
+
+[[character]]
+name = "Corvan"
+forbidden = ["Corven"]
+
+[[event]]
+id = "founding"
+name = "Founding of the Reach"
+year = 902
+
+[[event]]
+id = "first_light"
+name = "First Lighting of the Bellstone"
+year = 940
+after = ["founding"]
+
+[[event]]
+id = "drowning"
+name = "Drowning of the Lamps"
+year = 1019
+after = ["first_light"]
+
+[[event]]
+id = "kelp_accord"
+name = "Kelp Accord"
+year = 1022
+after = ["drowning"]

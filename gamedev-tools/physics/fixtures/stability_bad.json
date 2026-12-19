@@ -1,0 +1,17 @@
+{
+  "solver": {"dt": 0.04, "velocity_iterations": 2, "position_iterations": 0, "substeps": 1},
+  "bodies": [
+    {"name": "ground", "size": [50, 1, 50], "static": true},
+    {"name": "coin",   "mass": 0.005, "size": [0.02, 0.0008, 0.02]},
+    {"name": "truck",  "mass": 8000, "size": [2.5, 3, 8], "position": [120000, 0, 0]},
+    {"name": "trailer","mass": 40, "size": [2.5, 3, 6], "position": [120000, 0, 9]},
+    {"name": "rocket", "mass": 2, "size": [0.2, 0.2, 1.5], "velocity": [0, 0, 300]},
+    {"name": "b1", "mass": 1, "size": [1, 1, 1]},
+    {"name": "b2", "mass": 1, "size": [1, 1, 1]},
+    {"name": "b3", "mass": 1, "size": [1, 1, 1]},
+    {"name": "b4", "mass": 1, "size": [1, 1, 1]},
+    {"name": "b5", "mass": 80, "size": [1, 1, 1]}
+  ],
+  "joints": [{"a": "truck", "b": "trailer"}, {"a": "truck", "b": "ghost"}],
+  "stacks": [["ground", "b1", "b2", "b3", "b4", "b5"]]
+}

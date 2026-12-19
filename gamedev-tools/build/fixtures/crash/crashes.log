@@ -1,0 +1,32 @@
+# Raw crash reports collected from QA (process loaded at random bases)
+=== CRASH qa-101 ===
+reason: EXCEPTION_ACCESS_VIOLATION
+load_base: 0x7ff6a0000000
+#0 0x7ff6a0001f10
+#1 0x7ff6a0001e20
+#2 0x7ff6a0001ab4
+#3 0x7ff6a0001920
+#4 0x7ff6a0001640
+#5 0x7ff6a0001410
+#6 0x7ff6a0001010
+=== CRASH qa-102 ===
+reason: EXCEPTION_ACCESS_VIOLATION
+load_base: 0x7ff712340000
+#0 0x7ff712341e08
+#1 0x7ff712341a90
+#2 0x7ff7123419f0
+#3 0x7ff712341700
+#4 0x7ff712341500
+=== CRASH qa-103 ===
+reason: EXCEPTION_INT_DIVIDE_BY_ZERO
+load_base: 0x7ff650000000
+#0 0x7ff650002044
+#1 0x7ff650001450
+#2 0x7ff650001100
+=== CRASH qa-104 ===
+reason: EXCEPTION_ACCESS_VIOLATION
+load_base: 0x7ff6b0000000
+#0 0x7ff6b0001d90
+#1 0x7ff6b0001b90
+#2 0x7ff6b0001420
+#3 0x7ff6b0001020

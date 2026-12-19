@@ -1,0 +1,53 @@
+commit 9f1c2a7d0b6e4d1f8a2b3c4d5e6f708192a3b4c5
+Author: Dana <dana@example.com>
+Date:   2026-12-15
+
+    feat(inventory)!: grid-based inventory with sorting
+
+    Replaces the list inventory with a grid.
+
+    BREAKING CHANGE: inventory save block moved under `inventory.items`
+    Player-Note: The inventory is now a sortable grid.
+    Tags: player
+
+commit 1b2c3d4e5f60718293a4b5c6d7e8f90112233445
+Author: Lee <lee@example.com>
+Date:   2026-12-14
+
+    fix(audio): crackling when alt-tabbing [player]
+
+commit 2c3d4e5f60718293a4b5c6d7e8f9011223344556
+Author: Lee <lee@example.com>
+Date:   2026-12-13
+
+    perf(render): batch static meshes per material
+
+    Player-Note: Smoother frame rate in large forest areas.
+
+commit 3d4e5f60718293a4b5c6d7e8f901122334455667
+Author: Sam <sam@example.com>
+Date:   2026-12-12
+
+    feat(net): lobby browser filters
+
+    Tags: player, multiplayer
+
+commit 4e5f60718293a4b5c6d7e8f90112233445566778
+Author: Sam <sam@example.com>
+Date:   2026-12-11
+
+    chore(ci): cache cooked assets between jobs
+
+    Tags: internal
+
+commit 5f60718293a4b5c6d7e8f9011223344556677889
+Author: Dana <dana@example.com>
+Date:   2026-12-10
+
+    Merge branch 'feature/inventory'
+
+commit 60718293a4b5c6d7e8f901122334455667788990
+Author: Kim <kim@example.com>
+Date:   2026-12-09
+
+    docs: document save migration rules

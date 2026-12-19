@@ -1,0 +1,20 @@
+// Deliberately broken: every compiler check should fire.
+var courage = 0
+var courage = 1
+
+== quay
+@Wren: Where is everyone? #quay_where
+* [Follow the gulls] -> gull_rock
+* [Check the tide] {tide > 3} -> quay
+* Shout for help -> quay
+
+== cellar
+@Tessaly: Nobody ever comes down here. #cellar
+-> quay
+
+== quay
+@Wren: Again? #quay_again
+
+== stairs
+~ lamp_oil += 1
+@Wren: Up we go. #quay_where

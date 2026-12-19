@@ -1,0 +1,80 @@
+[
+ {
+  "id": "physics-100",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:847",
+   "game::physics::step at src/physics/mod.rs:23",
+   "game::world::tick",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "render-101",
+  "message": "access violation reading 0x0000000000000010",
+  "stack": [
+   "game.exe!Renderer::DrawMesh+0xea0",
+   "game.exe!Renderer::DrawScene+0xa4d",
+   "game.exe!Engine::Frame+0x11f",
+   "game.exe!WinMain+0x22f",
+   "KERNEL32!BaseThreadInitThunk+0x14",
+   "ntdll!RtlUserThreadStart+0x21"
+  ]
+ },
+ {
+  "id": "audio-102",
+  "message": "SIGSEGV in mixer thread",
+  "stack": [
+   "#0 0x0510f3018e40 in audio::Mixer::mix_voice(Voice*) at mixer.cpp:220",
+   "#1 0x0fe1e0f39e52 in audio::Mixer::render(float*, int) at mixer.cpp:287",
+   "#2 0x0b3ba1aa036e in audio::Thread::run() at thread.cpp:634",
+   "#4 0x08f514d09501 in __libc_start_main"
+  ]
+ },
+ {
+  "id": "physics-103",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:182",
+   "game::physics::step at src/physics/mod.rs:410",
+   "game::world::tick",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "net-200",
+  "message": "desync detected",
+  "stack": [
+   "game::net::rollback::resimulate at src/net/rollback.rs:25",
+   "game::net::session::poll at src/net/session.rs:745",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "net-201",
+  "message": "desync detected",
+  "stack": [
+   "game::net::rollback::resimulate at src/net/rollback.rs:202",
+   "game::net::session::poll at src/net/session.rs:375",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "net-202",
+  "message": "desync detected",
+  "stack": [
+   "game::net::rollback::resimulate at src/net/rollback.rs:813",
+   "game::net::session::poll at src/net/session.rs:836",
+   "game::main_loop",
+   "main"
+  ]
+ }
+]

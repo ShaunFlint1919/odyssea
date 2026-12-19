@@ -1,0 +1,18 @@
+{
+  "version": 3,
+  "slot": "Wren - Day 3",
+  "player": { "name": "Wren Halloway", "level": 3, "xp": 320, "gold": 41 },
+  "flags": { "met_ibbet": true, "borrowed_jar": true, "corvan_seen": false },
+  "inventory": [
+    { "item": "brass_key", "qty": 1 },
+    { "item": "storm_jar", "qty": 1 },
+    { "item": "saltglass_shard", "qty": 12 }
+  ],
+  "quests": {
+    "q_dark_lamp": "done",
+    "q_empty_jars": "done",
+    "q_bottle_storm": "active",
+    "q_ibbets_debt": "available",
+    "q_gull_cloak": "available"
+  }
+}

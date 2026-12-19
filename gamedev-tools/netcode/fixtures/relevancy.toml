@@ -1,0 +1,11 @@
+world_size = 2000.0
+entities = 300
+clients = 16
+ticks = 600
+tick_rate = 20.0
+view_radius = 300.0
+cell_size = 300.0
+budget_per_tick = 8
+bytes_per_update = 14
+speed = 4.0
+max_starvation_ticks = 30

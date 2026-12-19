@@ -1,0 +1,52 @@
+# Voice-over manifest for the Bellstone Light prologue.
+languages = { en = 1.0, fr = 0.6 }
+words_per_minute = 140
+session_minutes = 180
+retake_factor = 1.6
+max_words_per_line = 16
+
+[[recorded]]
+lang = "en"
+ids = ["harbor_dark", "harbor_ibbet", "ibbet_jars", "ibbet_wren", "cottage_greet", "cottage_warn",
+       "cottage_jar", "cliff_corvan", "lamp_burn", "lamp_fail_corvan", "bottle_wren", "bargain_offer",
+       "end_light", "end_dark", "end_smuggler", "gate_locked", "lit_wren"]
+
+[[recorded]]
+lang = "fr"
+ids = ["harbor_dark", "harbor_ibbet", "ibbet_jars", "ibbet_wren", "cottage_greet", "cottage_warn",
+       "cliff_corvan", "lamp_burn", "end_light", "end_dark", "end_smuggler", "harbor_dark_v0"]
+
+[barks]
+contexts = ["combat_start", "hurt", "victory"]
+characters = ["Wren", "Ibbet"]
+min_per_context = 2
+
+[[bark]]
+character = "Wren"
+context = "combat_start"
+lines = ["Lamps up!", "Stay behind the light!"]
+
+[[bark]]
+character = "Wren"
+context = "hurt"
+lines = ["Salt and stars, that stings!", "Not yet!"]
+
+[[bark]]
+character = "Wren"
+context = "victory"
+lines = ["The light holds.", "Back to the tower."]
+
+[[bark]]
+character = "Ibbet"
+context = "combat_start"
+lines = ["Blades out, gulls!", "Let's earn our grog."]
+
+[[bark]]
+character = "Ibbet"
+context = "hurt"
+lines = ["Is that all?", "I've had worse from a lobster."]
+
+[[bark]]
+character = "Ibbet"
+context = "victory"
+lines = ["Pay day.", "Sink 'em all."]

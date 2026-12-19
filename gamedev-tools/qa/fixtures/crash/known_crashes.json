@@ -1,0 +1,177 @@
+[
+ {
+  "id": "physics-1",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:306",
+   "game::physics::step at src/physics/mod.rs:542",
+   "game::world::tick",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "save-14",
+  "message": "unwrap on Err: io error",
+  "stack": [
+   "  0: std::backtrace::Backtrace::capture",
+   "  1: game::save::write_slot::hcf1c152eace631cb",
+   "  2: game::save::autosave::h5f3a9da8f084a43d",
+   "  4: game::main::he77f3fbfefaa0591"
+  ]
+ },
+ {
+  "id": "audio-12",
+  "message": "SIGSEGV in mixer thread",
+  "stack": [
+   "#0 0x05392638fb22 in audio::Mixer::mix_voice(Voice*) at mixer.cpp:190",
+   "#1 0x0f948ab78912 in audio::Mixer::render(float*, int) at mixer.cpp:356",
+   "#2 0x0a5e016c84e1 in audio::Thread::run() at thread.cpp:737",
+   "#3 0x0c947c8bb3da in start_thread",
+   "#4 0x085413600c40 in __libc_start_main"
+  ]
+ },
+ {
+  "id": "physics-6",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:257",
+   "game::physics::step at src/physics/mod.rs:441",
+   "game::world::tick",
+   "main"
+  ]
+ },
+ {
+  "id": "render-10",
+  "message": "access violation reading 0x0000000000000010",
+  "stack": [
+   "game.exe!Renderer::DrawMesh+0x993",
+   "game.exe!Renderer::DrawScene+0x9ca",
+   "game.exe!Engine::Frame+0xc58",
+   "game.exe!WinMain+0xd77",
+   "KERNEL32!BaseThreadInitThunk+0x14",
+   "ntdll!RtlUserThreadStart+0x21"
+  ]
+ },
+ {
+  "id": "save-15",
+  "message": "unwrap on Err: io error",
+  "stack": [
+   "  0: std::backtrace::Backtrace::capture",
+   "  1: game::save::write_slot::hc12980f3f30b5d73",
+   "  2: game::save::autosave::hd019eefdcea7f1c5",
+   "  3: game::ui::pause_menu::on_quit::h7ec81eaafcae7b91",
+   "  4: game::main::hc29fde5a13af9896"
+  ]
+ },
+ {
+  "id": "render-9",
+  "message": "access violation reading 0x0000000000000010",
+  "stack": [
+   "game.exe!Renderer::DrawMesh+0x1d",
+   "game.exe!Renderer::DrawScene+0xe15",
+   "game.exe!Engine::Frame+0xc97",
+   "game.exe!WinMain+0xe1f",
+   "ntdll!RtlUserThreadStart+0x21"
+  ]
+ },
+ {
+  "id": "render-7",
+  "message": "access violation reading 0x0000000000000010",
+  "stack": [
+   "game.exe!Renderer::DrawMesh+0x91b",
+   "game.exe!Renderer::DrawScene+0xa86",
+   "game.exe!Engine::Frame+0x7f8",
+   "game.exe!WinMain+0xe75",
+   "KERNEL32!BaseThreadInitThunk+0x14",
+   "ntdll!RtlUserThreadStart+0x21"
+  ]
+ },
+ {
+  "id": "physics-5",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:475",
+   "game::physics::step at src/physics/mod.rs:307",
+   "game::world::tick",
+   "main"
+  ]
+ },
+ {
+  "id": "physics-4",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:36",
+   "game::physics::step at src/physics/mod.rs:302",
+   "game::world::tick",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "audio-13",
+  "message": "SIGSEGV in mixer thread",
+  "stack": [
+   "#0 0x02e2c4447b04 in audio::Mixer::mix_voice(Voice*) at mixer.cpp:375",
+   "#1 0x00d8ad3e65b8 in audio::Mixer::render(float*, int) at mixer.cpp:651",
+   "#2 0x0e8be9aca3d3 in audio::Thread::run() at thread.cpp:330",
+   "#4 0x07129e11d144 in __libc_start_main"
+  ]
+ },
+ {
+  "id": "render-8",
+  "message": "access violation reading 0x0000000000000010",
+  "stack": [
+   "game.exe!Renderer::DrawMesh+0x45a",
+   "game.exe!Renderer::DrawScene+0x140",
+   "game.exe!Engine::Frame+0xac1",
+   "game.exe!WinMain+0x21a",
+   "KERNEL32!BaseThreadInitThunk+0x14",
+   "ntdll!RtlUserThreadStart+0x21"
+  ]
+ },
+ {
+  "id": "audio-11",
+  "message": "SIGSEGV in mixer thread",
+  "stack": [
+   "#0 0x0ea61d4cab27 in audio::Mixer::mix_voice(Voice*) at mixer.cpp:107",
+   "#1 0x06f1ffe4d7b9 in audio::Mixer::render(float*, int) at mixer.cpp:384",
+   "#2 0x011271b9abe6 in audio::Thread::run() at thread.cpp:738",
+   "#3 0x0ee04d63e406 in start_thread",
+   "#4 0x08eecc609760 in __libc_start_main"
+  ]
+ },
+ {
+  "id": "physics-3",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:673",
+   "game::physics::step at src/physics/mod.rs:699",
+   "game::world::tick",
+   "game::main_loop",
+   "main"
+  ]
+ },
+ {
+  "id": "physics-2",
+  "message": "assertion failed: body.mass > 0",
+  "stack": [
+   "std::panicking::begin_panic",
+   "core::panicking::panic",
+   "game::physics::integrate<f32>(&mut World) at src/physics/integrate.rs:192",
+   "game::physics::step at src/physics/mod.rs:847",
+   "game::world::tick",
+   "main"
+  ]
+ }
+]

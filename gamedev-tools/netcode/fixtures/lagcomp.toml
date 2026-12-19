@@ -1,0 +1,26 @@
+server_tick_rate = 60.0
+snapshot_rate = 20.0
+interp_ms = 100.0
+targets = 12
+target_speed = 6.0
+hit_radius = 0.5
+aim_noise = 0.3
+arena = 80.0
+shots_per_latency = 3000
+latencies_ms = [20.0, 60.0, 120.0, 200.0]
+rewind_limits_ms = [0.0, 100.0, 200.0, 400.0]
+rewind_limit_ms = 400.0
+min_hit_rate = 0.85
+max_behind_cover_rate = 0.15
+
+[[walls]]
+x0 = 30.0
+y0 = 10.0
+x1 = 34.0
+y1 = 50.0
+
+[[walls]]
+x0 = 50.0
+y0 = 40.0
+x1 = 70.0
+y1 = 44.0

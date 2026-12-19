@@ -1,0 +1,12 @@
+# ship-deps config: what counts as a reference and which assets are roots.
+roots = ["boot.toml"]
+scan = ["**/*.json", "**/*.toml", "**/*.txt"]
+json_keys = ["level", "levels", "mesh", "material", "materials", "texture", "textures", "script", "sound"]
+ignore_dead = ["docs/**"]
+
+[[pattern]]
+prefix = "res://"
+
+[[pattern]]
+prefix = "#include "
+relative = true

@@ -1,0 +1,38 @@
+# broken matrix: out-of-range values, bad combine mode, asymmetric and unknown overrides
+default_friction_combine = "average"
+default_restitution_combine = "geometric"
+require_all_pairs = true
+
+[[material]]
+name = "slime"
+friction = -0.2
+restitution = 1.4
+
+[[material]]
+name = "wood"
+friction = 0.5
+static_friction = 0.3
+restitution = 0.3
+
+[[material]]
+name = "wood"
+friction = 0.5
+restitution = 0.3
+
+[[pair]]
+a = "slime"
+b = "wood"
+friction = 0.2
+restitution = 0.1
+
+[[pair]]
+a = "wood"
+b = "slime"
+friction = 0.6
+restitution = 0.1
+
+[[pair]]
+a = "wood"
+b = "glass"
+friction = 0.4
+restitution = 0.2

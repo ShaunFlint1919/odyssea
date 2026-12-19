@@ -1,0 +1,33 @@
+# physics material matrix (passes)
+default_friction_combine = "average"
+default_restitution_combine = "average"
+
+[[material]]
+name = "concrete"
+friction = 0.8
+static_friction = 0.9
+restitution = 0.1
+
+[[material]]
+name = "ice"
+friction = 0.03
+static_friction = 0.05
+restitution = 0.05
+friction_combine = "min"
+
+[[material]]
+name = "rubber"
+friction = 1.0
+restitution = 0.8
+restitution_combine = "max"
+
+[[material]]
+name = "metal"
+friction = 0.4
+restitution = 0.2
+
+[[pair]]
+a = "rubber"
+b = "ice"
+friction = 0.15
+restitution = 0.3

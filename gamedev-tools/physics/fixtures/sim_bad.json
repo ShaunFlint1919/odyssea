@@ -1,0 +1,6 @@
+{
+  "bodies": [
+    {"name": "ground", "shape": {"type": "box", "half": [10, 0.5]}, "pos": [0, -0.5]},
+    {"name": "ghost",  "shape": {"type": "circle", "radius": -0.5}, "pos": [0, 2], "mass": 1}
+  ]
+}

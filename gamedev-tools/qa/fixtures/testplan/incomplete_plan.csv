@@ -1,0 +1,7 @@
+platform,renderer,language,display,input,save_state
+windows,dx12,en,1080p,kbm,fresh
+macos,metal,fr,1440p,gamepad,legacy_v1
+linux,vulkan,de,4k,touch,cloud_conflict
+switch,nvn,ja,handheld,gamepad,fresh
+ps5,gnm,ar,4k,gamepad,legacy_v1
+ps5,dx12,en,4k,gamepad,fresh

@@ -1,0 +1,27 @@
+# all fast movers already use CCD: passes (push-through risks are reported)
+timestep = 0.016666667
+substeps = 2
+
+[[mover]]
+name = "bullet"
+speed = 400.0
+radius = 0.01
+ccd = true
+
+[[mover]]
+name = "car"
+speed = 45.0
+radius = 0.8
+
+[[mover]]
+name = "player"
+speed = 9.0
+radius = 0.35
+
+[[collider]]
+name = "wall"
+thickness = 0.25
+
+[[collider]]
+name = "fence"
+thickness = 0.05

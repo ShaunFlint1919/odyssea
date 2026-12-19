@@ -1,0 +1,27 @@
+{
+  "bodies": [
+    {"name": "pelvis", "mass": 12, "shape": {"type": "box", "half": [0.16, 0.1, 0.1]}},
+    {"name": "chest",  "mass": 16, "shape": {"type": "box", "half": [0.18, 0.18, 0.11]}},
+    {"name": "head",   "mass": 5,  "shape": {"type": "sphere", "radius": 0.11}},
+    {"name": "thighL", "mass": 8,  "shape": {"type": "capsule", "radius": 0.07, "length": 0.32}},
+    {"name": "shinL",  "mass": 4,  "shape": {"type": "capsule", "radius": 0.05, "length": 0.34}},
+    {"name": "thighR", "mass": 8,  "shape": {"type": "capsule", "radius": 0.07, "length": 0.32}},
+    {"name": "shinR",  "mass": 4,  "shape": {"type": "capsule", "radius": 0.05, "length": 0.34}},
+    {"name": "armL",   "mass": 2.5, "inertia": [0.02, 0.003, 0.02], "shape": {"type": "capsule", "radius": 0.045, "length": 0.26}},
+    {"name": "armR",   "mass": 2.5, "inertia": [0.02, 0.003, 0.02], "shape": {"type": "capsule", "radius": 0.045, "length": 0.26}}
+  ],
+  "joints": [
+    {"name": "spine",  "parent": "pelvis", "child": "chest",  "type": "cone",  "swing": [30, 20], "twist": [-25, 25]},
+    {"name": "neck",   "parent": "chest",  "child": "head",   "type": "cone",  "swing": [45, 35], "twist": [-60, 60]},
+    {"name": "hipL",   "parent": "pelvis", "child": "thighL", "type": "cone",  "swing": [80, 30], "twist": [-20, 20]},
+    {"name": "kneeL",  "parent": "thighL", "child": "shinL",  "type": "hinge", "limit": [-140, 0]},
+    {"name": "hipR",   "parent": "pelvis", "child": "thighR", "type": "cone",  "swing": [80, 30], "twist": [-20, 20]},
+    {"name": "kneeR",  "parent": "thighR", "child": "shinR",  "type": "hinge", "limit": [-140, 0]},
+    {"name": "shoulderL", "parent": "chest", "child": "armL", "type": "cone", "swing": [110, 70], "twist": [-80, 80]},
+    {"name": "shoulderR", "parent": "chest", "child": "armR", "type": "cone", "swing": [110, 70], "twist": [-80, 80]}
+  ],
+  "ignore_collisions": [
+    ["pelvis", "chest"], ["chest", "head"], ["pelvis", "thighL"], ["thighL", "shinL"],
+    ["pelvis", "thighR"], ["thighR", "shinR"], ["chest", "armL"], ["chest", "armR"], ["thighL", "thighR"]
+  ]
+}

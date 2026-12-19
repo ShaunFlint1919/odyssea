@@ -1,0 +1,26 @@
+# Deliberately failing VO manifest: French is behind, German not started,
+# and Corvan is missing barks.
+languages = { en = 1.0, fr = 0.9, de = 0.5 }
+
+[[recorded]]
+lang = "en"
+ids = ["harbor_dark", "harbor_ibbet", "ibbet_jars"]
+
+[[recorded]]
+lang = "fr"
+ids = ["harbor_dark"]
+
+[barks]
+contexts = ["combat_start", "hurt"]
+characters = ["Wren", "Corvan"]
+min_per_context = 2
+
+[[bark]]
+character = "Wren"
+context = "combat_start"
+lines = ["Lamps up!", "Stay behind the light!"]
+
+[[bark]]
+character = "Corvan"
+context = "taunt"
+lines = ["The sea keeps what it takes."]

@@ -1,0 +1,2 @@
+# shared helpers
+set volume 0.8
