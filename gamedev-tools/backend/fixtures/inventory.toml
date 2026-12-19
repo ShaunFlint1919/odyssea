@@ -1,0 +1,14 @@
+# Recipes and stack limits for the inventory fixtures.
+max_stack = 100000
+double_spend_window = 64
+
+[stack_limits]
+potion = 99
+
+[recipes.iron_sword]
+inputs = { iron = 3, wood = 1 }
+outputs = { iron_sword = 1 }
+
+[recipes.potion]
+inputs = { herb = 2, water = 1 }
+outputs = { potion = 1 }

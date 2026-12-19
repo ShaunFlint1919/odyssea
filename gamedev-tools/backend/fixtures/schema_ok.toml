@@ -1,0 +1,54 @@
+# Three app versions of a player database. v2 renames players.name, widens
+# gold, adds gems with a default and an items table; v3 drops last_login.
+
+[[versions]]
+id = 1
+[versions.tables.players.columns]
+id = { type = "u64", pk = true }
+name = { type = "string" }
+gold = { type = "i32" }
+last_login = { type = "i64", nullable = true }
+[versions.reads]
+players = ["id", "name", "gold", "last_login"]
+[versions.writes]
+players = ["name", "gold", "last_login"]
+
+[[versions]]
+id = 2
+[versions.tables.players.columns]
+id = { type = "u64", pk = true }
+display_name = { type = "string", renamed_from = "name" }
+gold = { type = "i64" }
+gems = { type = "i32", default = "0" }
+last_login = { type = "i64", nullable = true }
+[versions.tables.items.columns]
+id = { type = "u64", pk = true }
+owner = { type = "u64", fk = "players.id", index = true }
+sku = { type = "string" }
+qty = { type = "i32", default = "1" }
+[versions.reads]
+players = ["id", "display_name", "gold", "gems"]
+items = ["id", "owner", "sku", "qty"]
+[versions.writes]
+players = ["display_name", "gold", "gems", "last_login"]
+items = ["owner", "sku", "qty"]
+
+[[versions]]
+id = 3
+[versions.tables.players.columns]
+id = { type = "u64", pk = true }
+display_name = { type = "string" }
+gold = { type = "i64" }
+gems = { type = "i64", default = "0" }
+[versions.tables.items.columns]
+id = { type = "u64", pk = true }
+owner = { type = "u64", fk = "players.id", index = true }
+sku = { type = "string" }
+qty = { type = "i32", default = "1" }
+bound = { type = "bool", nullable = true }
+[versions.reads]
+players = ["id", "display_name", "gold", "gems"]
+items = ["id", "owner", "sku", "qty", "bound"]
+[versions.writes]
+players = ["display_name", "gold", "gems"]
+items = ["owner", "sku", "qty", "bound"]

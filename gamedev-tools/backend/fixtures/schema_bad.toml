@@ -1,0 +1,26 @@
+# Unsafe migration: narrows gold, adds a NOT NULL column without default,
+# and v2 reads a column it drops plus a column that does not exist.
+
+[[versions]]
+id = 1
+[versions.tables.players.columns]
+id = { type = "u64", pk = true }
+name = { type = "string" }
+gold = { type = "i64" }
+guild = { type = "string", nullable = true }
+[versions.reads]
+players = ["id", "name", "gold", "guild"]
+[versions.writes]
+players = ["name", "gold"]
+
+[[versions]]
+id = 2
+[versions.tables.players.columns]
+id = { type = "u64", pk = true }
+name = { type = "string" }
+gold = { type = "i32" }
+region = { type = "string" }
+[versions.reads]
+players = ["id", "name", "gold", "region", "level"]
+[versions.writes]
+players = ["name", "gold", "region"]

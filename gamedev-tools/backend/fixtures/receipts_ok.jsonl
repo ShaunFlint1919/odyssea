@@ -1,0 +1,4 @@
+{"transaction_id":"ios-1001","platform":"ios","product":"gems_100","price":0.99,"currency":"USD","purchased_at":1700000000}
+{"transaction_id":"gp-2001","platform":"android","product":"gems_550","price":4.99,"currency":"EUR","purchased_at":1700000100}
+{"transaction_id":"ios-1002","platform":"ios","product":"season_pass","price":9.99,"currency":"USD","purchased_at":1700000200,"refunded_at":1700050000}
+{"transaction_id":"st-3001","platform":"steam","product":"gems_100","price":160,"currency":"JPY","purchased_at":1700000300}

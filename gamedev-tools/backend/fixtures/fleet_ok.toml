@@ -1,0 +1,44 @@
+# Three regions, 2 simulated days, 8-minute boots.
+days = 2
+
+[server]
+capacity = 120
+boot_minutes = 8
+cost_per_hour = 0.42
+drain_minutes = 10
+cooldown_minutes = 15
+min_servers = 2
+
+[sla]
+max_queued_fraction = 0.002
+max_wait_minutes = 6
+
+[[regions]]
+name = "na-east"
+base_ccu = 24000
+amplitude = 0.55
+peak_hour = 20
+utc_offset = -5
+noise = 0.03
+
+[[regions.events]]
+day = 1
+hour = 23
+duration_hours = 2
+multiplier = 1.35
+
+[[regions]]
+name = "eu-west"
+base_ccu = 18000
+amplitude = 0.6
+peak_hour = 21
+utc_offset = 1
+noise = 0.03
+
+[[regions]]
+name = "ap-south"
+base_ccu = 9000
+amplitude = 0.7
+peak_hour = 21
+utc_offset = 8
+noise = 0.05

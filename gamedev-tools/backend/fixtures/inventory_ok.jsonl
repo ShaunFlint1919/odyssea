@@ -1,0 +1,9 @@
+# Clean log: grants, a craft, a trade, a consume and one harmless client retry (same key, same payload).
+{"op":"grant","key":"g-1","player":"alice","items":{"iron":6,"wood":2,"gold":100}}
+{"op":"grant","key":"g-2","player":"bob","items":{"herb":4,"water":2,"gold":20}}
+{"op":"craft","key":"c-1","player":"alice","recipe":"iron_sword","times":2}
+{"op":"craft","key":"c-2","player":"bob","recipe":"potion"}
+{"op":"trade","key":"t-1","from":"alice","to":"bob","give":{"iron_sword":1},"take":{"potion":1,"gold":15}}
+{"op":"consume","key":"u-1","player":"alice","items":{"potion":1}}
+{"op":"consume","key":"u-1","player":"alice","items":{"potion":1}}
+{"op":"grant","key":"g-3","player":"carol","items":{"gold":5}}

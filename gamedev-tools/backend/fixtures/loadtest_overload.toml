@@ -1,0 +1,32 @@
+# Launch-day spike against a 2-worker backend with slow logins and 5% errors.
+name = "launch-spike"
+stages = [
+  { users = 20, seconds = 0.5 },
+  { users = 120, seconds = 1.0 },
+]
+
+[service]
+workers = 2
+latency_ms = { login = 8.0, inventory = 3.0, score = 4.0 }
+error_rate = 0.05
+
+[[steps]]
+name = "login"
+op = "login"
+
+[[steps]]
+name = "fetch_inventory"
+op = "inventory"
+
+[[steps]]
+name = "play"
+op = "sleep"
+ms = 10.0
+
+[[steps]]
+name = "submit_score"
+op = "score"
+
+[slo]
+login = { p99_ms = 50.0, max_error_rate = 0.01 }
+submit_score = { p99_ms = 50.0 }

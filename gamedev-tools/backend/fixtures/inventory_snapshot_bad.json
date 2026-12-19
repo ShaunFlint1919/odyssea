@@ -1,0 +1,5 @@
+{
+  "alice": {"gold": 115, "iron_sword": 1},
+  "bob": {"gold": 5, "herb": 2, "iron_sword": 2, "water": 1, "potion": -1},
+  "carol": {"gold": 5}
+}

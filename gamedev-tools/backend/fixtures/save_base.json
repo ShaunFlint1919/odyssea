@@ -1,0 +1,8 @@
+{
+  "coins": 500,
+  "best_score": 12000,
+  "unlocked": ["sword", "shield"],
+  "settings": {"volume": 7, "language": "en", "updated_at": 100},
+  "profile": {"name": "Ash", "title": "Rookie"},
+  "_meta": {"updated_at": 100, "device": "pc"}
+}

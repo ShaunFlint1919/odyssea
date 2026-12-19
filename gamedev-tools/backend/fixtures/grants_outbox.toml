@@ -1,0 +1,11 @@
+# Store purchases → grant service. Outbox producer + transactional consumer.
+strategy = "outbox"
+purchases = 20000
+consumers = 4
+dup_rate = 0.05
+producer_crash = 0.01
+consumer_crash = 0.01
+mean_delay_ms = 30.0
+visibility_timeout_ms = 200
+step_ms = 4
+seed = 7

@@ -1,0 +1,27 @@
+# Mixed hardware: two large shards with 2x capacity. Weighted strategies only.
+keys = 200000
+skew = 1.0
+vnodes = 200
+hot_factor = 1.5
+max_imbalance = 1.25
+max_move_factor = 2.0
+strategies = ["ring", "rendezvous"]
+
+[[shards]]
+name = "db-a"
+capacity = 2.0
+[[shards]]
+name = "db-b"
+capacity = 2.0
+[[shards]]
+name = "db-c"
+capacity = 1.0
+[[shards]]
+name = "db-d"
+capacity = 1.0
+[[shards]]
+name = "db-e"
+capacity = 1.0
+[[shards]]
+name = "db-f"
+capacity = 1.0

@@ -1,0 +1,11 @@
+{"ev":"issue","t":0,"token":"a1","kind":"access","family":"f1","exp":300}
+{"ev":"issue","t":0,"token":"r1","kind":"refresh","family":"f1","exp":1209600}
+{"ev":"use","t":12,"token":"a1","accepted":true}
+{"ev":"use","t":290,"token":"a1","node_skew":-8,"accepted":true}
+{"ev":"refresh","t":295,"token":"r1","new":["a2","r2"],"accepted":true}
+{"ev":"issue","t":295,"token":"a2","kind":"access","family":"f1","exp":595}
+{"ev":"issue","t":295,"token":"r2","kind":"refresh","family":"f1","exp":1209895}
+{"ev":"refresh","t":300,"token":"r1","accepted":false}
+{"ev":"revoke","t":301,"family":"f1"}
+{"ev":"use","t":303,"token":"a2","accepted":true}
+{"ev":"use","t":307,"token":"a2","accepted":false}

@@ -1,0 +1,11 @@
+# Short-lived access tokens, rotating refresh tokens with reuse detection,
+# revocation checked with a 5 s replication lag.
+access_ttl_s = 300
+refresh_ttl_s = 1209600
+rotate_refresh = true
+reuse_detection = true
+check_revocation = true
+revocation_cache_s = 5
+max_clock_skew_s = 10
+leeway_s = 15
+absolute_lifetime_s = 2592000

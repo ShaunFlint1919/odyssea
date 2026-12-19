@@ -1,0 +1,14 @@
+# Store catalog with list prices per currency.
+production = true
+grant_deadline_s = 300
+revoke_deadline_s = 86400
+price_tolerance = 0.01
+
+[products.gems_100]
+prices = { USD = 0.99, EUR = 0.99, JPY = 160.0 }
+
+[products.gems_550]
+prices = { USD = 4.99, EUR = 4.99, JPY = 800.0 }
+
+[products.season_pass]
+prices = { USD = 9.99, EUR = 9.99 }

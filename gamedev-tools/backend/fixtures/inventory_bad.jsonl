@@ -1,0 +1,6 @@
+# Broken log: the same gold is spent twice, and an idempotency key is reused for a different grant.
+{"op":"grant","key":"g-1","player":"alice","items":{"gold":100}}
+{"op":"consume","key":"buy-hat","player":"alice","items":{"gold":80}}
+{"op":"consume","key":"buy-boots","player":"alice","items":{"gold":80}}
+{"op":"grant","key":"g-1","player":"alice","items":{"gold":1000}}
+{"op":"trade","key":"t-1","from":"alice","to":"alice","give":{"gold":1}}

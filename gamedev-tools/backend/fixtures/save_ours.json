@@ -1,0 +1,8 @@
+{
+  "coins": 620,
+  "best_score": 15500,
+  "unlocked": ["sword", "shield", "bow"],
+  "settings": {"volume": 3, "language": "en", "updated_at": 180},
+  "profile": {"name": "Ash the Brave", "title": "Ranger"},
+  "_meta": {"updated_at": 180, "device": "pc"}
+}

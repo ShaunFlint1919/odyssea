@@ -1,0 +1,11 @@
+# Common mistakes: long access tokens never checked against revocation,
+# static refresh tokens, generous leeway, no absolute lifetime.
+access_ttl_s = 86400
+refresh_ttl_s = 7776000
+rotate_refresh = false
+reuse_detection = false
+check_revocation = false
+revocation_cache_s = 0
+max_clock_skew_s = 30
+leeway_s = 300
+absolute_lifetime_s = 0

@@ -1,0 +1,9 @@
+# Same as save_policy.toml but the profile name must never be auto-resolved.
+default = "latest"
+
+[fields]
+coins = "counter"
+best_score = "max"
+unlocked = "union"
+settings = "latest"
+"profile.name" = "manual"

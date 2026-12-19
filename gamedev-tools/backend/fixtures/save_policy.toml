@@ -1,0 +1,10 @@
+# Coins are a counter (both devices' deltas count), best score is max,
+# unlocks are a grow-only set, settings travel as one unit (newest wins),
+# everything else falls back to latest-wins.
+default = "latest"
+
+[fields]
+coins = "counter"
+best_score = "max"
+unlocked = "union"
+settings = "latest"

@@ -1,0 +1,8 @@
+{
+  "coins": 450,
+  "best_score": 13900,
+  "unlocked": ["sword", "shield", "staff"],
+  "settings": {"volume": 9, "language": "fr", "updated_at": 210},
+  "profile": {"name": "Ashley", "title": "Mage"},
+  "_meta": {"updated_at": 210, "device": "phone"}
+}
