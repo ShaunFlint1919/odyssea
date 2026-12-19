@@ -1,0 +1,48 @@
+# Sound effects for Lantern Hill. Arrays are per 60 Hz frame; shorter
+# arrays hold their last value.
+[limits]
+max_frames = 48
+max_table_bytes = 512
+frame_rate = 60
+
+[[sfx]]
+name = "jump"
+wave = "pulse"
+base_note = 64
+priority = 1
+duty = [2, 2, 1]
+pitch = [0, 2, 4, 6, 8, 10, 12, 13, 14]
+volume = [12, 13, 13, 12, 11, 9, 7, 5, 3, 1, 0]
+
+[[sfx]]
+name = "coin"
+wave = "pulse"
+base_note = 76
+priority = 2
+duty = [1]
+pitch = [0, 0, 0, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+volume = [15, 15, 14, 15, 14, 13, 11, 9, 7, 5, 3, 0]
+
+[[sfx]]
+name = "lantern_lit"
+wave = "triangle"
+base_note = 60
+priority = 2
+pitch = [0, 4, 7, 12, 16, 19, 24]
+volume = [15, 15, 15, 15, 14, 12, 10, 8, 6, 4, 2, 0]
+
+[[sfx]]
+name = "hurt"
+wave = "noise"
+base_note = 70
+priority = 3
+short_noise = true
+pitch = [0, -2, -4, -6, -8, -10]
+volume = [15, 14, 12, 10, 8, 6, 4, 2, 0]
+
+[[sfx]]
+name = "step"
+wave = "noise"
+base_note = 90
+pitch = [0]
+volume = [8, 4, 0]

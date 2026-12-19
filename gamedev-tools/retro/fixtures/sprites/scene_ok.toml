@@ -1,0 +1,35 @@
+# A calm screen: the keeper, two wisps and a beetle spread over the playfield.
+sheet = "../png/sprite_sheet.png"
+frame_w = 16
+frame_h = 24
+
+[hardware]
+sprite_w = 8
+sprite_h = 8
+max_per_line = 8
+max_total = 64
+screen_h = 120
+
+[[object]]
+name = "keeper"
+frame = 0
+x = 40
+y = 80
+
+[[object]]
+name = "wisp_a"
+frame = 2
+x = 90
+y = 20
+
+[[object]]
+name = "wisp_b"
+frame = 2
+x = 120
+y = 44
+
+[[object]]
+name = "beetle"
+frame = 3
+x = 140
+y = 80

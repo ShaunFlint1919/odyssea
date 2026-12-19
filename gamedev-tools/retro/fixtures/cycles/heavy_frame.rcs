@@ -1,0 +1,20 @@
+; A level transition that decompresses a whole screen in one frame:
+; the nested copy loop blows the per-frame budget.
+const ROWS 30
+const COLS 32
+
+sub copy_tile
+  ld a, [src]
+  st [dst], a
+  inc [src]
+  inc [dst]
+endsub
+
+frame transition
+  wait
+  loop ROWS
+    loop COLS
+      call copy_tile
+    endloop
+  endloop
+endframe

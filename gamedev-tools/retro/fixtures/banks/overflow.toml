@@ -1,0 +1,26 @@
+# Over-full plan: the fixed bank is over budget and one group is too big
+# to fit any 8 KiB bank.
+[config]
+bank_size = 8192
+switchable_banks = 2
+fixed_budget = 4096
+
+[[asset]]
+name = "kernel"
+size = 5000
+fixed = true
+
+[[asset]]
+name = "boss_tiles"
+size = 6000
+group = "boss"
+
+[[asset]]
+name = "boss_anim"
+size = 3000
+group = "boss"
+
+[[asset]]
+name = "intro"
+size = 2000
+deps = ["missing_asset"]

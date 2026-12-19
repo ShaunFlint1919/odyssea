@@ -1,0 +1,68 @@
+# Memory plan for a small action game: 16 KiB banks, one fixed bank.
+[config]
+bank_size = 16384
+switchable_banks = 4
+fixed_budget = 16384
+
+[[asset]]
+name = "kernel"
+size = 6144
+fixed = true
+
+[[asset]]
+name = "nmi_audio_driver"
+size = 2048
+fixed = true
+
+[[asset]]
+name = "title_code"
+size = 3072
+deps = ["title_gfx", "kernel"]
+
+[[asset]]
+name = "title_gfx"
+size = 8192
+
+[[asset]]
+name = "hill_code"
+size = 4096
+deps = ["hill_map", "hill_tiles", "enemy_ai", "kernel"]
+
+[[asset]]
+name = "hill_map"
+size = 3072
+group = "hill_data"
+
+[[asset]]
+name = "hill_tiles"
+size = 4096
+group = "hill_data"
+
+[[asset]]
+name = "enemy_ai"
+size = 3584
+deps = ["kernel"]
+
+[[asset]]
+name = "music_hill"
+size = 5120
+deps = ["nmi_audio_driver"]
+
+[[asset]]
+name = "music_title"
+size = 4608
+deps = ["nmi_audio_driver"]
+
+[[asset]]
+name = "cave_code"
+size = 4096
+deps = ["cave_map", "enemy_ai"]
+
+[[asset]]
+name = "cave_map"
+size = 6144
+
+[[asset]]
+name = "dialogue_text"
+size = 7168
+deps = ["kernel"]

@@ -1,0 +1,48 @@
+; Lantern Hill main loop: one frame of game logic.
+const ENEMIES 12
+const PARTICLES 16
+
+sub read_pad
+  ld a, [pad_port]
+  st [pad_now], a
+  ld b, [pad_prev]
+  and a, b
+endsub
+
+sub update_enemy
+  ld a, [ex]
+  add a, [evx]
+  st [ex], a
+  ld a, [ey]
+  add a, [evy]
+  st [ey], a
+  cmp a, [floor]
+  if 30
+    ld a, 0
+    st [evy], a
+  endif
+endsub
+
+sub update_particle
+  ld a, [px]
+  add a, 1
+  st [px], a
+  dec [plife]
+endsub
+
+frame main
+  wait
+  dma [oam_buffer]
+  call read_pad
+  loop ENEMIES
+    call update_enemy
+  endloop
+  loop PARTICLES
+    call update_particle
+  endloop
+  if 10
+    call read_pad   ; menu check
+  else
+    nop
+  endif
+endframe

@@ -1,0 +1,27 @@
+# Cost table for an imaginary 8-bit CPU at ~1.79 MHz / 60 Hz.
+budget = 29780
+loop_setup = 4
+loop_overhead = 5
+call = 6
+ret = 6
+branch = 3
+indirect = 2
+
+[cost]
+ld = 3
+st = 4
+add = 2
+sub = 2
+and = 2
+or = 2
+cmp = 2
+inc = 5
+dec = 5
+shl = 2
+shr = 2
+mov = 2
+push = 3
+pop = 4
+nop = 2
+wait = 0
+dma = 513

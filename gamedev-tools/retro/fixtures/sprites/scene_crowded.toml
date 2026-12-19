@@ -1,0 +1,71 @@
+# A swarm: nine beetles and the keeper share the same scanlines.
+sheet = "../png/sprite_sheet.png"
+frame_w = 16
+frame_h = 24
+
+[hardware]
+sprite_w = 8
+sprite_h = 8
+max_per_line = 8
+max_total = 64
+screen_h = 120
+
+[[object]]
+name = "keeper"
+frame = 1
+x = 8
+y = 80
+
+[[object]]
+name = "beetle_0"
+frame = 3
+x = 28
+y = 80
+
+[[object]]
+name = "beetle_1"
+frame = 3
+x = 42
+y = 81
+
+[[object]]
+name = "beetle_2"
+frame = 3
+x = 56
+y = 80
+
+[[object]]
+name = "beetle_3"
+frame = 3
+x = 70
+y = 81
+
+[[object]]
+name = "beetle_4"
+frame = 3
+x = 84
+y = 80
+
+[[object]]
+name = "beetle_5"
+frame = 3
+x = 98
+y = 81
+
+[[object]]
+name = "beetle_6"
+frame = 3
+x = 112
+y = 80
+
+[[object]]
+name = "beetle_7"
+frame = 3
+x = 126
+y = 81
+
+[[object]]
+name = "beetle_8"
+frame = 3
+x = 140
+y = 80

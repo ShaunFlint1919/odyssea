@@ -1,0 +1,12 @@
+# Metrics for fixtures/png/font.png (8x8 cells starting at code 32).
+spacing = 1
+space_width = 3
+line_height = 9
+
+[[kern]]
+pair = "LT"
+adjust = -1
+
+[[kern]]
+pair = "TA"
+adjust = -1
