@@ -1,0 +1,36 @@
+# livery-atlas config for the car customization screen.
+name = "liveries"
+output_dir = "out/atlas"
+max_size = 1024
+max_pages = 2
+padding = 2
+mip_levels = 3                 # raises effective padding to 4 px
+write_mips = true
+power_of_two = true
+max_entry_size = 512
+extrude = true
+
+[[inputs]]
+dir = "fixtures/generated/livery/decals"
+prefix = "decal/"
+
+[[inputs]]
+dir = "fixtures/generated/livery/badges"
+prefix = "badge/"
+
+[[inputs]]
+dir = "fixtures/generated/livery/icons"
+prefix = "icon/"
+
+[[swatches]]
+name = "paint/racing_red"
+color = "#d42a2a"
+
+[[swatches]]
+name = "paint/midnight_blue"
+color = "#1b2a6b"
+
+[[swatches]]
+name = "paint/lime"
+color = "#9be22d"
+size = 24

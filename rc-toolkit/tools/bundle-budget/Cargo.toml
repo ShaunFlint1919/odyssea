@@ -1,0 +1,21 @@
+[package]
+name = "bundle-budget"
+description = "CI build-size & bundle budget gate"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+clap.workspace = true
+globset.workspace = true
+walkdir.workspace = true
+flate2.workspace = true
+
+[lints]
+workspace = true

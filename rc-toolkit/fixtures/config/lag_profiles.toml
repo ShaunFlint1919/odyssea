@@ -1,0 +1,10 @@
+# Extra lag-proxy profiles (merged over built-in presets).
+[satellite]
+description = "~600 ms RTT geostationary link"
+up = { latency_ms = 300.0, jitter_ms = 20.0, loss = 0.005 }
+down = { latency_ms = 300.0, jitter_ms = 20.0, loss = 0.005 }
+
+[wifi-microwave]
+description = "home Wi-Fi with periodic interference bursts"
+up = { latency_ms = 8.0, jitter_ms = 6.0, loss = 0.002, burst = { p_enter = 0.003, p_exit = 0.05, loss_in_burst = 0.9 } }
+down = { latency_ms = 8.0, jitter_ms = 6.0, loss = 0.002, burst = { p_enter = 0.003, p_exit = 0.05, loss_in_burst = 0.9 } }

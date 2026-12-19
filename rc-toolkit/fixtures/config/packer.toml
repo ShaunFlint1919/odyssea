@@ -1,0 +1,16 @@
+# asset-packer config. Paths are relative to the workspace root.
+input = "fixtures/generated/assets"
+output = "out/packed"
+manifest = "out/packed/manifest.json"
+bundle = "out/packed/assets.rcpak"
+jobs = 0                       # 0 = all cores
+ignore_extensions = ["md", "tmp", "psd", "blend1"]
+
+[texture]
+max_size = 512                 # mid-range mobile target
+mips = true
+strip_opaque_alpha = true
+compression_level = 6
+
+[mesh]
+quantize = true

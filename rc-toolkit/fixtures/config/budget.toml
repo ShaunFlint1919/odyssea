@@ -1,0 +1,50 @@
+# bundle-budget config for the web build. First matching category wins.
+[settings]
+top = 8
+max_growth_pct = 8.0           # soft-fail if a category grows >8% vs baseline
+ignore = ["**/*.map", "**/.DS_Store"]
+
+[[category]]
+name = "wasm"
+include = ["**/*.wasm"]
+measure = "gzip"               # what the CDN actually serves
+soft_limit = "5 MiB"
+hard_limit = "6 MiB"
+
+[[category]]
+name = "js"
+include = ["**/*.js", "**/*.mjs"]
+measure = "gzip"
+soft_limit = "150 KiB"
+hard_limit = "300 KiB"
+
+[[category]]
+name = "textures"
+include = ["**/*.rctx", "**/*.ktx2", "**/*.png"]
+soft_limit = "5 MiB"
+hard_limit = "8 MiB"
+per_file_hard = "4 MiB"
+
+[[category]]
+name = "tracks"
+include = ["**/*.rctrk"]
+hard_limit = "1 MiB"
+
+[[category]]
+name = "shaders"
+include = ["**/*.wgsl", "**/*.glsl"]
+measure = "gzip"
+hard_limit = "64 KiB"
+
+[[category]]
+name = "audio"
+include = ["**/*.ogg", "**/*.mp3", "**/*.wav"]
+soft_limit = "3 MiB"
+hard_limit = "6 MiB"
+
+[uncategorized]
+hard_limit = "256 KiB"
+
+[total]
+soft_limit = "18 MiB"
+hard_limit = "24 MiB"

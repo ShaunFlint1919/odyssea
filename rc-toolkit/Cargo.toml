@@ -1,0 +1,67 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/rc_core",
+    "crates/rc_proto",
+    "tools/asset-packer",
+    "tools/track-compiler",
+    "tools/replay-verifier",
+    "tools/lag-proxy",
+    "tools/perf-collector",
+    "tools/livery-atlas",
+    "tools/tuning-validator",
+    "tools/ghost-codec",
+    "tools/lobby-matchmaker",
+    "tools/bundle-budget",
+    "xtask",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+rc_core = { path = "crates/rc_core" }
+rc_proto = { path = "crates/rc_proto" }
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+clap = { version = "4", features = ["derive"] }
+rayon = "1"
+blake3 = "1"
+crc32fast = "1"
+flate2 = "1"
+image = { version = "0.25", default-features = false, features = ["png"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync", "io-util", "signal"] }
+notify = "6"
+globset = "0.4"
+walkdir = "2"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+
+# Physics must be bit-identical between debug test runs and release builds:
+# fixed-point integer math makes that true regardless of these settings,
+# but we still keep overflow checks on in tests to catch silent wraparound.
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+debug = 1
+
+[profile.bench]
+inherits = "release"

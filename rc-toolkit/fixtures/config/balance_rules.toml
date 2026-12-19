@@ -1,0 +1,17 @@
+# tuning-validator overrides (merged over built-in defaults).
+power_index_tolerance = 0.25
+boost_seconds = [1.0, 5.0]
+recharge_seconds = [4.0, 20.0]
+min_respawn_s = 0.25
+
+[bounds]
+top_speed = [10.0, 50.0]
+nitro_top_speed_mul = [1.0, 1.5]
+
+[class_top_speed]
+rookie = [18.0, 28.0]
+pro = [24.0, 34.0]
+elite = [30.0, 45.0]
+
+[pickup_magnitude]
+nitro_can = [0.1, 1.0]

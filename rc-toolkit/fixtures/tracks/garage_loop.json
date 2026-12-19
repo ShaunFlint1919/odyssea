@@ -1,0 +1,90 @@
+{
+  "name": "Garage Loop",
+  "kind": "indoor",
+  "laps": 5,
+  "min_lap_ms": 4000,
+  "wall_margin": 0.75,
+  "nodes": [
+    {
+      "pos": [
+        0,
+        0
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        20,
+        0
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        38,
+        2
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        42,
+        14
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        38,
+        26
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        20,
+        28
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        0,
+        28
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        -12,
+        24
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        -16,
+        14
+      ],
+      "width": 7
+    },
+    {
+      "pos": [
+        -12,
+        4
+      ],
+      "width": 7
+    }
+  ],
+  "checkpoints": [
+    0,
+    3,
+    6
+  ],
+  "pickups": [
+    {
+      "node": 5,
+      "kind": "nitro_can"
+    }
+  ]
+}

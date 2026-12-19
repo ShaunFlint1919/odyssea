@@ -1,0 +1,15 @@
+[package]
+name = "xtask"
+description = "Fixture generation and demo orchestration (cargo xtask)"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+rc_core.workspace = true
+rc_proto.workspace = true
+anyhow.workspace = true
+serde_json.workspace = true
+image.workspace = true
+track-compiler = { path = "../tools/track-compiler" }
+perf-collector = { path = "../tools/perf-collector" }

@@ -1,0 +1,44 @@
+# Template: copy to .github/workflows/rc-toolkit.yml in the game repository.
+name: rc-toolkit
+on: [push, pull_request]
+jobs:
+  toolkit:
+    runs-on: ubuntu-latest
+    defaults: { run: { working-directory: rc-toolkit } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: "clippy, rustfmt" }
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: rc-toolkit }
+      - run: cargo fmt --all --check
+      - run: cargo clippy --workspace --all-targets -- -D warnings
+      - run: cargo test --workspace
+      - run: scripts/demo.sh --release
+
+  content-gates:            # the gates a content PR must pass
+    runs-on: ubuntu-latest
+    needs: toolkit
+    defaults: { run: { working-directory: rc-toolkit } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with: { workspaces: rc-toolkit }
+      - run: cargo build --release --workspace
+      - name: Tracks
+        run: target/release/track-compiler --deny-warnings validate fixtures/tracks/harbor_sprint.json fixtures/tracks/dust_bowl.json fixtures/tracks/garage_loop.json
+      - name: Tuning
+        run: target/release/tuning-validator --rules fixtures/config/balance_rules.toml --deny-warnings check fixtures/tuning/vehicles.json
+      - name: Liveries fit
+        run: target/release/livery-atlas check --config fixtures/config/atlas.toml
+      # In the game repo, point --root at the real web build output and keep the
+      # baseline from the default branch as a build artifact.
+      - name: Bundle budget
+        run: |
+          cargo xtask fixtures
+          target/release/bundle-budget --config fixtures/config/budget.toml --root fixtures/generated/dist \
+            --baseline fixtures/generated/dist_baseline.json --markdown-out budget.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: budget-report, path: rc-toolkit/budget.md }

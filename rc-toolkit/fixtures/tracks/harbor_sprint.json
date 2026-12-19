@@ -1,0 +1,172 @@
+{
+  "name": "Harbor Sprint",
+  "kind": "street",
+  "laps": 3,
+  "min_lap_ms": 9000,
+  "wall_margin": 1.5,
+  "bounds": {
+    "min": [
+      -120,
+      -60
+    ],
+    "max": [
+      200,
+      140
+    ]
+  },
+  "nodes": [
+    {
+      "pos": [
+        0,
+        0
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        40,
+        0
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        80,
+        0
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        110,
+        6
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        126,
+        26
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        126,
+        56
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        110,
+        76
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        80,
+        82
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        55,
+        72
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        30,
+        84
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        0,
+        82
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        -30,
+        76
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        -46,
+        56
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        -46,
+        26
+      ],
+      "width": 12
+    },
+    {
+      "pos": [
+        -30,
+        6
+      ],
+      "width": 12
+    }
+  ],
+  "surface_zones": [
+    {
+      "from": 8,
+      "to": 9,
+      "surface": "dirt"
+    }
+  ],
+  "checkpoints": [
+    0,
+    4,
+    8,
+    11
+  ],
+  "pickups": [
+    {
+      "node": 2,
+      "offset": 0.0,
+      "kind": "nitro_can"
+    },
+    {
+      "node": 6,
+      "offset": -2.0,
+      "kind": "boost_pad"
+    },
+    {
+      "node": 12,
+      "offset": 1.5,
+      "kind": "shield"
+    }
+  ],
+  "racing_line": [
+    [
+      0,
+      -3
+    ],
+    [
+      60,
+      -3
+    ],
+    [
+      118,
+      20
+    ],
+    [
+      118,
+      62
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.2",
+  "vehicles": [
+    {
+      "id": "rc_buggy",
+      "class": "rookie",
+      "unlock_level": 1,
+      "stats": {
+        "top_speed": 24,
+        "acceleration": 14,
+        "braking": 26,
+        "drag": 0.35,
+        "steer_rate_deg": 170,
+        "grip": 9,
+        "drift_grip": 2.5,
+        "nitro_capacity": 2.5,
+        "nitro_recharge": 0.25,
+        "nitro_accel": 10,
+        "nitro_top_speed_mul": 1.25
+      }
+    },
+    {
+      "id": "street_runner",
+      "class": "rookie",
+      "unlock_level": 3,
+      "stats": {
+        "top_speed": 26,
+        "acceleration": 12,
+        "braking": 24,
+        "drag": 0.32,
+        "steer_rate_deg": 160,
+        "grip": 10,
+        "drift_grip": 2.2,
+        "nitro_capacity": 2.0,
+        "nitro_recharge": 0.3,
+        "nitro_accel": 9,
+        "nitro_top_speed_mul": 1.2
+      }
+    },
+    {
+      "id": "dune_hopper",
+      "class": "pro",
+      "unlock_level": 8,
+      "stats": {
+        "top_speed": 29,
+        "acceleration": 15,
+        "braking": 28,
+        "drag": 0.3,
+        "steer_rate_deg": 165,
+        "grip": 8,
+        "drift_grip": 2.0,
+        "nitro_capacity": 3.0,
+        "nitro_recharge": 0.3,
+        "nitro_accel": 11,
+        "nitro_top_speed_mul": 1.25
+      }
+    },
+    {
+      "id": "drift_king",
+      "class": "pro",
+      "unlock_level": 12,
+      "stats": {
+        "top_speed": 28,
+        "acceleration": 16,
+        "braking": 27,
+        "drag": 0.3,
+        "steer_rate_deg": 185,
+        "grip": 7,
+        "drift_grip": 1.4,
+        "nitro_capacity": 2.5,
+        "nitro_recharge": 0.35,
+        "nitro_accel": 10,
+        "nitro_top_speed_mul": 1.22
+      }
+    },
+    {
+      "id": "apex_proto",
+      "class": "elite",
+      "unlock_level": 20,
+      "stats": {
+        "top_speed": 35,
+        "acceleration": 19,
+        "braking": 32,
+        "drag": 0.28,
+        "steer_rate_deg": 175,
+        "grip": 11,
+        "drift_grip": 2.6,
+        "nitro_capacity": 3.0,
+        "nitro_recharge": 0.35,
+        "nitro_accel": 13,
+        "nitro_top_speed_mul": 1.3
+      }
+    }
+  ],
+  "pickups": [
+    {
+      "kind": "nitro_can",
+      "magnitude": 0.5,
+      "duration_s": 0,
+      "respawn_s": 8,
+      "cooldown_s": 2
+    },
+    {
+      "kind": "boost_pad",
+      "magnitude": 1.0,
+      "duration_s": 1.2,
+      "respawn_s": 0.5,
+      "cooldown_s": 1.5
+    },
+    {
+      "kind": "shield",
+      "magnitude": 1.0,
+      "duration_s": 5,
+      "respawn_s": 20,
+      "cooldown_s": 10
+    }
+  ]
+}

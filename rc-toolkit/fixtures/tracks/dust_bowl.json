@@ -1,0 +1,117 @@
+{
+  "name": "Dust Bowl",
+  "kind": "off_road",
+  "laps": 2,
+  "min_lap_ms": 14000,
+  "wall_margin": 2.5,
+  "default_surface": "dirt",
+  "nodes": [
+    {
+      "pos": [
+        0.0,
+        -52.5
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        39.0,
+        -50.66
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        60.62,
+        -26.25
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        78.0,
+        0.0
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        60.62,
+        26.25
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        39.0,
+        50.66
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        0.0,
+        52.5
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        -39.0,
+        50.66
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        -60.62,
+        26.25
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        -78.0,
+        0.0
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        -60.62,
+        -26.25
+      ],
+      "width": 14
+    },
+    {
+      "pos": [
+        -39.0,
+        -50.66
+      ],
+      "width": 14
+    }
+  ],
+  "surface_zones": [
+    {
+      "from": 3,
+      "to": 5,
+      "surface": "sand"
+    }
+  ],
+  "checkpoints": [
+    0,
+    3,
+    6,
+    9
+  ],
+  "pickups": [
+    {
+      "node": 2,
+      "kind": "nitro_can"
+    },
+    {
+      "node": 7,
+      "kind": "boost_pad"
+    }
+  ]
+}

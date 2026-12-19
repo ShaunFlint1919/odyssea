@@ -1,0 +1,11 @@
+# lobby-matchmaker rules
+room_min = 2
+room_max = 6
+base_window = 100
+widen_per_sec = 30
+max_window = 600
+fill_wait_ms = 8000
+ready_timeout_ms = 15000
+countdown_ms = 5000
+reconnect_grace_ms = 15000
+instances = ["127.0.0.1:7777", "127.0.0.1:7778"]

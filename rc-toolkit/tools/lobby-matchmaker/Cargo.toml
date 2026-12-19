@@ -1,0 +1,21 @@
+[package]
+name = "lobby-matchmaker"
+description = "Async matchmaking & room lobby coordinator"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+rc_core.workspace = true
+rc_proto.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+clap.workspace = true
+tokio.workspace = true
+
+[lints]
+workspace = true
