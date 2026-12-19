@@ -1,0 +1,5 @@
+newmtl crate
+Kd 0.8 0.7 0.6
+Ns 50
+d 1.0
+map_Kd checker.png

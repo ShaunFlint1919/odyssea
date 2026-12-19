@@ -1,4 +1,4 @@
-# Game-Dev Tools: 204 Rust command-line tools across 20 fields
+# Game-Dev Tools: 268 Rust command-line tools across 26 fields
 
 These tools are original and work for any genre. They cover every stage of making a game,
 from content through engine, gameplay, testing, shipping and live-ops. Each field is its own
@@ -30,6 +30,12 @@ budget and more) live in [`../rc-toolkit`](../rc-toolkit).
 | [qa](qa/) | `qa-` | input-fuzz, soak, crash-dedup, heatmap, screenshot-diff, perf-regress, config-fuzz, flaky, progression, testplan |
 | [build](build/) | `ship-` | deps, cachekey, cert, save-migrate, symbolize, patch, size-trend, changelog, mod-check, store-meta |
 | [liveops](liveops/) | `ops-` | events, funnel, retention, economy, loot, abtest, calendar, remote-config, leaderboard, pricing |
+| [assets3d](assets3d/) | `a3d-` | gltf-validate, gltf-inspect, gltf-optimize, obj2gltf, bc1, etc2, ktx2, vcache, meshlet, tangent-check (+ fixtures) |
+| [levels-voxel](levels-voxel/) | `lvx-` | tiled, ldtk, convert, autotile, collide, vox-gen, vox-mesh, vox-compress, vox-light, vox-raycast |
+| [community](community/) | `com-` | chat-filter, filter-eval, names, spam, sanctions, appeals, tickets, ugc-check, sentiment, health, reports |
+| [esports](esports/) | `esp-` | bracket, swiss, roundrobin, rating, seeding, ladder, spectator-delay, replay-index, stats, schedule-check |
+| [retro](retro/) | `retro-` | tiles, palette-fit, sprites, compress, tracker, sfx-table, bank-plan, cycles, font, crt (+ fixtures) |
+| [backend](backend/) | `be-` | inventory, cloudsave, leaderboard, ratelimit-server, fleet, sessions, schema-migrate, shard, idempotency, loadtest, receipts |
 
 ## Conventions (all fields)
 
@@ -54,7 +60,7 @@ cargo build --release              # fat LTO, codegen-units=1
 scripts/smoke.sh                   # every tool, pass + fail cases
 cargo run --release --bin <tool> -- --help
 
-scripts/check-all.sh               # from gamedev-tools/: build, test, clippy, fmt, smoke for all 20 fields
+scripts/check-all.sh               # from gamedev-tools/: build, test, clippy, fmt, smoke for all 26 fields
 ```
 
 The `bench-fast` profile (thin LTO) gives near-release speed with fast links when you are
