@@ -1,0 +1,47 @@
+# UGC manifest rules. Paths are relative to this file.
+filter = "filter.toml"
+max_tags = 8
+allowed_tags = ["singleplayer", "coop", "pvp", "puzzle", "racing", "horror", "combat", "casino", "cosmetic", "story", "music", "tutorial"]
+
+[kinds.level]
+name_max = 48
+desc_min = 20
+desc_max = 2000
+required_tags_any = ["singleplayer", "coop", "pvp"]
+allowed_extensions = ["map", "json", "png", "ogg"]
+max_file_bytes = 20000000
+max_total_bytes = 50000000
+
+[kinds.mod]
+name_max = 48
+desc_min = 40
+desc_max = 4000
+required_tags_any = []
+allowed_extensions = ["pak", "json", "png", "lua"]
+max_file_bytes = 100000000
+max_total_bytes = 200000000
+
+[kinds.text]
+name_max = 64
+desc_min = 1
+desc_max = 280
+required_tags_any = []
+allowed_extensions = ["txt", "md"]
+max_file_bytes = 100000
+max_total_bytes = 100000
+
+[[tag_implies_rating]]
+tag = "horror"
+flag = "fear"
+
+[[tag_implies_rating]]
+tag = "combat"
+flag = "violence"
+
+[[tag_implies_rating]]
+tag = "pvp"
+flag = "violence"
+
+[[tag_implies_rating]]
+tag = "casino"
+flag = "gambling"

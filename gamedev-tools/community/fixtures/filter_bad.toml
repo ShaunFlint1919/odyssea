@@ -1,0 +1,17 @@
+# Deliberately broken filter config: lint must fail.
+allowlist = ["scam", "zzz"]
+
+[[terms]]
+term = "scam"
+category = "fraud"
+severity = "high"
+
+[[terms]]
+term = "Sc4m"
+category = "fraud"
+severity = "low"
+
+[[terms]]
+term = "meanie"
+category = "harassment"
+severity = "low"

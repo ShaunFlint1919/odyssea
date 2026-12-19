@@ -1,0 +1,27 @@
+[workspace]
+members = ["."]
+resolver = "2"
+
+[package]
+name = "gdt-community"
+version = "0.1.0"
+edition = "2021"
+description = "Genre-agnostic community, trust & safety and player-support command-line tools for online games"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+anyhow = "1"
+thiserror = "2"
+rayon = "1"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+needless_range_loop = "allow"
+too_many_arguments = "allow"

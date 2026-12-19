@@ -1,0 +1,25 @@
+# Inconsistent ladder: must fail the policy check.
+half_life_days = 0.0
+
+[[violations]]
+name = "spam"
+points = 0.5
+
+[[violations]]
+name = "spam"
+points = 2.0
+
+[[ladder]]
+min_points = 1.0
+action = "suspend"
+hours = 72.0
+
+[[ladder]]
+min_points = 3.0
+action = "mute"
+hours = 24.0
+
+[[ladder]]
+min_points = 3.0
+action = "ban"
+hours = 5.0

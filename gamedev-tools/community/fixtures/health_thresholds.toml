@@ -1,0 +1,18 @@
+# Community health thresholds (min and/or max per metric).
+[metrics.reports_per_1k_matches]
+max = 60.0
+
+[metrics.median_time_to_action_h]
+max = 12.0
+
+[metrics.p90_time_to_action_h]
+max = 48.0
+
+[metrics.reoffense_rate_30d]
+max = 0.35
+
+[metrics.false_positive_appeal_rate]
+max = 0.15
+
+[metrics.report_action_rate]
+min = 0.2

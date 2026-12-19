@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "id": "lvl-666",
+      "kind": "level",
+      "name": "B4DW0RD arena",
+      "description": "pvp arena",
+      "tags": ["pvp", "pvp", "speedrun"],
+      "rating": {},
+      "files": [{"path": "../../etc/arena.map", "size_bytes": 30000000}, {"path": "run.exe", "size_bytes": 1000}]
+    },
+    {
+      "id": "lvl-666",
+      "kind": "casino_level",
+      "name": "Lucky Spin",
+      "description": "Spin the wheel, visit scamlink for freegold every day!",
+      "tags": ["casino"],
+      "rating": {},
+      "files": []
+    }
+  ]
+}

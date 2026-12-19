@@ -1,0 +1,14 @@
+# Username / clan-name policy.
+min_len = 3
+max_len = 16
+allowed_scripts = ["latin", "cyrillic", "greek"]
+allow_mixed_script = false
+allowed_punct = "_-."
+max_digit_run = 4
+# Reserved words and staff handles nobody may impersonate.
+reserved = ["admin", "moderator", "support", "official", "gamemaster", "system"]
+staff = ["nova_gm", "devlead_kai"]
+# Edit distance (on confusable skeletons) still counted as impersonation.
+max_distance = 1
+# Chat filter reused for the name blocklist (path relative to this file).
+filter = "filter.toml"

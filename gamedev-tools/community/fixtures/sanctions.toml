@@ -1,0 +1,51 @@
+# Sanction ladder: points decay with a half-life; the highest step whose
+# min_points is reached applies.
+half_life_days = 30.0
+
+[[violations]]
+name = "spam"
+points = 1.0
+
+[[violations]]
+name = "profanity"
+points = 1.0
+
+[[violations]]
+name = "harassment"
+points = 3.0
+
+[[violations]]
+name = "cheating"
+points = 8.0
+
+[[violations]]
+name = "fraud"
+points = 10.0
+
+[[ladder]]
+min_points = 1.0
+action = "warning"
+
+[[ladder]]
+min_points = 2.5
+action = "mute"
+hours = 24.0
+
+[[ladder]]
+min_points = 5.0
+action = "mute"
+hours = 72.0
+
+[[ladder]]
+min_points = 8.0
+action = "suspend"
+hours = 168.0
+
+[[ladder]]
+min_points = 14.0
+action = "suspend"
+hours = 720.0
+
+[[ladder]]
+min_points = 20.0
+action = "ban"

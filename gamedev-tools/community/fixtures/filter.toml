@@ -1,0 +1,48 @@
+# Chat filter configuration (mild placeholder vocabulary only).
+allowlist = ["scampi", "scamper", "scampering"]
+
+[actions]
+low = "flag"
+medium = "mask"
+high = "block"
+
+[[terms]]
+term = "badword"
+category = "profanity"
+severity = "medium"
+
+[[terms]]
+term = "frick"
+category = "profanity"
+severity = "low"
+
+[[terms]]
+term = "meanie"
+category = "harassment"
+severity = "low"
+
+[[terms]]
+term = "noob"
+category = "harassment"
+severity = "low"
+whole_word = true
+
+[[terms]]
+term = "loser"
+category = "harassment"
+severity = "medium"
+
+[[terms]]
+term = "scam"
+category = "fraud"
+severity = "high"
+
+[[terms]]
+term = "scamlink"
+category = "fraud"
+severity = "high"
+
+[[terms]]
+term = "freegold"
+category = "fraud"
+severity = "high"

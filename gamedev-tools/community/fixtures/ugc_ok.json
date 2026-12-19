@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "id": "lvl-001",
+      "kind": "level",
+      "name": "Frost Peak Time Trial",
+      "description": "A short racing course over icy bridges. Beat the ghost to unlock a badge.",
+      "tags": ["singleplayer", "racing"],
+      "rating": {},
+      "files": [{"path": "frost_peak.map", "size_bytes": 4200000}, {"path": "preview.png", "size_bytes": 350000}]
+    },
+    {
+      "id": "mod-007",
+      "kind": "mod",
+      "name": "Haunted Harbor Skins",
+      "description": "Spooky cosmetic skins for the harbor map, with new ambient sounds and fog effects.",
+      "tags": ["cosmetic", "horror"],
+      "rating": {"fear": true},
+      "files": [{"path": "skins/harbor.pak", "size_bytes": 64000000}]
+    },
+    {
+      "id": "txt-042",
+      "kind": "text",
+      "name": "Guild recruitment post",
+      "description": "Friendly coop guild looking for players who love scampi and puzzles.",
+      "tags": ["coop"],
+      "rating": {},
+      "files": [{"path": "post.md", "size_bytes": 900}]
+    }
+  ]
+}

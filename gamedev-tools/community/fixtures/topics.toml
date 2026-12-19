@@ -1,0 +1,7 @@
+# Topic keywords for per-topic sentiment.
+[topics]
+matchmaking = ["matchmaking", "queue", "mmr", "ranked", "teammates"]
+performance = ["fps", "lag", "laggy", "crash", "crashes", "crashing", "loading", "stutter"]
+economy = ["price", "prices", "shop", "gold", "grindy", "expensive", "rewards"]
+balance = ["nerf", "nerfed", "buff", "op", "balance", "balanced", "meta"]
+content = ["map", "maps", "event", "season", "quest", "story"]

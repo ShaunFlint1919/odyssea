@@ -1,0 +1,17 @@
+# Older, weaker filter config used as the regression baseline.
+allowlist = []
+
+[[terms]]
+term = "badword"
+category = "profanity"
+severity = "medium"
+
+[[terms]]
+term = "meanie"
+category = "harassment"
+severity = "low"
+
+[[terms]]
+term = "scam"
+category = "fraud"
+severity = "high"
