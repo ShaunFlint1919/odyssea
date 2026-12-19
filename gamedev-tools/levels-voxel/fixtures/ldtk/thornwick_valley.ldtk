@@ -1,0 +1,525 @@
+{
+ "__header__": {
+  "fileType": "LDtk Project JSON",
+  "app": "LDtk",
+  "doc": "https://ldtk.io/json",
+  "schema": "https://ldtk.io/files/JSON_SCHEMA.json",
+  "appAuthor": "lvx fixtures",
+  "appVersion": "1.5.3",
+  "url": "https://ldtk.io"
+ },
+ "iid": "proj-thornwick",
+ "jsonVersion": "1.5.3",
+ "worldLayout": "Free",
+ "worldGridWidth": 80,
+ "worldGridHeight": 48,
+ "defaultGridSize": 8,
+ "bgColor": "#40465B",
+ "externalLevels": false,
+ "defs": {
+  "layers": [
+   {
+    "__type": "Entities",
+    "identifier": "Actors",
+    "type": "Entities",
+    "uid": 2,
+    "gridSize": 8,
+    "intGridValues": []
+   },
+   {
+    "__type": "IntGrid",
+    "identifier": "Terrain",
+    "type": "IntGrid",
+    "uid": 1,
+    "gridSize": 8,
+    "intGridValues": [
+     {
+      "value": 1,
+      "identifier": "rock",
+      "color": "#6B5B4B"
+     },
+     {
+      "value": 2,
+      "identifier": "moss",
+      "color": "#4B8B3B"
+     },
+     {
+      "value": 3,
+      "identifier": "water",
+      "color": "#3B6BBB"
+     }
+    ]
+   }
+  ],
+  "entities": [
+   {
+    "identifier": "Hero",
+    "uid": 10,
+    "width": 8,
+    "height": 16,
+    "pivotX": 0,
+    "pivotY": 0,
+    "color": "#E0C040",
+    "fieldDefs": [
+     {
+      "identifier": "lives",
+      "uid": 100,
+      "__type": "Int",
+      "canBeNull": false,
+      "isArray": false
+     }
+    ]
+   },
+   {
+    "identifier": "Lever",
+    "uid": 11,
+    "width": 8,
+    "height": 8,
+    "pivotX": 0,
+    "pivotY": 0,
+    "color": "#C04040",
+    "fieldDefs": [
+     {
+      "identifier": "opens",
+      "uid": 101,
+      "__type": "EntityRef",
+      "canBeNull": false,
+      "isArray": false
+     },
+     {
+      "identifier": "label",
+      "uid": 102,
+      "__type": "String",
+      "canBeNull": true,
+      "isArray": false
+     }
+    ]
+   },
+   {
+    "identifier": "Gate",
+    "uid": 12,
+    "width": 8,
+    "height": 16,
+    "pivotX": 0,
+    "pivotY": 0,
+    "color": "#4040C0",
+    "fieldDefs": [
+     {
+      "identifier": "locked",
+      "uid": 103,
+      "__type": "Bool",
+      "canBeNull": false,
+      "isArray": false
+     }
+    ]
+   },
+   {
+    "identifier": "Signpost",
+    "uid": 13,
+    "width": 8,
+    "height": 8,
+    "pivotX": 0,
+    "pivotY": 0,
+    "color": "#A0A0A0",
+    "fieldDefs": [
+     {
+      "identifier": "links",
+      "uid": 104,
+      "__type": "Array<EntityRef>",
+      "canBeNull": true,
+      "isArray": true
+     }
+    ]
+   }
+  ],
+  "tilesets": [],
+  "enums": [],
+  "externalEnums": [],
+  "levelFields": []
+ },
+ "levels": [
+  {
+   "identifier": "Thornwick_Meadow",
+   "iid": "a1f0c3e2-0001-4000-8000-000000000001",
+   "uid": 0,
+   "worldX": 0,
+   "worldY": 0,
+   "worldDepth": 0,
+   "pxWid": 80,
+   "pxHei": 48,
+   "__bgColor": "#40465B",
+   "fieldInstances": [],
+   "layerInstances": [
+    {
+     "__identifier": "Actors",
+     "__type": "Entities",
+     "__cWid": 10,
+     "__cHei": 6,
+     "__gridSize": 8,
+     "__opacity": 1,
+     "__pxTotalOffsetX": 0,
+     "__pxTotalOffsetY": 0,
+     "iid": "a1f0c3e2-0001-4000-8000-000000000001-actors",
+     "levelId": 0,
+     "layerDefUid": 2,
+     "pxOffsetX": 0,
+     "pxOffsetY": 0,
+     "visible": true,
+     "intGridCsv": [],
+     "autoLayerTiles": [],
+     "gridTiles": [],
+     "entityInstances": [
+      {
+       "__identifier": "Hero",
+       "__grid": [
+        1,
+        3
+       ],
+       "__pivot": [
+        0,
+        0
+       ],
+       "__tags": [],
+       "__smartColor": "#FFCC00",
+       "iid": "e-hero",
+       "width": 8,
+       "height": 16,
+       "defUid": 10,
+       "px": [
+        8,
+        24
+       ],
+       "fieldInstances": [
+        {
+         "__identifier": "lives",
+         "__type": "Int",
+         "__value": 3,
+         "__tile": null,
+         "defUid": 100,
+         "realEditorValues": []
+        }
+       ]
+      },
+      {
+       "__identifier": "Lever",
+       "__grid": [
+        5,
+        4
+       ],
+       "__pivot": [
+        0,
+        0
+       ],
+       "__tags": [],
+       "__smartColor": "#FFCC00",
+       "iid": "e-lever",
+       "width": 8,
+       "height": 8,
+       "defUid": 11,
+       "px": [
+        40,
+        32
+       ],
+       "fieldInstances": [
+        {
+         "__identifier": "opens",
+         "__type": "EntityRef",
+         "__value": {
+          "entityIid": "e-gate",
+          "layerIid": "a1f0c3e2-0002-4000-8000-000000000002-actors",
+          "levelIid": "a1f0c3e2-0002-4000-8000-000000000002",
+          "worldIid": "w"
+         },
+         "__tile": null,
+         "defUid": 101,
+         "realEditorValues": []
+        },
+        {
+         "__identifier": "label",
+         "__type": "String",
+         "__value": "Old crank",
+         "__tile": null,
+         "defUid": 102,
+         "realEditorValues": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "__identifier": "Terrain",
+     "__type": "IntGrid",
+     "__cWid": 10,
+     "__cHei": 6,
+     "__gridSize": 8,
+     "__opacity": 1,
+     "__pxTotalOffsetX": 0,
+     "__pxTotalOffsetY": 0,
+     "iid": "a1f0c3e2-0001-4000-8000-000000000001-terrain",
+     "levelId": 0,
+     "layerDefUid": 1,
+     "pxOffsetX": 0,
+     "pxOffsetY": 0,
+     "visible": true,
+     "intGridCsv": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "autoLayerTiles": [],
+     "gridTiles": [],
+     "entityInstances": []
+    }
+   ]
+  },
+  {
+   "identifier": "Thornwick_Ford",
+   "iid": "a1f0c3e2-0002-4000-8000-000000000002",
+   "uid": 1,
+   "worldX": 80,
+   "worldY": 0,
+   "worldDepth": 0,
+   "pxWid": 80,
+   "pxHei": 48,
+   "__bgColor": "#40465B",
+   "fieldInstances": [],
+   "layerInstances": [
+    {
+     "__identifier": "Actors",
+     "__type": "Entities",
+     "__cWid": 10,
+     "__cHei": 6,
+     "__gridSize": 8,
+     "__opacity": 1,
+     "__pxTotalOffsetX": 0,
+     "__pxTotalOffsetY": 0,
+     "iid": "a1f0c3e2-0002-4000-8000-000000000002-actors",
+     "levelId": 1,
+     "layerDefUid": 2,
+     "pxOffsetX": 0,
+     "pxOffsetY": 0,
+     "visible": true,
+     "intGridCsv": [],
+     "autoLayerTiles": [],
+     "gridTiles": [],
+     "entityInstances": [
+      {
+       "__identifier": "Gate",
+       "__grid": [
+        8,
+        3
+       ],
+       "__pivot": [
+        0,
+        0
+       ],
+       "__tags": [],
+       "__smartColor": "#FFCC00",
+       "iid": "e-gate",
+       "width": 8,
+       "height": 16,
+       "defUid": 12,
+       "px": [
+        64,
+        24
+       ],
+       "fieldInstances": [
+        {
+         "__identifier": "locked",
+         "__type": "Bool",
+         "__value": true,
+         "__tile": null,
+         "defUid": 103,
+         "realEditorValues": []
+        }
+       ]
+      },
+      {
+       "__identifier": "Signpost",
+       "__grid": [
+        2,
+        4
+       ],
+       "__pivot": [
+        0,
+        0
+       ],
+       "__tags": [],
+       "__smartColor": "#FFCC00",
+       "iid": "e-sign",
+       "width": 8,
+       "height": 8,
+       "defUid": 13,
+       "px": [
+        16,
+        32
+       ],
+       "fieldInstances": [
+        {
+         "__identifier": "links",
+         "__type": "Array<EntityRef>",
+         "__value": [
+          {
+           "entityIid": "e-hero",
+           "layerIid": "a1f0c3e2-0001-4000-8000-000000000001-actors",
+           "levelIid": "a1f0c3e2-0001-4000-8000-000000000001",
+           "worldIid": "w"
+          },
+          {
+           "entityIid": "e-gate",
+           "layerIid": "a1f0c3e2-0002-4000-8000-000000000002-actors",
+           "levelIid": "a1f0c3e2-0002-4000-8000-000000000002",
+           "worldIid": "w"
+          }
+         ],
+         "__tile": null,
+         "defUid": 104,
+         "realEditorValues": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "__identifier": "Terrain",
+     "__type": "IntGrid",
+     "__cWid": 10,
+     "__cHei": 6,
+     "__gridSize": 8,
+     "__opacity": 1,
+     "__pxTotalOffsetX": 0,
+     "__pxTotalOffsetY": 0,
+     "iid": "a1f0c3e2-0002-4000-8000-000000000002-terrain",
+     "levelId": 1,
+     "layerDefUid": 1,
+     "pxOffsetX": 0,
+     "pxOffsetY": 0,
+     "visible": true,
+     "intGridCsv": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      3,
+      3,
+      3,
+      3,
+      1,
+      1,
+      1
+     ],
+     "autoLayerTiles": [],
+     "gridTiles": [],
+     "entityInstances": []
+    }
+   ]
+  }
+ ],
+ "worlds": []
+}

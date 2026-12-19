@@ -1,0 +1,53 @@
+{
+ "type": "map",
+ "version": "1.10",
+ "orientation": "orthogonal",
+ "infinite": true,
+ "width": 8,
+ "height": 4,
+ "tilewidth": 8,
+ "tileheight": 8,
+ "tilesets": [
+  {
+   "firstgid": 1,
+   "name": "sky_islands",
+   "tilecount": 4,
+   "columns": 2,
+   "tilewidth": 8,
+   "tileheight": 8,
+   "image": "sky.png",
+   "imagewidth": 16,
+   "imageheight": 16
+  }
+ ],
+ "layers": [
+  {
+   "type": "tilelayer",
+   "id": 1,
+   "name": "islands",
+   "x": 0,
+   "y": 0,
+   "width": 8,
+   "height": 4,
+   "startx": -4,
+   "starty": 0,
+   "encoding": "base64",
+   "chunks": [
+    {
+     "x": -4,
+     "y": 0,
+     "width": 4,
+     "height": 4,
+     "data": "AQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAABAAAAAQAAAA=="
+    },
+    {
+     "x": 0,
+     "y": 4,
+     "width": 4,
+     "height": 4,
+     "data": "AAAAAAIAAAACAAAAAAAAAAIAAAADAAAAAwAAAAIAAAACAAAAAwAAAAMAAAACAAAAAAAAAAIAAAACAAAAAAAAAA=="
+    }
+   ]
+  }
+ ]
+}
