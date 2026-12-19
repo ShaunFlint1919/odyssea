@@ -1,0 +1,48 @@
+# Limited banner with full odds disclosure. Base SSR rate 0.6%, soft pity from
+# pull 74 (+6%/pull), hard pity at 90, featured 50/50 with guarantee after a loss.
+root = "banner"
+
+[tables.banner]
+entries = [
+  { item = "featured_hero", rarity = "ssr", weight = 30 },
+  { table = "ssr_standard", rarity = "ssr", weight = 30 },
+  { table = "sr_pool", rarity = "sr", weight = 510 },
+  { table = "r_pool", rarity = "r", weight = 9430 },
+]
+
+[tables.ssr_standard]
+entries = [
+  { item = "std_knight", weight = 1 },
+  { item = "std_archer", weight = 1 },
+  { item = "std_mage", weight = 1 },
+]
+
+[tables.sr_pool]
+entries = [
+  { item = "sr_rogue", weight = 1 },
+  { item = "sr_cleric", weight = 1 },
+  { item = "sr_bard", weight = 1 },
+]
+
+[tables.r_pool]
+entries = [
+  { item = "r_sword", weight = 1 },
+  { item = "r_shield", weight = 1 },
+]
+
+[pity]
+rarity = "ssr"
+hard = 90
+soft_start = 74
+soft_increment = 0.06
+featured = "featured_hero"
+featured_rate = 0.5
+guarantee_after_loss = true
+
+[disclosed]
+tolerance_abs = 0.00005
+require_full_disclosure = true
+hard_pity = 90
+consolidated_rate = 0.016
+rarity_rates = { ssr = 0.006, sr = 0.051, r = 0.943 }
+rates = { featured_hero = 0.003, std_knight = 0.001, std_archer = 0.001, std_mage = 0.001, sr_rogue = 0.017, sr_cleric = 0.017, sr_bard = 0.017, r_sword = 0.4715, r_shield = 0.4715 }

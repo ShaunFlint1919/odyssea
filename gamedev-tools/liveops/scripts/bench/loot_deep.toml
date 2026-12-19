@@ -1,0 +1,31 @@
+# Deep pity chain for benchmarking the exact Markov DP: rare base rate, soft pity late,
+# hard pity at 2000 pulls, featured 50/50 with a guarantee after a loss.
+root = "banner"
+
+[tables.banner]
+entries = [
+  { item = "featured_hero", rarity = "ssr", weight = 1 },
+  { table = "ssr_standard", rarity = "ssr", weight = 1 },
+  { table = "common", rarity = "r", weight = 9998 },
+]
+
+[tables.ssr_standard]
+entries = [
+  { item = "std_knight", weight = 1 },
+  { item = "std_mage", weight = 1 },
+]
+
+[tables.common]
+entries = [
+  { item = "r_sword", weight = 1 },
+  { item = "r_shield", weight = 1 },
+]
+
+[pity]
+rarity = "ssr"
+hard = 2000
+soft_start = 1500
+soft_increment = 0.002
+featured = "featured_hero"
+featured_rate = 0.5
+guarantee_after_loss = true

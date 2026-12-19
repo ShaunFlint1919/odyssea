@@ -1,0 +1,7 @@
+{
+  "bounds": [0, 0, 2048, 2048],
+  "view_distance": 900,
+  "budget": {"memory_mb": 64, "max_cell_memory_mb": 16, "max_objects_per_cell": 50},
+  "candidate_cells": [128, 256, 512],
+  "objects": []
+}

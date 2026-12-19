@@ -1,0 +1,87 @@
+# A balanced two-currency economy: soft gold with healthy sinks, premium gems
+# earned slowly and bought by payers, converted into gold.
+days = 60
+players_per_archetype = 150
+
+[[currencies]]
+name = "gold"
+starting = 500.0
+
+[[currencies]]
+name = "gems"
+premium = true
+starting = 50.0
+
+[[sources]]
+name = "quest_reward"
+currency = "gold"
+amount = 150.0
+growth = 0.01          # rewards scale gently with progression
+
+[[sources]]
+name = "daily_login"
+currency = "gems"
+amount = 8.0
+per = "day"
+
+[[sinks]]
+name = "gear_upgrade"
+currency = "gold"
+amount = 220.0
+chance = 0.3
+growth = 0.012
+
+[[sinks]]
+name = "repair"
+currency = "gold"
+amount = 40.0
+chance = 0.5
+
+[[sinks]]
+name = "energy_refill"
+currency = "gems"
+amount = 30.0
+chance = 0.1
+per = "day"
+
+[[converters]]
+name = "gem_to_gold_pack"
+from = "gems"
+from_amount = 50.0
+to = "gold"
+to_amount = 2500.0
+chance = 0.03
+per = "day"
+
+[[archetypes]]
+name = "casual"
+sessions_per_day = 1.5
+spend_mult = 0.9
+
+[[archetypes]]
+name = "core"
+sessions_per_day = 3.5
+earn_mult = 1.1
+spend_mult = 1.1
+
+[[archetypes]]
+name = "payer"
+sessions_per_day = 2.5
+spend_mult = 1.1
+purchase = { currency = "gems", amount = 300.0, chance_per_day = 0.05 }
+
+[[items]]
+name = "epic_sword"
+currency = "gold"
+cost = 3000.0
+max_days = 30
+
+[[items]]
+name = "premium_skin"
+currency = "gems"
+cost = 180.0
+max_days = 45
+
+[thresholds]
+max_daily_inflation = 0.03
+min_sink_ratio = 0.25

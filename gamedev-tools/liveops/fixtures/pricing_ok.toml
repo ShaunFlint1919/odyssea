@@ -1,0 +1,36 @@
+# Store price matrix: USD base tiers mapped to local price points.
+base_currency = "USD"
+base_prices = [0.99, 1.99, 4.99, 9.99, 19.99, 49.99, 99.99]
+max_deviation = 0.15
+
+[currencies.EUR]
+rate = 0.92
+mode = "charm"
+charm_ending = 0.99
+
+[currencies.GBP]
+rate = 0.79
+mode = "charm"
+charm_ending = 0.99
+max_deviation = 0.3        # store minimum is 0.99, so the low tiers sit above the exchange rate
+
+[currencies.JPY]
+rate = 150.0
+mode = "ladder"
+decimals = 0
+ladder = [160, 300, 480, 700, 800, 1500, 3000, 7800, 15800]
+
+[currencies.INR]
+rate = 83.0
+ppp = 0.35                 # purchasing-power adjustment
+mode = "step"
+step = 10
+charm_offset = 1           # 29, 69, 149 ...
+decimals = 0
+max_deviation = 0.2
+
+[currencies.BRL]
+rate = 5.0
+ppp = 0.6
+mode = "charm"
+charm_ending = 0.90

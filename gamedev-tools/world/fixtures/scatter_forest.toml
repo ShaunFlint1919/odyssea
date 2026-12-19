@@ -1,0 +1,30 @@
+# Forest scatter over a 256x256 m area. Masks are relative to this file.
+width = 256.0
+height = 256.0
+
+[[layer]]
+name = "boulders"
+min_distance = 24.0
+clearance = 3.0
+max_slope = 40.0
+min_height = 0.3
+scale = [0.8, 1.6]
+
+[[layer]]
+name = "trees"
+min_distance = 6.0
+clearance = 1.5
+mask = "mask.png"
+max_slope = 30.0
+min_height = 0.3
+max_height = 0.85
+min_count = 100
+scale = [0.9, 1.3]
+
+[[layer]]
+name = "bushes"
+min_distance = 3.0
+clearance = 0.6
+density = 0.5
+max_slope = 35.0
+min_height = 0.3

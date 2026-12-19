@@ -1,0 +1,9 @@
+# Fails validation: the tree layer demands far more instances than fit at this spacing.
+width = 64.0
+height = 64.0
+
+[[layer]]
+name = "trees"
+min_distance = 8.0
+clearance = 2.0
+min_count = 500

@@ -1,0 +1,24 @@
+[workspace]
+
+[package]
+name = "gdt-liveops"
+version = "0.1.0"
+edition = "2021"
+description = "Analytics, live-ops, game-economy and monetization command-line tools"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "gdt_liveops"
+path = "src/lib.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+anyhow = "1"
+thiserror = "2"
+
+[lints.rust]
+unsafe_code = "forbid"

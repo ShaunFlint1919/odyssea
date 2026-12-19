@@ -1,0 +1,17 @@
+# Broken tileset: "wall" and "floor" may only touch horizontally and nothing is allowed
+# vertically, so any map taller than one row is unsolvable.
+[[tile]]
+name = "wall"
+glyph = "#"
+[[tile]]
+name = "floor"
+glyph = "."
+
+[[rule]]
+a = "wall"
+b = "floor"
+dir = "horizontal"
+[[rule]]
+a = "floor"
+b = "floor"
+dir = "right"

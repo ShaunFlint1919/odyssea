@@ -1,0 +1,21 @@
+{
+  "start": "entrance",
+  "goal": "throne",
+  "rooms": ["entrance", "hall", "library", "armory", "crypt", "tower", "throne"],
+  "edges": [
+    {"from": "entrance", "to": "hall"},
+    {"from": "hall", "to": "library"},
+    {"from": "hall", "to": "armory", "requires": ["iron_key"]},
+    {"from": "library", "to": "crypt", "requires": ["lantern"]},
+    {"from": "armory", "to": "tower", "requires": ["grapple"]},
+    {"from": "tower", "to": "hall", "oneway": true},
+    {"from": "hall", "to": "throne", "requires": ["crown_key", "grapple"]}
+  ],
+  "items": [
+    {"name": "lantern", "room": "library"},
+    {"name": "iron_key", "room": "crypt"},
+    {"name": "grapple", "room": "armory"},
+    {"name": "crown_key", "room": "tower"},
+    {"name": "gold", "room": "entrance"}
+  ]
+}

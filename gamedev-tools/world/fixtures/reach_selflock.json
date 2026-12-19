@@ -1,0 +1,12 @@
+{
+  "start": "yard",
+  "goal": "keep",
+  "rooms": ["yard", "vault", "keep"],
+  "edges": [
+    {"from": "yard", "to": "vault", "requires": ["vault_key"]},
+    {"from": "yard", "to": "keep", "requires": ["vault_key"]}
+  ],
+  "items": [
+    {"name": "vault_key", "room": "vault"}
+  ]
+}

@@ -1,0 +1,41 @@
+# Telemetry schema for ops-events validate.
+accepted_versions = [2]
+# Never allowed anywhere in an event (any nesting depth).
+pii_denylist = ["email", "phone", "ip", "ip_address", "full_name", "device_id_raw"]
+min_ts = 1700000000   # 2023-11-14
+max_ts = 1900000000   # 2030-03-17
+max_out_of_order_secs = 300
+
+[envelope]
+event_id = "string"
+platform = "string"
+
+[envelope_enums]
+platform = ["ios", "android", "pc"]
+
+[events.install]
+optional = { source = "string" }
+enums = { source = ["organic", "paid", "referral"] }
+
+[events.session_start]
+required = { session_id = "string" }
+
+[events.session_end]
+required = { session_id = "string", duration_s = "int" }
+ranges = { duration_s = [0.0, 86400.0] }
+
+[events.tutorial_complete]
+optional = { duration_s = "int" }
+
+[events.level_complete]
+required = { level = "int" }
+ranges = { level = [1.0, 10000.0] }
+
+[events.store_open]
+optional = { session_id = "string" }
+
+[events.purchase]
+required = { sku = "string", amount_usd = "number" }
+optional = { currency = "string" }
+enums = { sku = ["gems_small", "gems_medium", "gems_large", "starter_pack"] }
+ranges = { amount_usd = [0.0, 500.0] }

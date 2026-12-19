@@ -1,0 +1,10 @@
+{
+  "economy": { "gold_per_quest": 120, "gem_refill_cost": 30, "daily_login_gems": 8 },
+  "iap": { "starter_pack_sku": "starter_pack_v1" },
+  "features": {
+    "new_shop": { "enabled": false, "slots": 4 },
+    "photo_mode": { "enabled": true }
+  },
+  "ads": { "interstitial_cooldown_s": 180 },
+  "ui": { "theme": "winter", "show_news": true }
+}

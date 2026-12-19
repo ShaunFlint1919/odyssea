@@ -1,0 +1,32 @@
+# Broken calendar: overlapping banners, a gem flood, a 5-day dead zone, a
+# maintenance window that swallows an event ending, and a JP rollover hazard.
+horizon_start = "2027-01-01T00:00:00Z"
+horizon_end = "2027-01-31T00:00:00Z"
+max_gap_hours = 48
+regions = { na_west = -480, japan = 540 }
+daily_caps = { gems = 400 }
+
+[[events]]
+id = "new_year_banner"
+start = "2027-01-01T00:00:00Z"
+end = "2027-01-10T15:30:00Z"    # 00:30 next day in Japan
+exclusive_group = "gacha_banner"
+rewards = { gems = 1400 }
+
+[[events]]
+id = "surprise_banner"
+start = "2027-01-09T00:00:00Z"
+end = "2027-01-14T00:00:00Z"
+exclusive_group = "gacha_banner"
+rewards = { gems = 3000 }       # 600 gems/day on its own
+
+[[events]]
+id = "late_month_cup"
+start = "2027-01-19T00:00:00Z"
+end = "2027-01-31T00:00:00Z"
+rewards = { gems = 1200 }
+
+[[maintenance]]
+start = "2027-01-30T22:00:00Z"
+end = "2027-01-31T02:00:00Z"
+note = "server migration"

@@ -1,0 +1,11 @@
+{
+  "economy": { "gold_per_quest": 600, "gem_refill_cost": "30" },
+  "iap": { "starter_pack_sku": "starter_pack_v2" },
+  "features": {
+    "new_shop": { "enabled": true, "slots": 6 },
+    "photo_mode": { "enabled": true },
+    "raid_boss": { "max_players": 8 }
+  },
+  "ads": { "interstitial_cooldown_s": 60 },
+  "ui": { "theme": "spring", "show_news": true }
+}

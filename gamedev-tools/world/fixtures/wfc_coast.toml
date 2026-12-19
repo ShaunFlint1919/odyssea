@@ -1,0 +1,62 @@
+# Coastline tileset: deep water -> shallows -> sand -> grass -> forest / hills.
+[[tile]]
+name = "deep"
+glyph = "~"
+weight = 3.0
+[[tile]]
+name = "shallow"
+glyph = "-"
+weight = 1.5
+[[tile]]
+name = "sand"
+glyph = ":"
+weight = 1.0
+[[tile]]
+name = "grass"
+glyph = "."
+weight = 4.0
+[[tile]]
+name = "forest"
+glyph = "T"
+weight = 2.0
+[[tile]]
+name = "hill"
+glyph = "^"
+weight = 0.7
+
+[[rule]]
+a = "deep"
+b = "deep"
+[[rule]]
+a = "deep"
+b = "shallow"
+[[rule]]
+a = "shallow"
+b = "shallow"
+[[rule]]
+a = "shallow"
+b = "sand"
+[[rule]]
+a = "sand"
+b = "sand"
+[[rule]]
+a = "sand"
+b = "grass"
+[[rule]]
+a = "grass"
+b = "grass"
+[[rule]]
+a = "grass"
+b = "forest"
+[[rule]]
+a = "forest"
+b = "forest"
+[[rule]]
+a = "grass"
+b = "hill"
+[[rule]]
+a = "forest"
+b = "hill"
+[[rule]]
+a = "hill"
+b = "hill"

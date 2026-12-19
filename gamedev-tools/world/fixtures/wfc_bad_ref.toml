@@ -1,0 +1,7 @@
+# Parse/usage error: rule references a tile that does not exist (exit 2).
+[[tile]]
+name = "grass"
+glyph = "."
+[[rule]]
+a = "grass"
+b = "lava"

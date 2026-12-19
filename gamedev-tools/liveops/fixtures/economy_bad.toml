@@ -1,0 +1,50 @@
+# A broken economy: quest rewards compound 8%/day (runaway inflation), gems
+# have no sink (hoarding), and "event_tokens" never flow at all (dead currency).
+days = 45
+players_per_archetype = 100
+
+[[currencies]]
+name = "gold"
+
+[[currencies]]
+name = "gems"
+premium = true
+
+[[currencies]]
+name = "event_tokens"
+
+[[sources]]
+name = "quest_reward"
+currency = "gold"
+amount = 100.0
+growth = 0.08
+
+[[sources]]
+name = "daily_login"
+currency = "gems"
+amount = 10.0
+per = "day"
+
+[[sinks]]
+name = "gear_upgrade"
+currency = "gold"
+amount = 250.0
+chance = 0.4
+
+[[archetypes]]
+name = "casual"
+sessions_per_day = 1.5
+
+[[archetypes]]
+name = "core"
+sessions_per_day = 3.0
+
+[[items]]
+name = "legendary_mount"
+currency = "event_tokens"
+cost = 500.0
+max_days = 14
+
+[thresholds]
+max_daily_inflation = 0.03
+min_sink_ratio = 0.25

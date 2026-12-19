@@ -1,0 +1,36 @@
+# Misleading banner: the store page advertises a 1% featured rate and a hard
+# pity of 80, but the tables give 0.3% and pity is configured at 90.
+# "std_mage" is not disclosed at all.
+root = "banner"
+
+[tables.banner]
+entries = [
+  { item = "featured_hero", rarity = "ssr", weight = 30 },
+  { table = "ssr_standard", rarity = "ssr", weight = 30 },
+  { table = "rest", rarity = "r", weight = 9940 },
+]
+
+[tables.ssr_standard]
+entries = [
+  { item = "std_knight", weight = 1 },
+  { item = "std_archer", weight = 1 },
+  { item = "std_mage", weight = 1 },
+]
+
+[tables.rest]
+entries = [{ item = "r_sword", weight = 1 }]
+
+[pity]
+rarity = "ssr"
+hard = 90
+featured = "featured_hero"
+featured_rate = 0.5
+guarantee_after_loss = false
+
+[disclosed]
+tolerance_abs = 0.0001
+require_full_disclosure = true
+hard_pity = 80
+consolidated_rate = 0.02
+rarity_rates = { ssr = 0.006 }
+rates = { featured_hero = 0.01, std_knight = 0.001, std_archer = 0.001, r_sword = 0.994 }

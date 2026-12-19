@@ -1,0 +1,19 @@
+# Broken matrix: the JPY ladder is missing the mid tiers, so 4.99 and 9.99
+# collapse onto far-away points; IDR has a step far too coarse for small tiers.
+base_currency = "USD"
+base_prices = [0.99, 4.99, 9.99, 19.99]
+max_deviation = 0.15
+
+[currencies.JPY]
+rate = 150.0
+mode = "ladder"
+decimals = 0
+ladder = [160, 3000, 6000]
+
+[currencies.IDR]
+rate = 15500.0
+ppp = 0.4
+mode = "step"
+step = 50000
+charm_offset = 1
+decimals = 0

@@ -1,0 +1,19 @@
+# Remote-config change policy.
+forbid_type_change = true
+forbid_high_risk_removal = true
+
+[risk]
+high = ["economy.*", "iap.*", "gacha.*"]
+medium = ["features.*", "ads.*", "matchmaking.*"]
+numeric_change_escalation = 0.5     # >50% numeric change bumps risk one level
+
+[rollout]
+high = [1, 5, 25, 50, 100]
+medium = [10, 50, 100]
+low = [100]
+hold_hours = { high = 24, medium = 12, low = 0 }
+
+[kill_switch]
+required_for = ["features.*"]
+depth = 2              # features.<name>.enabled
+suffix = "enabled"

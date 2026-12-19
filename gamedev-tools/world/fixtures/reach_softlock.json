@@ -1,0 +1,13 @@
+{
+  "start": "camp",
+  "goal": "summit",
+  "rooms": ["camp", "ravine", "cave", "summit"],
+  "edges": [
+    {"from": "camp", "to": "ravine", "oneway": true},
+    {"from": "camp", "to": "cave"},
+    {"from": "ravine", "to": "summit", "requires": ["rope"]}
+  ],
+  "items": [
+    {"name": "rope", "room": "cave"}
+  ]
+}
