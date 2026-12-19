@@ -1,0 +1,41 @@
+{
+  "external_keys": ["enemy_visible", "health", "heard_noise"],
+  "root": {
+    "type": "selector", "name": "guard_root",
+    "children": [
+      {
+        "type": "sequence", "name": "flee_when_hurt",
+        "children": [
+          {"type": "condition", "name": "low_health", "key": "health", "op": "lt", "value": 25},
+          {"type": "action", "name": "run_to_cover", "ticks": 3, "writes": {"in_cover": true}}
+        ]
+      },
+      {
+        "type": "sequence", "name": "fight",
+        "children": [
+          {"type": "condition", "name": "sees_enemy", "key": "enemy_visible"},
+          {"type": "action", "name": "aim", "ticks": 2},
+          {"type": "action", "name": "shoot", "writes": {"last_shot": true}}
+        ]
+      },
+      {
+        "type": "sequence", "name": "investigate",
+        "children": [
+          {"type": "condition", "name": "heard_something", "key": "heard_noise"},
+          {"type": "action", "name": "walk_to_noise", "ticks": 2, "writes": {"heard_noise": false}},
+          {"type": "set", "name": "mark_searched", "key": "searched", "value": true}
+        ]
+      },
+      {
+        "type": "sequence", "name": "rest",
+        "children": [
+          {"type": "condition", "name": "is_safe", "key": "in_cover"},
+          {"type": "condition", "name": "after_search", "key": "searched", "op": "exists"},
+          {"type": "condition", "name": "no_recent_shot", "key": "last_shot", "op": "ne", "value": true},
+          {"type": "wait", "name": "catch_breath", "ticks": 2}
+        ]
+      },
+      {"type": "repeat", "name": "patrol_loop", "count": 2, "child": {"type": "action", "name": "patrol_step"}}
+    ]
+  }
+}

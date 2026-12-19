@@ -1,0 +1,9 @@
+# Matches the sheet packed from flipbook_spark frames (15 frames, 4x4, 1px gutter).
+rows = 4
+cols = 4
+frames = 15
+fps = 30.0
+pad = 1
+frame_size = [64, 64]
+looping = false
+max_pop = 0.25

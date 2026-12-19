@@ -1,0 +1,8 @@
+{
+  "inventory.items": "{count, plural, =0 {Сумка пуста} one {У вас # предмет} few {У вас # предмета} many {У вас # предметов} other {У вас # предмета}}",
+  "quest.reward": "{player} получает {xp, number} опыта",
+  "party.invite": "{gender, select, female {{name} приглашает вас в группу} male {{name} приглашает вас в группу} other {{name} приглашает вас в группу}}",
+  "race.place": "Вы финишировали {place, selectordinal, other {#-м}}!",
+  "save.time": "Последнее сохранение: {when, time, short}",
+  "shop.quote": "Нажмите '{A}', чтобы купить"
+}

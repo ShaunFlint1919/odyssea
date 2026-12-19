@@ -1,0 +1,25 @@
+lut_width = 256
+
+[[gradient]]
+name = "fire_core"
+interp = "smooth"
+alpha = "decreasing"
+keys = [
+  { t = 0.0, c = "#fffbe0ff" },
+  { t = 0.25, c = "#ffc04aee" },
+  { t = 0.6, c = "#e0401088" },
+  { t = 1.0, c = [0.2, 0.02, 0.0, 0.0] },
+]
+
+[[gradient]]
+name = "toxic_glow"
+interp = "linear"
+hdr = true
+keys = [ { t = 0.0, c = [0.2, 2.5, 0.4, 1.0] }, { t = 1.0, c = [0.05, 0.6, 0.1, 1.0] } ]
+
+[[curve]]
+name = "puff_size"
+interp = "smooth"
+range = [0.0, 1.5]
+monotonic = "increasing"
+keys = [ { t = 0.0, v = 0.2 }, { t = 0.4, v = 1.1 }, { t = 1.0, v = 1.5 } ]

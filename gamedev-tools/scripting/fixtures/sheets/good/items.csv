@@ -1,0 +1,5 @@
+id,name,kind,power,weight,stackable,tags,crafted_from,# designer notes
+iron_ore,Iron Ore,material,,1.5,yes,Item.Material.Metal,,common drop
+iron_sword,Iron Sword,Weapon,12,4,no,Item.Weapon.Melee,iron_ore,starter weapon
+ember_staff,"Ember Staff, Lesser",weapon,18,2.5,,Item.Weapon.Magic|Element.Fire,,"quote ""hot"" item"
+tonic,Tonic,consumable,,0.2,x,Item.Consumable,,

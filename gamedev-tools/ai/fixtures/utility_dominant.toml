@@ -1,0 +1,16 @@
+# "charge" always wins: constant 0.9 beats every other curve.
+[inputs.morale]
+
+[[actions]]
+name = "charge"
+[[actions.considerations]]
+input = "morale"
+curve = "constant"
+b = 0.9
+
+[[actions]]
+name = "hold"
+[[actions.considerations]]
+input = "morale"
+curve = "linear"
+m = 0.5

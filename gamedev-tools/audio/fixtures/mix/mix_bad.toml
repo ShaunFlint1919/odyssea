@@ -1,0 +1,40 @@
+# SHOULD FAIL: routing cycle, unknown parent, gain staging that clips, a bus that
+# ducks itself and a sidechain that feeds its own target.
+master = "master"
+sum = "coherent"
+
+[[bus]]
+name = "master"
+
+[[bus]]
+name = "sfx"
+parent = "master"
+gain_db = 0.0
+
+[[bus]]
+name = "fx_a"
+parent = "fx_b"
+
+[[bus]]
+name = "fx_b"
+parent = "fx_a"
+
+[[bus]]
+name = "ui"
+parent = "hud"
+
+[[source]]
+name = "explosions"
+bus = "sfx"
+peak_db = -6.0
+voices = 8
+
+[[duck]]
+target = "sfx"
+sidechain = "sfx"
+amount_db = 6.0
+
+[[duck]]
+target = "master"
+sidechain = "sfx"
+amount_db = 4.0

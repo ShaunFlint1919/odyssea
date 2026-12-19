@@ -1,0 +1,24 @@
+# "Glimmerfen" draft: lanterns need wax, wax needs lanterns (to light the
+# melting vats) — a recipe cycle the economy can never bootstrap.
+targets = { festival-lantern = "6" }
+
+[[recipes]]
+name = "lantern-assembly"
+building = "workshop"
+time_s = 20
+inputs = { wax-candle = 1, paper-frame = 1 }
+outputs = { festival-lantern = 1 }
+
+[[recipes]]
+name = "candle-dipping"
+building = "chandlery"
+time_s = 15
+inputs = { festival-lantern = 1, tallow = 2 }
+outputs = { wax-candle = 3 }
+
+[[recipes]]
+name = "reed-weaving"
+building = "loom-hut"
+time_s = 10
+inputs = { reed = 4 }
+outputs = { paper-frame = 2 }

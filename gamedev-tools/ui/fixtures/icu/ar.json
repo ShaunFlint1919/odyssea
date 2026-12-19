@@ -1,0 +1,8 @@
+{
+  "inventory.items": "{count, plural, zero {حقيبتك فارغة} one {تحمل عنصرًا واحدًا} two {تحمل عنصرين} few {تحمل # عناصر} many {تحمل # عنصرًا} other {تحمل # عنصر}}",
+  "quest.reward": "حصل {player} على {xp, number} نقطة خبرة",
+  "party.invite": "{gender, select, female {{name} دعتك إلى فريقها} male {{name} دعاك إلى فريقه} other {{name} دعاك إلى الفريق}}",
+  "race.place": "أنهيت في المركز {place, selectordinal, other {#}}!",
+  "save.time": "آخر حفظ {when, time, short}",
+  "shop.quote": "اضغط '{A}' للشراء"
+}

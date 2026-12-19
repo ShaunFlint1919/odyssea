@@ -1,0 +1,35 @@
+# Arcane ring: a radial burst of glyph motes that swirl and fade, plus a sustained shimmer column.
+name = "magic_ring"
+duration = 3.0
+view = { center = [0.0, 0.5], extent = 6.0, resolution = [256, 256] }
+
+[[emitter]]
+name = "ring_burst"
+max_particles = 900
+bursts = [ { time = 0.0, count = 400 }, { time = 1.2, count = 300 } ]
+shape = { kind = "cone", radius = 0.1, angle_deg = 90.0 }
+direction = [0.0, 0.0, 1.0]
+lifetime = [0.8, 1.4]
+speed = [2.5, 3.5]
+size = [0.06, 0.12]
+drag = 1.6
+noise = { strength = 6.0, frequency = 0.9 }
+color_interp = "cubic"
+color_over_life = [ { t = 0.0, c = "#b8f5ffff" }, { t = 0.5, c = "#5a7dffcc" }, { t = 1.0, c = "#4020a000" } ]
+size_over_life = [ { t = 0.0, v = 0.4 }, { t = 0.2, v = 1.0 }, { t = 1.0, v = 0.0 } ]
+size_interp = "smooth"
+texture = "mote.png"
+texture_kb = 32
+
+[[emitter]]
+name = "shimmer"
+max_particles = 300
+rate = 120.0
+stop = 2.0
+shape = { kind = "box", half = [0.4, 0.05, 0.4] }
+lifetime = [0.6, 1.2]
+speed = [0.8, 1.6]
+size = [0.05, 0.1]
+color_over_life = [ { t = 0.0, c = [0.6, 0.9, 1.0, 0.0] }, { t = 0.2, c = [0.6, 0.9, 1.0, 0.8] }, { t = 1.0, c = [0.3, 0.4, 1.0, 0.0] } ]
+texture = "mote.png"
+texture_kb = 32

@@ -1,0 +1,17 @@
+{
+  "menu": {
+    "play": "Lancer une nouvelle partie maintenant",
+    "options": "Options",
+    "quit": "Quit game",
+    "continue": ""
+  },
+  "hud": {
+    "score": "Score : %s",
+    "greeting": "Bon retour, {nom} !",
+    "ammo": "{current}/{max}"
+  },
+  "dialog": {
+    "tip": "<b>Astuce :</i> appuyez sur {button} pour sauter."
+  },
+  "legacy": { "old_key": "Ancienne chaîne" }
+}

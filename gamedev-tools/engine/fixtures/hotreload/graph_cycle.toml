@@ -1,0 +1,8 @@
+# Invalid: two materials include each other.
+[[asset]]
+path = "materials/rock.mat"
+deps = ["materials/moss.mat"]
+
+[[asset]]
+path = "materials/moss.mat"
+deps = ["materials/rock.mat"]

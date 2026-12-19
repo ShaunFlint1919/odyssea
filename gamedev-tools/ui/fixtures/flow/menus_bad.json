@@ -1,0 +1,19 @@
+{
+  "start": "title",
+  "key_screens": ["accessibility", "credits"],
+  "max_depth": 2,
+  "screens": [
+    { "id": "title", "elements": ["btn_start", "btn_options"],
+      "transitions": [ { "to": "gameplay", "via": "btn_start" }, { "to": "options", "via": "btn_options" } ] },
+    { "id": "gameplay", "transitions": [ { "to": "pause" } ] },
+    { "id": "pause", "elements": ["btn_resume"], "focus_default": "btn_missing",
+      "transitions": [ { "to": "gameplay", "via": "btn_resume" }, { "to": "game_over" } ] },
+    { "id": "game_over", "elements": ["btn_retry"], "focus_default": "btn_retry" },
+    { "id": "options", "elements": ["tab_more"], "focus_default": "tab_more", "back": "title",
+      "transitions": [ { "to": "more", "via": "tab_more" } ] },
+    { "id": "more", "elements": ["btn_access"], "focus_default": "btn_access", "back": "options",
+      "transitions": [ { "to": "accessibility", "via": "btn_access" }, { "to": "store", "via": "btn_store" } ] },
+    { "id": "accessibility", "elements": ["tgl_hc"], "focus_default": "tgl_hc", "back": "$prev" },
+    { "id": "credits", "back": "title" }
+  ]
+}

@@ -1,0 +1,4 @@
+[
+  {"id": "cinder_imp", "name": "enemy.cinder_imp", "hp": 0, "drops": ["iron_ore"], "abilities": ["fire_bolt"]},
+  {"id": "frost_warden", "name": "enemy.frost_warden", "speed": "fast"}
+]

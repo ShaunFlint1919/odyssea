@@ -1,0 +1,6 @@
+[
+  {"id": "iron_ore", "name": "item.iron_ore", "kind": "material", "weight": 1.5, "stackable": true, "tags": ["Item.Material.Metal"]},
+  {"id": "iron_sword", "name": "item.iron_sword", "kind": "weapon", "power": 12, "weight": 4.0, "crafted_from": ["iron_ore"], "tags": ["Item.Weapon.Melee"]},
+  {"id": "ember_staff", "name": "item.ember_staff", "kind": "weapon", "power": 18, "weight": 2.5, "tags": ["Item.Weapon.Magic", "Element.Fire"]},
+  {"id": "tonic", "name": "item.tonic", "kind": "consumable", "stackable": true, "tags": ["Item.Consumable"]}
+]

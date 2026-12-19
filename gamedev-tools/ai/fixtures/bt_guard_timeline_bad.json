@@ -1,0 +1,9 @@
+{
+  "ticks": 10,
+  "initial": {"enemy_visible": false, "health": 100, "heard_noise": false},
+  "events": [{"tick": 3, "set": {"enemy_visible": true}}],
+  "expect": [
+    {"tick": 3, "status": "success", "active": "shoot"},
+    {"tick": 12, "status": "success"}
+  ]
+}

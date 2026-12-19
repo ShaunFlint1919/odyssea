@@ -1,0 +1,16 @@
+# Small looping spark puff rendered at 64x64 to feed the flipbook packer.
+name = "flipbook_spark"
+duration = 1.0
+view = { center = [0.0, 0.0], extent = 3.0, resolution = [64, 64] }
+
+[[emitter]]
+name = "puff"
+max_particles = 400
+rate = 200.0
+shape = { kind = "sphere", radius = 0.2 }
+lifetime = [0.4, 0.7]
+speed = [0.8, 1.6]
+size = [0.15, 0.3]
+drag = 2.0
+color_over_life = [ { t = 0.0, c = "#ffe9a0ff" }, { t = 1.0, c = "#ff400000" } ]
+size_over_life = [ { t = 0.0, v = 0.5 }, { t = 0.3, v = 1.0 }, { t = 1.0, v = 0.2 } ]

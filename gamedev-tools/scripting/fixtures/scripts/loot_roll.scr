@@ -1,0 +1,36 @@
+# Weighted loot roll with a deterministic host RNG.
+let table = [["copper", 60], ["silver", 30], ["gold", 9], ["relic", 1]];
+
+fn total_weight(t) {
+    let sum = 0;
+    for i in 0..len(t) {
+        sum += t[i][1];
+    }
+    return sum;
+}
+
+fn roll(t) {
+    let r = host.rand(total_weight(t));
+    for i in 0..len(t) {
+        r -= t[i][1];
+        if r < 0 {
+            return t[i][0];
+        }
+    }
+    return nil;
+}
+
+let counts = [0, 0, 0, 0];
+let names = ["copper", "silver", "gold", "relic"];
+let rolls = 0;
+while rolls < 200 {
+    let item = roll(table);
+    for i in 0..len(names) {
+        if names[i] == item {
+            counts[i] = counts[i] + 1;
+        }
+    }
+    rolls += 1;
+}
+host.log("loot histogram", str(counts));
+return counts;

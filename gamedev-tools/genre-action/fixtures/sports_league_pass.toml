@@ -1,0 +1,16 @@
+# The Harbour Shield — an original 8-club league. Ratings are relative to 1.0.
+name = "Harbour Shield"
+base_goals = 1.35
+home_advantage = 1.12
+elo_k = 20.0
+
+teams = [
+  { name = "Kelp Rovers", attack = 1.18, defense = 1.10 },
+  { name = "Saltmarsh FC", attack = 1.12, defense = 1.08 },
+  { name = "Old Pier United", attack = 1.05, defense = 1.04 },
+  { name = "Fog Lane", attack = 1.00, defense = 1.02 },
+  { name = "Cobble Wharf", attack = 0.98, defense = 0.97 },
+  { name = "Gannet Town", attack = 0.95, defense = 0.95 },
+  { name = "Lantern Row", attack = 0.92, defense = 0.94 },
+  { name = "Driftwood AC", attack = 0.88, defense = 0.90 },
+]

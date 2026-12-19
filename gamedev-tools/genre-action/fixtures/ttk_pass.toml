@@ -1,0 +1,43 @@
+# Original arsenal for "Saltline", a coastal arena shooter. Ranges in metres.
+[target]
+health = 100.0
+armor = 50.0
+armor_absorb = 0.4
+
+[[weapons]]
+name = "brine-smg"
+damage = 18.0
+rpm = 900.0
+magazine = 32
+reload_s = 1.9
+headshot_mult = 1.4
+falloff = [[8.0, 1.0], [25.0, 0.55]]
+
+[[weapons]]
+name = "gull-rifle"
+damage = 26.0
+rpm = 600.0
+magazine = 28
+reload_s = 2.3
+headshot_mult = 1.6
+falloff = [[20.0, 1.0], [60.0, 0.75]]
+
+[[weapons]]
+name = "tidecaller"
+damage = 15.0
+pellets = 10
+rpm = 80.0
+magazine = 6
+reload_s = 3.2
+headshot_mult = 1.2
+falloff = [[6.0, 1.0], [14.0, 0.2]]
+
+[[weapons]]
+name = "lighthouse-dmr"
+damage = 58.0
+rpm = 110.0
+magazine = 10
+reload_s = 2.8
+headshot_mult = 2.0
+armor_pen = 0.5
+falloff = [[50.0, 1.0], [120.0, 0.85]]

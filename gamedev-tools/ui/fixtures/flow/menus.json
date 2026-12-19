@@ -1,0 +1,22 @@
+{
+  "start": "title",
+  "key_screens": ["gameplay", "settings_audio", "accessibility"],
+  "max_depth": 3,
+  "screens": [
+    { "id": "title", "elements": ["btn_start", "btn_settings", "btn_quit"], "focus_default": "btn_start",
+      "transitions": [ { "to": "save_select", "via": "btn_start" }, { "to": "settings", "via": "btn_settings" }, { "to": "quit_confirm", "via": "btn_quit" } ] },
+    { "id": "save_select", "elements": ["slot1", "slot2", "slot3"], "focus_default": "slot1", "back": "$prev",
+      "transitions": [ { "to": "gameplay", "via": "slot1" }, { "to": "gameplay", "via": "slot2" }, { "to": "gameplay", "via": "slot3" } ] },
+    { "id": "gameplay", "back": "pause", "transitions": [ { "to": "pause" } ] },
+    { "id": "pause", "elements": ["btn_resume", "btn_settings", "btn_exit"], "focus_default": "btn_resume", "back": "gameplay",
+      "transitions": [ { "to": "gameplay", "via": "btn_resume" }, { "to": "settings", "via": "btn_settings" }, { "to": "title", "via": "btn_exit" } ] },
+    { "id": "settings", "elements": ["tab_audio", "tab_video", "tab_access"], "focus_default": "tab_audio", "back": "$prev",
+      "transitions": [ { "to": "settings_audio", "via": "tab_audio" }, { "to": "settings_video", "via": "tab_video" }, { "to": "accessibility", "via": "tab_access" } ] },
+    { "id": "settings_audio", "elements": ["sld_master", "sld_music"], "focus_default": "sld_master", "back": "settings" },
+    { "id": "settings_video", "elements": ["drp_resolution"], "focus_default": "drp_resolution", "back": "settings" },
+    { "id": "accessibility", "elements": ["tgl_subtitles", "sld_text_size"], "focus_default": "tgl_subtitles", "back": "settings" },
+    { "id": "quit_confirm", "elements": ["btn_yes", "btn_no"], "focus_default": "btn_no", "back": "title",
+      "transitions": [ { "to": "exit", "via": "btn_yes" }, { "to": "title", "via": "btn_no" } ] },
+    { "id": "exit", "terminal": true }
+  ]
+}

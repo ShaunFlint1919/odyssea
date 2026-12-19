@@ -1,0 +1,7 @@
+{
+  "map": "maps/arena.txt",
+  "cases": [
+    {"start": [0, 0], "goal": [19, 9], "optimal": 25.0},
+    {"start": [5, 6], "goal": [12, 8], "optimal": null}
+  ]
+}

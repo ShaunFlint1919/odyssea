@@ -1,0 +1,4 @@
+id,name,kind,power,weight,stackable,crafted_from,colour
+iron_ore,Iron Ore,material,,1.5,yes,,grey
+iron_sword,Iron Sword,sword,twelve,4,no,iron_oar,
+iron_ore,Duplicate Ore,material,,150,sometimes,,

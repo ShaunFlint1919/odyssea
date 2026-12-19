@@ -1,0 +1,16 @@
+# Heavy creature footstep felt nearby: gentle, quick-decaying shake.
+name = "titan_footstep"
+duration = 2.0
+fps = 60.0
+max_angles_deg = [1.2, 1.6, 0.8]
+max_offset = [0.02, 0.04, 0.0]
+frequency = 6.0
+decay = 1.5
+exponent = 2.0
+event = [ { time = 0.1, amount = 0.7 }, { time = 0.9, amount = 0.5 } ]
+
+[comfort]
+max_angular_velocity = 60.0
+max_angular_accel = 4500.0
+max_peak_angle = 3.0
+max_shake_seconds = 1.5

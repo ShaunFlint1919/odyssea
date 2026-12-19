@@ -1,0 +1,15 @@
+// A well-behaved mod: spawns a festive critter every few ticks.
+let critters = ["glowmoth", "puddle_frog", "lantern_crab"];
+let tick = 0;
+while tick < 30 {
+    if tick % 10 == 0 {
+        let pick = host.rand(len(critters));
+        host.spawn(critters[pick], 1);
+        host.ui_toast("A critter appears!");
+    }
+    tick += 1;
+    yield;
+}
+for i in 0..3 {
+    host.log("festival round", i);
+}

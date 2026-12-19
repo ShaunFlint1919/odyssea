@@ -1,0 +1,21 @@
+# A whip-pan rail: long path in too little time with a sudden look-target swap.
+name = "whip_chase"
+duration = 1.5
+fps = 30.0
+ease = "linear"
+fov_deg = 60.0
+
+[[key]]
+pos = [0.0, 2.0, 0.0]
+target = [0.0, 2.0, 10.0]
+[[key]]
+pos = [10.0, 2.0, 2.0]
+target = [10.0, 2.0, 12.0]
+[[key]]
+pos = [12.0, 3.0, 14.0]
+target = [-10.0, 0.0, 14.0]
+
+[limits]
+max_speed = 10.0
+max_accel = 30.0
+max_turn_deg_s = 90.0

@@ -1,0 +1,19 @@
+# SHOULD FAIL: custom curve gets louder with distance, inverted range, unknown curve.
+voice_budget = 64
+
+[[curve]]
+name = "weird"
+model = "custom"
+max_distance = 20.0
+points = [[0.0, 0.5], [10.0, 0.9], [20.0, 0.0]]
+
+[[curve]]
+name = "backwards"
+model = "linear"
+min_distance = 10.0
+max_distance = 5.0
+
+[[emitter]]
+name = "ghost"
+curve = "missing_curve"
+density = 0.01

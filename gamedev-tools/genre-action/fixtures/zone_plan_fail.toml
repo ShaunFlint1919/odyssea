@@ -1,0 +1,21 @@
+# Corrowmere draft with a hand-placed final circle on the NE islet, which
+# cannot be reached on foot from the main island.
+cell_m = 25.0
+run_speed_mps = 6.0
+min_land_fraction = 0.6
+max_stranded = 0.15
+players = 300
+
+[[phases]]
+radius_m = 400.0
+wait_s = 120.0
+shrink_s = 90.0
+damage_per_s = 1.0
+center = [36.0, 12.0]
+
+[[phases]]
+radius_m = 60.0
+wait_s = 60.0
+shrink_s = 45.0
+damage_per_s = 5.0
+center = [44.0, 4.0]

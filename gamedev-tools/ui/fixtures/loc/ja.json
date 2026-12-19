@@ -1,0 +1,17 @@
+{
+  "menu": {
+    "play": "プレイ",
+    "options": "オプション",
+    "quit": "ゲーム終了",
+    "continue": "つづける"
+  },
+  "hud": {
+    "score": "スコア：%d",
+    "greeting": "おかえりなさい、{name}さん！",
+    "ammo": "{current}/{max}"
+  },
+  "dialog": {
+    "tip": "<b>ヒント：</b>{button}でジャンプ。",
+    "save_confirm": "スロット{slot}のセーブを上書きしますか？"
+  }
+}

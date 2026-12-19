@@ -1,0 +1,32 @@
+# "flank" can never beat "attack" (same curves, lower weight) -> never chosen.
+[inputs.enemy_distance]
+min = 0
+max = 40
+[inputs.health]
+min = 0
+max = 100
+
+[[actions]]
+name = "attack"
+[[actions.considerations]]
+input = "enemy_distance"
+curve = "linear"
+m = -1
+b = 1
+
+[[actions]]
+name = "flank"
+weight = 0.8
+[[actions.considerations]]
+input = "enemy_distance"
+curve = "linear"
+m = -1
+b = 1
+
+[[actions]]
+name = "heal"
+[[actions.considerations]]
+input = "health"
+curve = "linear"
+m = -1
+b = 1

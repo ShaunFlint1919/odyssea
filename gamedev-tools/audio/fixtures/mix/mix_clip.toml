@@ -1,0 +1,14 @@
+# SHOULD FAIL: structurally valid, but too many loud voices clip the sfx and master buses.
+[[bus]]
+name = "master"
+
+[[bus]]
+name = "sfx"
+parent = "master"
+gain_db = 3.0
+
+[[source]]
+name = "gunfire"
+bus = "sfx"
+peak_db = -3.0
+voices = 16

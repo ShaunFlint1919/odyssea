@@ -1,0 +1,22 @@
+# Gameplay tag registry. One tag per line; parents must be declared.
+Ability
+Ability.Fire
+Ability.Fire.Projectile
+Ability.Ice
+Ability.Ice.Barrier
+Ability.Storm
+Ability.Storm.Area
+Element
+Element.Fire
+Element.Ice
+Enemy
+Enemy.Demon
+Enemy.Construct
+Enemy.Construct.Boss
+Item
+Item.Material
+Item.Material.Metal
+Item.Weapon
+Item.Weapon.Melee
+Item.Weapon.Magic
+Item.Consumable

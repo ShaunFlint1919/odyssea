@@ -1,0 +1,21 @@
+# SHOULD FAIL: missing subtitle, missing recording, a line over its duration limit,
+# an unknown language, and a German column with no recordings at all.
+languages = ["en", "fr", "de"]
+
+[limits]
+max_duration_s = 4.0
+max_chars_per_second = 12.0
+sample_rate = 44100
+
+[[line]]
+id = "guard_halt"
+text = { en = "Halt! Who goes there? Show yourself at once!", fr = "Halte !", de = "Halt!" }
+
+[[line]]
+id = "merchant_hello"
+max_duration_s = 0.2
+text = { en = "Welcome, traveler.", es = "Bienvenido." }
+
+[[line]]
+id = "boss_taunt"
+text = { en = "You cannot win.", fr = "Tu ne peux pas gagner.", de = "Du kannst nicht gewinnen." }

@@ -1,0 +1,25 @@
+# Every field workspace under gamedev-tools/ shares one target dir, so common
+# dependencies compile once and cargo's build lock serializes heavy builds.
+[build]
+target-dir = "target"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+# Maximum-performance release builds for every field workspace.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+debug = false
+strip = "symbols"
+
+# Near-release speed with much faster link times, for iterating on benchmarks.
+[profile.bench-fast]
+inherits = "release"
+lto = "thin"
+codegen-units = 16

@@ -1,0 +1,76 @@
+# Contexts: "global" bindings stay active inside gameplay and menus.
+[[context]]
+name = "global"
+
+[[context]]
+name = "gameplay"
+inherits = ["global"]
+
+[[context]]
+name = "vehicle"
+inherits = ["gameplay"]
+
+[[context]]
+name = "menu"
+inherits = ["global"]
+
+[[action]]
+name = "pause"
+context = "global"
+keyboard = ["Escape"]
+gamepad = ["Start"]
+
+[[action]]
+name = "jump"
+context = "gameplay"
+keyboard = ["Space"]
+gamepad = ["A"]
+
+[[action]]
+name = "interact"
+context = "gameplay"
+keyboard = ["E"]
+gamepad = ["X"]
+
+[[action]]
+name = "sprint"
+context = "gameplay"
+keyboard = ["LShift"]
+gamepad = ["LS"]
+
+[[action]]
+name = "quicksave"
+context = "gameplay"
+keyboard = ["F5", "Ctrl+S"]
+devices = ["keyboard"]
+
+[[action]]
+name = "move_forward"
+context = "gameplay"
+keyboard = ["W", "Up"]
+gamepad = ["LeftStickUp"]
+
+[[action]]
+name = "confirm"
+context = "menu"
+keyboard = ["Enter", "Space"]
+gamepad = ["Cross"]
+
+[[action]]
+name = "back"
+context = "menu"
+keyboard = ["Backspace"]
+gamepad = ["Circle"]
+
+[[action]]
+name = "horn"
+context = "vehicle"
+keyboard = ["H"]
+gamepad = ["RS"]
+
+[[action]]
+name = "brake"
+context = "vehicle"
+keyboard = ["Space"]
+gamepad = ["LT"]
+shares_with = ["jump"]

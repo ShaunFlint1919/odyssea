@@ -1,0 +1,8 @@
+{
+  "inventory.items": "{count, plural, =0 {Votre sac est vide} one {Vous portez # objet} many {Vous portez # d’objets} other {Vous portez # objets}}",
+  "quest.reward": "{player} a gagné {xp, number} PX",
+  "party.invite": "{gender, select, female {{name} vous invite dans son groupe} male {{name} vous invite dans son groupe} other {{name} vous invite dans son groupe}}",
+  "race.place": "Vous terminez {place, selectordinal, one {#er} other {#e}} !",
+  "save.time": "Dernière sauvegarde : {when, time, short}",
+  "shop.quote": "Appuyez sur '{A}' pour acheter"
+}

@@ -1,0 +1,28 @@
+# Clean intro cutscene: full camera coverage, synced VO and subtitles.
+name = "ch1_arrival"
+fps = 30.0
+duration = 12.0
+min_cut_frames = 12
+max_drift = 0.1
+max_cps = 17.0
+assets = ["cam_establish", "cam_ots_hero", "cam_close_mentor", "anim_hero_walk", "anim_mentor_turn", "vo_mentor_01", "vo_hero_01", "sfx_gate"]
+
+camera = [
+  { start = 0.0, end = 4.0, asset = "cam_establish" },
+  { start = 4.0, end = 8.0, asset = "cam_ots_hero" },
+  { start = 8.0, end = 12.0, asset = "cam_close_mentor" },
+]
+anim = [
+  { start = 0.0, end = 6.0, asset = "anim_hero_walk", lane = "hero" },
+  { start = 5.0, end = 9.0, asset = "anim_mentor_turn", lane = "mentor" },
+]
+audio = [
+  { start = 1.0, end = 2.0, asset = "sfx_gate" },
+  { start = 4.5, end = 7.0, asset = "vo_mentor_01", line = "M01" },
+  { start = 8.5, end = 11.0, asset = "vo_hero_01", line = "H01" },
+]
+subtitle = [
+  { start = 4.5, end = 7.0, line = "M01", text = "You came back. I hoped you would." },
+  { start = 8.5, end = 11.0, line = "H01", text = "The valley is burning." },
+]
+event = [ { time = 1.0, name = "gate_open" }, { time = 8.0, name = "music_swell" } ]

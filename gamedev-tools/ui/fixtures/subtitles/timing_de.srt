@@ -1,0 +1,15 @@
+1
+00:00:01,000 --> 00:00:02,600
+Der alte Leuchtturm war dunkel.
+
+2
+00:00:02,400 --> 00:00:02,900
+Bis heute Nacht.
+
+3
+00:00:03,000 --> 00:00:04,000
+Lass die Laterne brennen.
+
+4
+00:00:08,000 --> 00:00:08,300
+Hörst du das?

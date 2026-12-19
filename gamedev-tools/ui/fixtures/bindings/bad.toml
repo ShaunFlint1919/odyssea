@@ -1,0 +1,46 @@
+[[context]]
+name = "global"
+
+[[context]]
+name = "gameplay"
+inherits = ["global"]
+
+[[action]]
+name = "screenshot"
+context = "global"
+keyboard = ["F12"]
+gamepad = ["Share"]
+
+[[action]]
+name = "jump"
+context = "gameplay"
+keyboard = ["Space"]
+gamepad = ["A"]
+
+[[action]]
+name = "dodge"
+context = "gameplay"
+keyboard = ["space"]
+gamepad = ["B"]
+
+[[action]]
+name = "crouch"
+context = "gameplay"
+keyboard = ["C"]
+
+[[action]]
+name = "save"
+context = "gameplay"
+keyboard = ["Ctrl+C"]
+gamepad = ["Select"]
+
+[[action]]
+name = "map"
+context = "cartography"
+keyboard = ["M"]
+gamepad = ["Back"]
+
+[[action]]
+name = "photo_mode"
+context = "gameplay"
+remappable = false

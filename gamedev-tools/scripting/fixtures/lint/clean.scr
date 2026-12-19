@@ -1,0 +1,14 @@
+// Lint-clean script: regenerates shields over time.
+let shield = 0;
+let max_shield = 50;
+
+fn on_tick(dt) {
+    if shield < max_shield {
+        shield = min(shield + dt * 5, max_shield);
+    }
+    return shield;
+}
+
+for step in 0..12 {
+    host.log("shield", on_tick(1));
+}

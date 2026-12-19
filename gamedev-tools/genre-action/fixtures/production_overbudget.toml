@@ -1,0 +1,40 @@
+# "Glimmerfen" export push: triple lantern output on the same marsh.
+targets = { festival-lantern = "18" }
+raw_supply = { marsh-sand = "40", reed = "30", tallowfruit = "40" }
+max_power_kw = 120
+max_workers = 40
+
+[[recipes]]
+name = "glassblowing"
+building = "kiln"
+time_s = 6
+inputs = { marsh-sand = 3 }
+outputs = { glass-pane = 1, cinder = 1 }
+power_kw = 18
+workers = 2
+
+[[recipes]]
+name = "reed-weaving"
+building = "loom-hut"
+time_s = 10
+inputs = { reed = 4 }
+outputs = { paper-frame = 2 }
+workers = 1
+
+[[recipes]]
+name = "oil-pressing"
+building = "press"
+time_s = 12
+inputs = { tallowfruit = 5 }
+outputs = { lamp-oil = 2 }
+power_kw = 10
+workers = 2
+
+[[recipes]]
+name = "lantern-assembly"
+building = "workshop"
+time_s = 20
+inputs = { glass-pane = 2, paper-frame = 1, lamp-oil = 1 }
+outputs = { festival-lantern = 1 }
+power_kw = 5
+workers = 3

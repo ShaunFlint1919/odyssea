@@ -1,0 +1,31 @@
+# "The Hollow Bell" (broken draft): a one-way chute strands the player, and
+# the heart needs an ability that is never placed.
+start = "bell-landing"
+goal = "clocktower-heart"
+
+[[rooms]]
+name = "bell-landing"
+[[rooms]]
+name = "moss-corridor"
+[[rooms]]
+name = "root-shrine"
+pickups = ["vine-grip"]
+[[rooms]]
+name = "collapsed-chute"
+[[rooms]]
+name = "clocktower-heart"
+
+[[edges]]
+from = "bell-landing"
+to = "moss-corridor"
+[[edges]]
+from = "moss-corridor"
+to = "root-shrine"
+[[edges]]
+from = "moss-corridor"
+to = "collapsed-chute"
+oneway = true
+[[edges]]
+from = "root-shrine"
+to = "clocktower-heart"
+requires = ["vine-grip", "star-key"]

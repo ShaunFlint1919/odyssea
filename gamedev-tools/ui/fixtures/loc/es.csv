@@ -1,0 +1,10 @@
+key,value,comment
+menu.play,Jugar,
+menu.options,Opciones,
+menu.quit,Salir del juego,
+menu.continue,Continuar,
+hud.score,Puntos: %d,
+hud.greeting,"¡Bienvenido de nuevo, {name}!",has comma
+hud.ammo,{current}/{max},
+dialog.tip,<b>Consejo:</b> pulsa {button} para saltar.,
+dialog.save_confirm,¿Sobrescribir la partida del espacio {slot}?,

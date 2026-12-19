@@ -1,0 +1,4 @@
+[
+  {"id": "fire_dart", "name": "ability.fire_dart", "cooldown": 1.5, "cost": 5, "element": "fire", "tags": ["Ability.Fire.Projectile"]},
+  {"id": "ice_wall", "name": "ability.ice_wall", "cooldown": 12, "cost": 20, "element": "ice", "tags": ["Ability.Ice.Barrier"]}
+]

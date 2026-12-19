@@ -1,0 +1,17 @@
+{
+  "menu": {
+    "play": "العب",
+    "options": "الخيارات",
+    "quit": "إنهاء اللعبة",
+    "continue": "متابعة"
+  },
+  "hud": {
+    "score": "النقاط: %d",
+    "greeting": "مرحبًا بعودتك، {name}!",
+    "ammo": "{current}/{max}"
+  },
+  "dialog": {
+    "tip": "<b>تلميح:</b> اضغط {button} للقفز.",
+    "save_confirm": "هل تريد الكتابة فوق الحفظ في الخانة {slot}؟"
+  }
+}

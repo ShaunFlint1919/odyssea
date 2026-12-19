@@ -1,0 +1,21 @@
+// Messy script with fixable and non-fixable lint findings.
+let speed = 3;
+let unused_cfg = 42;
+
+fn on_move(dx, dy) {
+    let scaled = dx * speed;
+    let temp = 7;
+    speed = speed;
+    if 1 < 2 {
+        host.log("always");
+    }
+    let speed = 9;
+    return scaled;
+    host.log("dead code");
+}
+
+fn forgotten_helper() {
+    return 1;
+}
+
+host.log(on_move(1, 2));

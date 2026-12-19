@@ -1,0 +1,46 @@
+# Design tokens. Strings may reference other tokens with {group.name} and use
+# arithmetic with units. Groups listed as primitives must be referenced.
+[meta]
+primitives = ["palette", "scale"]
+
+[palette]
+ink = "#0E1116"
+paper = "#F4F1EA"
+ember = "#E2552D"
+sea = "#2D7FE2"
+moss = "#4E8A3E"
+
+[scale]
+unit = "4px"
+type_base = "16px"
+ratio = 1.25
+
+[color]
+background = "{palette.ink}"
+surface = "{palette.paper}"
+accent = "{palette.ember}"
+link = "{palette.sea}"
+success = "{palette.moss}"
+text_on_accent = "{color.surface}"
+
+[space]
+xs = "{scale.unit}"
+sm = "{scale.unit} * 2"
+md = "{scale.unit} * 4"
+lg = "{space.md} * 2"
+gutter = "({space.md} + {space.sm}) / 2"
+
+[type.body]
+family = "Atkinson Hyperlegible"
+stack = "{type.body.family}, sans-serif"
+size = "{scale.type_base}"
+line_height = 1.5
+
+[type.title]
+size = "{scale.type_base} * {scale.ratio} * {scale.ratio}"
+weight = 700
+
+[motion]
+fast_ms = 120
+slow_ms = "{motion.fast_ms} * 3"
+reduce_motion_default = false

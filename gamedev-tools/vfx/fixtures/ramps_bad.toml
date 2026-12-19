@@ -1,0 +1,21 @@
+lut_width = 256
+
+# Cubic interpolation overshoots past white and alpha pops back up.
+[[gradient]]
+name = "flash_overshoot"
+interp = "cubic"
+alpha = "decreasing"
+keys = [
+  { t = 0.0, c = [1.0, 1.0, 1.0, 1.0] },
+  { t = 0.1, c = [1.0, 0.95, 0.9, 0.9] },
+  { t = 0.5, c = [0.2, 0.1, 0.05, 0.1] },
+  { t = 0.8, c = [0.3, 0.1, 0.05, 0.5] },
+  { t = 1.0, c = [0.0, 0.0, 0.0, 0.0] },
+]
+
+[[curve]]
+name = "dissolve"
+interp = "cubic"
+range = [0.0, 1.0]
+monotonic = "increasing"
+keys = [ { t = 0.0, v = 0.0 }, { t = 0.5, v = 1.0 }, { t = 0.55, v = 1.0 }, { t = 1.2, v = 1.0 } ]

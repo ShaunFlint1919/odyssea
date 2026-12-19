@@ -1,0 +1,62 @@
+# A villager that must keep warm, fed and armed.
+start = { has_axe = false, axe_in_shed = true, has_wood = false, fire_lit = false, has_food = false, has_bow = false, has_money = true, near_forest = false }
+
+[[actions]]
+name = "fetch_axe"
+cost = 2
+pre = { axe_in_shed = true, has_axe = false }
+effects = { has_axe = true, axe_in_shed = false }
+
+[[actions]]
+name = "walk_to_forest"
+cost = 3
+pre = { near_forest = false }
+effects = { near_forest = true }
+
+[[actions]]
+name = "chop_wood"
+cost = 4
+pre = { has_axe = true, near_forest = true }
+effects = { has_wood = true }
+
+[[actions]]
+name = "buy_wood"
+cost = 9
+pre = { has_money = true }
+effects = { has_wood = true, has_money = false }
+
+[[actions]]
+name = "light_fire"
+cost = 1
+pre = { has_wood = true }
+effects = { fire_lit = true, has_wood = false }
+
+[[actions]]
+name = "buy_bow"
+cost = 5
+pre = { has_money = true }
+effects = { has_bow = true, has_money = false }
+
+[[actions]]
+name = "hunt"
+cost = 6
+pre = { has_bow = true, near_forest = true }
+effects = { has_food = true }
+
+[[actions]]
+name = "forage"
+cost = 12
+pre = { near_forest = true }
+effects = { has_food = true }
+
+[[goals]]
+name = "keep_warm"
+want = { fire_lit = true }
+
+[[goals]]
+name = "eat"
+want = { has_food = true }
+
+[[goals]]
+name = "warm_and_fed"
+want = { fire_lit = true, has_food = true }

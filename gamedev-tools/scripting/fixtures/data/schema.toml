@@ -1,0 +1,33 @@
+# Gameplay data schema for a small RPG-agnostic item/enemy/ability set.
+[tables.items]
+key = "id"
+[tables.items.fields]
+id = { type = "string", max_len = 32 }
+name = { type = "loc", required = true }
+kind = { type = "enum", values = ["weapon", "armor", "consumable", "material"], required = true }
+power = { type = "int", min = 0, max = 500 }
+weight = { type = "float", min = 0.0, max = 100.0 }
+stackable = { type = "bool" }
+tags = { type = "list", item = "string", max_len = 6 }
+crafted_from = { type = "list", item = "ref", table = "items" }
+
+[tables.enemies]
+key = "id"
+[tables.enemies.fields]
+id = { type = "string" }
+name = { type = "loc", required = true }
+hp = { type = "int", min = 1, max = 100000, required = true }
+speed = { type = "float", min = 0.0, max = 20.0 }
+drops = { type = "list", item = "ref", table = "items" }
+abilities = { type = "list", item = "ref", table = "abilities" }
+tags = { type = "list", item = "string" }
+
+[tables.abilities]
+key = "id"
+[tables.abilities.fields]
+id = { type = "string" }
+name = { type = "loc", required = true }
+cooldown = { type = "float", min = 0.0, max = 600.0, required = true }
+cost = { type = "int", min = 0 }
+element = { type = "enum", values = ["none", "fire", "ice", "storm", "poison"] }
+tags = { type = "list", item = "string" }

@@ -1,0 +1,7 @@
+{
+  "map": "maps/islands.txt",
+  "cases": [
+    {"start": [1, 1], "goal": [13, 3], "optimal": null},
+    {"start": [1, 1], "goal": [17, 6], "optimal": 18.6569}
+  ]
+}

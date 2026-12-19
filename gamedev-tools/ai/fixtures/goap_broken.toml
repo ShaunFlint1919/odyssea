@@ -1,0 +1,20 @@
+# The "escape" goal needs a key that nothing produces; "pick_lock" needs a lockpick nobody has.
+start = { in_cell = true, has_lockpick = false }
+
+[[actions]]
+name = "pick_lock"
+pre = { has_lockpick = true }
+effects = { door_open = true }
+
+[[actions]]
+name = "wait"
+pre = { in_cell = true }
+effects = { bored = true }
+
+[[goals]]
+name = "escape"
+want = { door_open = true, has_key = true }
+
+[[goals]]
+name = "pass_time"
+want = { bored = true }

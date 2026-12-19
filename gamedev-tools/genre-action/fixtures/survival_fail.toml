@@ -1,0 +1,27 @@
+# "Ashfall Coast" draft: water needs a still that needs glass nobody can make,
+# so thirst can never be restored and the castaway dies on day 1.
+health = 100.0
+health_drain_per_h = 8.0
+
+needs = [
+  { name = "hunger", max = 100.0, drain_per_h = 3.0 },
+  { name = "thirst", max = 100.0, drain_per_h = 5.0 },
+]
+
+items = [
+  { name = "tidepool-snail", restores = { hunger = 12.0 } },
+  { name = "distilled-water", restores = { thirst = 30.0 } },
+  { name = "driftwood" },
+  { name = "glass-pane" },
+  { name = "solar-still" },
+]
+
+sources = [
+  { name = "tidepools", yields = "tidepool-snail", amount_min = 1, amount_max = 3, time_h = 0.5 },
+  { name = "beach", yields = "driftwood", amount_min = 1, amount_max = 3, time_h = 0.4 },
+  { name = "still", yields = "distilled-water", amount_min = 1, amount_max = 1, time_h = 1.0, requires = "solar-still" },
+]
+
+recipes = [
+  { output = "solar-still", inputs = { driftwood = 2, glass-pane = 1 }, time_h = 1.5 },
+]

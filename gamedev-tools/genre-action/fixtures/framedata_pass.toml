@@ -1,0 +1,63 @@
+# "Ossa Thorne", an original lantern-hook duelist. Frame counts at 60 fps.
+name = "Ossa Thorne"
+
+[[moves]]
+name = "wick-jab"
+startup = 4
+active = 2
+recovery = 7
+hitstun = 12
+blockstun = 9
+damage = 30
+safe = true
+
+[[moves]]
+name = "ember-knee"
+startup = 6
+active = 3
+recovery = 11
+hitstun = 16
+blockstun = 12
+damage = 55
+safe = true
+
+[[moves]]
+name = "hook-sweep"
+startup = 9
+active = 3
+recovery = 22
+hitstun = 20
+blockstun = 14
+damage = 80
+safe = false
+
+[[moves]]
+name = "chain-lash"
+startup = 13
+active = 4
+recovery = 16
+hitstun = 22
+blockstun = 18
+damage = 95
+
+[[moves]]
+name = "bellows-rush"
+startup = 15
+active = 6
+recovery = 34
+hitstun = 30
+blockstun = 16
+damage = 140
+safe = false
+punisher = false
+
+[[strings]]
+name = "jab-jab"
+moves = ["wick-jab", "wick-jab"]
+expect = "frametrap"
+
+[[strings]]
+name = "jab-knee-cancel"
+moves = ["wick-jab", "ember-knee"]
+cancel = true
+expect = "blockstring"

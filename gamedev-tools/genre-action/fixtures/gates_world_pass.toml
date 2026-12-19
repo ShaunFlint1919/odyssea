@@ -1,0 +1,65 @@
+# "The Hollow Bell" — an original metroidvania sketch.
+start = "bell-landing"
+goal = "clocktower-heart"
+
+[[rooms]]
+name = "bell-landing"
+[[rooms]]
+name = "moss-corridor"
+[[rooms]]
+name = "root-shrine"
+pickups = ["vine-grip"]
+[[rooms]]
+name = "flooded-archive"
+pickups = ["tide-lung"]
+[[rooms]]
+name = "updraft-well"
+pickups = ["ember-glide"]
+[[rooms]]
+name = "sunken-gallery"
+[[rooms]]
+name = "gear-loft"
+[[rooms]]
+name = "clocktower-heart"
+
+[[edges]]
+from = "bell-landing"
+to = "moss-corridor"
+[[edges]]
+from = "moss-corridor"
+to = "root-shrine"
+cost = 2
+[[edges]]
+from = "moss-corridor"
+to = "flooded-archive"
+requires = ["vine-grip"]
+cost = 2
+[[edges]]
+from = "flooded-archive"
+to = "sunken-gallery"
+requires = ["tide-lung"]
+[[edges]]
+from = "sunken-gallery"
+to = "updraft-well"
+cost = 2
+[[edges]]
+from = "updraft-well"
+to = "gear-loft"
+requires = ["ember-glide"]
+trick = "lantern-pogo"
+[[edges]]
+from = "gear-loft"
+to = "bell-landing"
+oneway = true
+cost = 1
+[[edges]]
+from = "gear-loft"
+to = "clocktower-heart"
+requires = ["vine-grip", "ember-glide"]
+# Intended skip for speedrunners: a spore bounce over the archive flood gate.
+[[edges]]
+from = "moss-corridor"
+to = "sunken-gallery"
+requires = ["tide-lung"]
+trick = "spore-bounce"
+cost = 3

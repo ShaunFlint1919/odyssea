@@ -1,0 +1,22 @@
+# Per-platform VFX budgets for a single on-screen effect.
+[platform.mobile]
+max_particles = 800
+max_emitters = 4
+max_texture_kb = 2048
+max_overdraw = 3.0
+max_particles_per_emitter = 600
+alpha_cost = 2.0
+
+[platform.console]
+max_particles = 4000
+max_emitters = 8
+max_texture_kb = 8192
+max_overdraw = 8.0
+alpha_cost = 1.5
+
+[platform.pc]
+max_particles = 20000
+max_emitters = 16
+max_texture_kb = 32768
+max_overdraw = 16.0
+alpha_cost = 1.25

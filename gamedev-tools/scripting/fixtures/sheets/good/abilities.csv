@@ -1,0 +1,3 @@
+id,name,cooldown,cost,element,tags
+fire_dart,Fire Dart,1.5,5,fire,Ability.Fire.Projectile
+ice_wall,Ice Wall,12,20,ICE,Ability.Ice.Barrier

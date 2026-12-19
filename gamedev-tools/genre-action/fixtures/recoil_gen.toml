@@ -1,0 +1,9 @@
+# Constraints for a generated SMG pattern.
+shots = 32
+vertical = 0.45
+vertical_jitter = 0.05
+straight_shots = 4
+horizontal_jitter = 0.18
+smoothness = 0.85
+max_drift = 1.6
+min_score = 55.0

@@ -1,0 +1,31 @@
+// Wave spawner: escalates enemy counts each wave and yields once per wave
+// so the game can advance a frame between spawns.
+let waves = 5;
+let base_count = 3;
+let spawned = [];
+
+fn wave_size(wave) {
+    // quadratic-ish growth, capped
+    return min(base_count + wave * wave, 20);
+}
+
+fn pick_kind(wave) {
+    let kinds = ["slime", "bat", "skeleton", "wraith"];
+    let idx = min(floor(wave / 2), len(kinds) - 1);
+    return kinds[idx];
+}
+
+for w in 1..waves + 1 {
+    let n = wave_size(w);
+    let kind = pick_kind(w);
+    host.spawn(kind, n);
+    push(spawned, n);
+    yield;
+}
+
+let total = 0;
+for i in 0..len(spawned) {
+    total += spawned[i];
+}
+print("total spawned: " + total);
+return total;

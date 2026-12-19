@@ -1,0 +1,11 @@
+# Steering weights for ai-crowd (any subset may be given).
+radius = 0.3
+max_speed = 1.6
+dt = 0.1
+w_separation = 1.5
+w_alignment = 0.2
+w_cohesion = 0.05
+w_walls = 2.0
+rvo_samples = 24
+rvo_horizon = 2.0
+stuck_window = 50

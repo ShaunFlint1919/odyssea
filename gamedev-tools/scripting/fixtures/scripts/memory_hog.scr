@@ -1,0 +1,5 @@
+// A hostile mod that tries to exhaust memory.
+let big = [];
+while true {
+    push(big, [1, 2, 3, 4, 5, 6, 7, 8]);
+}

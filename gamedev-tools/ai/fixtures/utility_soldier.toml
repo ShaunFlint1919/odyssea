@@ -1,0 +1,80 @@
+# Utility-AI soldier: four inputs, five actions.
+[inputs.health]
+min = 0
+max = 100
+[inputs.enemy_distance]
+min = 0
+max = 40
+[inputs.ammo]
+min = 0
+max = 30
+[inputs.allies_nearby]
+min = 0
+max = 6
+
+[[actions]]
+name = "attack"
+[[actions.considerations]]
+input = "ammo"
+curve = "logistic"
+m = 12
+c = 0.25
+[[actions.considerations]]
+input = "enemy_distance"
+curve = "linear"
+m = -1
+b = 1
+[[actions.considerations]]
+input = "health"
+curve = "quadratic"
+m = 1
+k = 0.5
+
+[[actions]]
+name = "reload"
+[[actions.considerations]]
+input = "ammo"
+curve = "quadratic"
+m = -1
+k = 2
+b = 1
+[[actions.considerations]]
+input = "enemy_distance"
+curve = "logistic"
+m = 10
+c = 0.3
+
+[[actions]]
+name = "retreat"
+[[actions.considerations]]
+input = "health"
+curve = "logistic"
+m = -14
+c = 0.3
+[[actions.considerations]]
+input = "allies_nearby"
+curve = "linear"
+m = -0.8
+b = 1
+
+[[actions]]
+name = "regroup"
+weight = 0.9
+[[actions.considerations]]
+input = "allies_nearby"
+curve = "logit"
+m = 8
+b = 0.5
+[[actions.considerations]]
+input = "health"
+curve = "linear"
+m = -0.6
+b = 0.8
+
+[[actions]]
+name = "idle"
+weight = 0.3
+allow_never = true
+[[actions.considerations]]
+input = "enemy_distance"
+curve = "linear"

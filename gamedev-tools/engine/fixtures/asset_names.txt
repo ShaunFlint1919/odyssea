@@ -1,0 +1,26 @@
+# Asset names for hashed-ID collision checks (duplicates intentional).
+textures/env/rock_01_albedo.dds
+textures/env/rock_01_normal.dds
+textures/env/rock_02_albedo.dds
+textures/chars/hero_albedo.dds
+textures/chars/hero_normal.dds
+meshes/env/rock_01.mesh
+meshes/env/rock_02.mesh
+meshes/chars/hero.mesh
+materials/rock.mat
+materials/hero.mat
+shaders/common.hlsl
+shaders/lit.hlsl
+shaders/unlit.hlsl
+audio/sfx/footstep_grass_01.ogg
+audio/sfx/footstep_grass_02.ogg
+audio/sfx/footstep_stone_01.ogg
+audio/music/theme_main.ogg
+levels/cave.lvl
+levels/forest.lvl
+ui/icons/sword.png
+ui/icons/shield.png
+anim/hero_idle.anim
+anim/hero_run.anim
+textures/env/rock_01_albedo.dds
+materials/rock.mat

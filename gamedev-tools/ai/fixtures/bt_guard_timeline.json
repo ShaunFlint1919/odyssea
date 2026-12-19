@@ -1,0 +1,81 @@
+{
+  "ticks": 14,
+  "initial": {
+    "enemy_visible": false,
+    "health": 100,
+    "heard_noise": false
+  },
+  "events": [
+    {
+      "tick": 2,
+      "set": {
+        "heard_noise": true
+      }
+    },
+    {
+      "tick": 6,
+      "set": {
+        "enemy_visible": true
+      }
+    },
+    {
+      "tick": 9,
+      "set": {
+        "enemy_visible": false,
+        "health": 10
+      }
+    }
+  ],
+  "expect": [
+    {
+      "tick": 0,
+      "status": "running",
+      "active": "patrol_step"
+    },
+    {
+      "tick": 1,
+      "status": "success",
+      "active": "patrol_step"
+    },
+    {
+      "tick": 2,
+      "status": "running",
+      "active": "walk_to_noise"
+    },
+    {
+      "tick": 3,
+      "status": "success",
+      "active": "mark_searched"
+    },
+    {
+      "tick": 6,
+      "status": "running",
+      "active": "aim"
+    },
+    {
+      "tick": 7,
+      "status": "success",
+      "active": "shoot"
+    },
+    {
+      "tick": 8,
+      "status": "running",
+      "active": "aim"
+    },
+    {
+      "tick": 9,
+      "status": "success",
+      "active": "shoot"
+    },
+    {
+      "tick": 10,
+      "status": "running",
+      "active": "run_to_cover"
+    },
+    {
+      "tick": 12,
+      "status": "success",
+      "active": "run_to_cover"
+    }
+  ]
+}

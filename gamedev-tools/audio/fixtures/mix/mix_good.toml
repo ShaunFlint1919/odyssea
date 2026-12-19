@@ -1,0 +1,66 @@
+# A sane mixer: sources -> group buses -> master, a reverb send, music ducked by dialogue.
+master = "master"
+headroom_db = 1.0
+sum = "power"
+
+[[bus]]
+name = "master"
+limiter_db = -0.3
+
+[[bus]]
+name = "sfx"
+parent = "master"
+gain_db = -6.0
+
+[[bus]]
+name = "music"
+parent = "master"
+gain_db = -8.0
+
+[[bus]]
+name = "dialogue"
+parent = "master"
+gain_db = -2.0
+
+[[bus]]
+name = "reverb"
+parent = "master"
+gain_db = -6.0
+
+[[send]]
+from = "sfx"
+to = "reverb"
+gain_db = -12.0
+
+[[send]]
+from = "dialogue"
+to = "reverb"
+gain_db = -18.0
+
+[[source]]
+name = "weapons"
+bus = "sfx"
+peak_db = -12.0
+voices = 6
+
+[[source]]
+name = "footsteps"
+bus = "sfx"
+peak_db = -18.0
+voices = 8
+
+[[source]]
+name = "score"
+bus = "music"
+peak_db = -6.0
+
+[[source]]
+name = "vo"
+bus = "dialogue"
+peak_db = -6.0
+voices = 2
+
+[[duck]]
+target = "music"
+sidechain = "dialogue"
+amount_db = 8.0

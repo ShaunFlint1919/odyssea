@@ -1,0 +1,11 @@
+{
+  "map": "maps/arena.txt",
+  "connectivity": 8,
+  "cases": [
+    {"start": [0, 0], "goal": [19, 9], "optimal": 28.4853},
+    {"start": [19, 0], "goal": [0, 9], "optimal": 22.7279},
+    {"start": [5, 6], "goal": [12, 8], "optimal": 7.8284},
+    {"start": [0, 9], "goal": [19, 0], "optimal": 22.7279},
+    {"start": [6, 8], "goal": [19, 9], "optimal": 16.2426}
+  ]
+}

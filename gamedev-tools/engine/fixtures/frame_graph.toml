@@ -1,0 +1,64 @@
+# A typical frame's job graph. cost = abstract work units.
+[[task]]
+name = "input"
+cost = 20
+
+[[task]]
+name = "ai"
+cost = 300
+deps = ["input"]
+
+[[task]]
+name = "scripts"
+cost = 150
+deps = ["input"]
+
+[[task]]
+name = "animation"
+cost = 400
+deps = ["ai"]
+
+[[task]]
+name = "physics_broadphase"
+cost = 200
+deps = ["scripts"]
+
+[[task]]
+name = "physics_solve"
+cost = 500
+deps = ["physics_broadphase", "animation"]
+
+[[task]]
+name = "audio"
+cost = 120
+deps = ["scripts"]
+
+[[task]]
+name = "particles"
+cost = 250
+deps = ["input"]
+
+[[task]]
+name = "cull"
+cost = 220
+deps = ["physics_solve"]
+
+[[task]]
+name = "build_cmds_opaque"
+cost = 350
+deps = ["cull", "particles"]
+
+[[task]]
+name = "build_cmds_transparent"
+cost = 180
+deps = ["cull", "particles"]
+
+[[task]]
+name = "build_cmds_ui"
+cost = 90
+deps = ["scripts"]
+
+[[task]]
+name = "submit"
+cost = 60
+deps = ["build_cmds_opaque", "build_cmds_transparent", "build_cmds_ui", "audio"]

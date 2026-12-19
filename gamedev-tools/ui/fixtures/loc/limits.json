@@ -1,0 +1,6 @@
+{
+  "menu.play": 12,
+  "menu.options": { "max_chars": 14 },
+  "menu.quit": 18,
+  "menu.continue": 14
+}

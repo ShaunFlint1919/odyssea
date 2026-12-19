@@ -1,0 +1,19 @@
+# Invalid: physics -> animation -> ik -> physics forms a cycle.
+[[task]]
+name = "input"
+cost = 10
+
+[[task]]
+name = "physics"
+cost = 100
+deps = ["input", "ik"]
+
+[[task]]
+name = "animation"
+cost = 80
+deps = ["physics"]
+
+[[task]]
+name = "ik"
+cost = 40
+deps = ["animation"]

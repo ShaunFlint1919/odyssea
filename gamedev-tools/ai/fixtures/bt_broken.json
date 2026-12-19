@@ -1,0 +1,16 @@
+{
+  "root": {
+    "type": "selector", "name": "root",
+    "children": [
+      {"type": "succeeder", "name": "always_ok", "child": {"type": "action", "name": "idle"}},
+      {"type": "sequence", "name": "never_reached", "children": [
+        {"type": "condition", "name": "has_target", "key": "target"},
+        {"type": "action", "name": "attack"}
+      ]},
+      {"type": "inverter", "name": "empty_decorator"},
+      {"type": "teleport", "name": "mystery"},
+      {"type": "sequence", "name": "empty_seq", "children": []},
+      {"type": "condition", "name": "bad_op", "key": "ammo", "op": "approx"}
+    ]
+  }
+}

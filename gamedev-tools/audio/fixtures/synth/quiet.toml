@@ -1,0 +1,7 @@
+# Very quiet tone: should FAIL a -16 LUFS loudness target.
+wave = "triangle"
+freq_hz = 330.0
+attack_s = 0.01
+sustain_s = 1.5
+decay_s = 0.2
+volume_db = -45.0

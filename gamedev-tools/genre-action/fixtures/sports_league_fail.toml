@@ -1,0 +1,13 @@
+# Harbour Shield after a takeover: one club's ratings run away from the pack.
+name = "Harbour Shield (runaway)"
+base_goals = 1.35
+home_advantage = 1.12
+
+teams = [
+  { name = "Kelp Rovers", attack = 1.9, defense = 1.8 },
+  { name = "Saltmarsh FC", attack = 1.05, defense = 1.0 },
+  { name = "Old Pier United", attack = 1.0, defense = 1.0 },
+  { name = "Fog Lane", attack = 1.0, defense = 0.98 },
+  { name = "Cobble Wharf", attack = 0.97, defense = 0.96 },
+  { name = "Gannet Town", attack = 0.95, defense = 0.95 },
+]

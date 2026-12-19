@@ -1,0 +1,13 @@
+{
+  "default_font_size": 18,
+  "samples": { "name": "Maximilian", "button": "[A]", "slot": "3", "current": "30", "max": "120" },
+  "widgets": [
+    { "id": "btn_play", "key": "menu.play", "width": 220, "height": 48, "font_size": 24, "max_lines": 1, "padding": 6 },
+    { "id": "btn_quit", "key": "menu.quit", "width": 220, "height": 48, "font_size": 24, "min_font_size": 16, "max_lines": 1, "padding": 6 },
+    { "id": "btn_continue", "key": "menu.continue", "width": 220, "height": 48, "font_size": 24, "max_lines": 1, "padding": 6 },
+    { "id": "lbl_greeting", "key": "hud.greeting", "width": 360, "height": 32, "font_size": 18, "min_font_size": 14, "max_lines": 1, "padding": 4 },
+    { "id": "lbl_ammo", "key": "hud.ammo", "width": 120, "height": 32, "font_size": 20, "max_lines": 1, "wrap": false },
+    { "id": "txt_tip", "key": "dialog.tip", "width": 420, "height": 70, "font_size": 18, "max_lines": 2, "padding": 6 },
+    { "id": "txt_confirm", "key": "dialog.save_confirm", "width": 420, "height": 70, "font_size": 18, "max_lines": 2, "padding": 6 }
+  ]
+}

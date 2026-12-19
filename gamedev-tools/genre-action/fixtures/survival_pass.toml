@@ -1,0 +1,38 @@
+# "Ashfall Coast" early game: a castaway on a cold volcanic shore.
+health = 100.0
+health_drain_per_h = 8.0
+night_start_h = 20.0
+night_end_h = 6.0
+max_upkeep = 0.6
+act_below = 0.5
+
+needs = [
+  { name = "hunger", max = 100.0, drain_per_h = 3.0 },
+  { name = "thirst", max = 100.0, drain_per_h = 5.0 },
+  { name = "warmth", max = 100.0, drain_per_h = 2.0, night_mult = 3.0 },
+]
+
+items = [
+  { name = "tidepool-snail", restores = { hunger = 12.0 } },
+  { name = "roast-crab", restores = { hunger = 35.0, warmth = 5.0 } },
+  { name = "rainwater", restores = { thirst = 30.0 } },
+  { name = "driftwood" },
+  { name = "kelp-twine" },
+  { name = "shell-cup" },
+  { name = "crab-trap" },
+  { name = "campfire", restores = { warmth = 45.0 } },
+]
+
+sources = [
+  { name = "tidepools", yields = "tidepool-snail", amount_min = 1, amount_max = 3, time_h = 0.5 },
+  { name = "beach", yields = "driftwood", amount_min = 1, amount_max = 3, time_h = 0.4 },
+  { name = "kelp-bed", yields = "kelp-twine", amount_min = 1, amount_max = 2, time_h = 0.5 },
+  { name = "rain-basin", yields = "rainwater", amount_min = 2, amount_max = 3, time_h = 0.3, requires = "shell-cup" },
+  { name = "trap-line", yields = "roast-crab", amount_min = 1, amount_max = 2, time_h = 0.8, requires = "crab-trap" },
+]
+
+recipes = [
+  { output = "shell-cup", inputs = { tidepool-snail = 2 }, time_h = 0.3 },
+  { output = "crab-trap", inputs = { driftwood = 3, kelp-twine = 2 }, time_h = 1.0 },
+  { output = "campfire", inputs = { driftwood = 2 }, time_h = 0.3 },
+]

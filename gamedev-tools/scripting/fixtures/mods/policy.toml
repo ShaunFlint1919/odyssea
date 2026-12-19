@@ -1,0 +1,8 @@
+# Sandbox policy for community mods.
+allowed_hosts = ["log", "spawn", "rand", "time", "ui_*"]
+max_constant_bytes = 2048
+max_list_literal = 32
+require_yield_in_loops = true
+allow_recursion = false
+max_for_iterations = 10000
+max_loop_nesting = 2

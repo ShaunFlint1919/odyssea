@@ -1,0 +1,20 @@
+# SHOULD FAIL: duplicate id, a missing file and an over-long sound.
+[bank]
+name = "broken"
+max_duration_s = 1.0
+
+[[sound]]
+id = "ui/coin"
+file = "coin.wav"
+
+[[sound]]
+id = "ui/coin"
+file = "jump.wav"
+
+[[sound]]
+id = "ui/missing"
+file = "does_not_exist.wav"
+
+[[sound]]
+id = "amb/drone_loop"
+file = "drone.wav"

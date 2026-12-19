@@ -1,0 +1,10 @@
+# Movement tuning for "Pip", an original courier sprite (tiles, seconds).
+[movement]
+gravity = 62.0
+jump_velocity = 19.0
+run_speed = 8.5
+air_accel = 45.0
+fall_gravity_mult = 1.5
+jump_cut = 0.45
+coyote_time = 0.1
+terminal_velocity = 26.0

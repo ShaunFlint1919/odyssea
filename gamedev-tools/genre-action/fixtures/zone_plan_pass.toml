@@ -1,0 +1,30 @@
+# Corrowmere standard rotation. Cells are 25 m.
+cell_m = 25.0
+run_speed_mps = 6.0
+min_land_fraction = 0.6
+max_stranded = 0.15
+players = 300
+
+[[phases]]
+radius_m = 400.0
+wait_s = 120.0
+shrink_s = 90.0
+damage_per_s = 1.0
+
+[[phases]]
+radius_m = 220.0
+wait_s = 90.0
+shrink_s = 60.0
+damage_per_s = 2.0
+
+[[phases]]
+radius_m = 110.0
+wait_s = 60.0
+shrink_s = 45.0
+damage_per_s = 5.0
+
+[[phases]]
+radius_m = 40.0
+wait_s = 40.0
+shrink_s = 30.0
+damage_per_s = 10.0

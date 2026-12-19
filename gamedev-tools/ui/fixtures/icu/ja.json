@@ -1,0 +1,8 @@
+{
+  "inventory.items": "{count, plural, =0 {バッグは空です} other {アイテムを#個持っています}}",
+  "quest.reward": "{player}は{xp, number} XPを獲得した",
+  "party.invite": "{gender, select, other {{name}があなたをパーティーに招待しました}}",
+  "race.place": "{place, selectordinal, other {#位}}でゴール！",
+  "save.time": "最終セーブ：{when, time, short}",
+  "shop.quote": "'{A}'で購入"
+}

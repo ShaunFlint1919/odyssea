@@ -1,0 +1,22 @@
+# Sound bank manifest. Paths are relative to this file; smoke.sh copies it next to
+# the WAVs it synthesizes in out/bank/.
+[bank]
+name = "ui"
+compress = true
+format = "pcm16"
+sample_rate = 44100
+max_duration_s = 5.0
+
+[[sound]]
+id = "ui/coin"
+file = "coin.wav"
+volume_db = -3.0
+
+[[sound]]
+id = "ui/jump"
+file = "jump.wav"
+
+[[sound]]
+id = "amb/drone_loop"
+file = "drone.wav"
+loop = true

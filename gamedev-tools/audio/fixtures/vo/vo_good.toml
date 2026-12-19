@@ -1,0 +1,21 @@
+# Voice-over manifest. Recordings live in <root>/<lang>/<id>.wav.
+languages = ["en", "fr"]
+reference_language = "en"
+
+[limits]
+max_duration_s = 4.0
+max_chars_per_second = 25.0
+max_length_ratio = 1.5
+min_peak_db = -40.0
+sample_rate = 44100
+
+[[line]]
+id = "guard_halt"
+speaker = "guard"
+text = { en = "Halt!", fr = "Halte !" }
+
+[[line]]
+id = "merchant_hello"
+speaker = "merchant"
+max_duration_s = 2.0
+text = { en = "Welcome, traveler.", fr = "Bienvenue, voyageur." }

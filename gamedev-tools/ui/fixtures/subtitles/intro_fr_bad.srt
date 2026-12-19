@@ -1,0 +1,17 @@
+1
+00:00:01,000 --> 00:00:03,500
+Le vieux phare est resté éteint pendant cent ans, personne ne sait pourquoi.
+
+2
+00:00:03,200 --> 00:00:03,700
+Jusqu'à ce soir.
+
+3
+00:00:03,750 --> 00:00:05,000
+Garde la lanterne allumée,
+quoi que tu entendes dehors,
+même si on frappe à la porte.
+
+4
+00:00:09,000 --> 00:00:08,000
+Erreur de timing.

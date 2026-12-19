@@ -1,0 +1,50 @@
+# Dark HUD theme: every pair meets WCAG AA, team colors survive CVD.
+[colors]
+bg = "#12151C"
+panel = "#1E2430"
+text = "#F2F4F8"
+text_dim = "#A9B1C1"
+accent = "#4FA3FF"
+warning = "#FFB020"
+focus_ring = "#FFD54A"
+team_a = "#1F77FF"
+team_b = "#FF8C1A"
+disabled_overlay = "#FFFFFF80"
+
+[[pairs]]
+name = "body text"
+fg = "text"
+bg = "panel"
+
+[[pairs]]
+name = "secondary text"
+fg = "text_dim"
+bg = "panel"
+
+[[pairs]]
+name = "accent link"
+fg = "accent"
+bg = "bg"
+
+[[pairs]]
+name = "warning title"
+fg = "warning"
+bg = "panel"
+large = true
+
+[[pairs]]
+name = "focus ring"
+fg = "focus_ring"
+bg = "panel"
+ui = true
+
+[[pairs]]
+name = "disabled label"
+fg = "disabled_overlay"
+bg = "panel"
+large = true
+
+[[distinct]]
+name = "team colors"
+colors = ["team_a", "team_b"]
+min_delta_e = 15

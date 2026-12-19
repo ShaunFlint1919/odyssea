@@ -1,0 +1,13 @@
+# Character progression sheet: every formula must stay finite over the
+# declared design ranges.
+[vars]
+level = { min = 1, max = 60, step = 1 }
+base = { min = 10, max = 200, step = 10 }
+agility = { min = 0, max = 100, step = 5 }
+
+[formulas]
+damage = "base * (1 + level * 0.1)"
+xp_to_next = "floor(100 * pow(1.12, level - 1))"
+crit_chance = "clamp(0.05 + agility / 400, 0.05, 0.6)"
+dodge = "agility > 50 ? 0.2 + (agility - 50) / 500 : agility / 250"
+stamina_regen = "lerp(2, 8, level / 60) * (agility >= 80 and level > 30 ? 1.5 : 1)"

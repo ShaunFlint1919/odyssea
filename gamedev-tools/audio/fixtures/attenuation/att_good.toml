@@ -1,0 +1,51 @@
+# Attenuation curves for an open-world level, planar emitter densities.
+audible_db = -48.0
+space = "planar"
+voice_budget = 48
+
+[[curve]]
+name = "footsteps"
+model = "inverse_square"
+min_distance = 1.0
+max_distance = 25.0
+rolloff = 1.0
+
+[[curve]]
+name = "gunshot"
+model = "log"
+min_distance = 2.0
+max_distance = 150.0
+
+[[curve]]
+name = "ambience"
+model = "linear"
+min_distance = 5.0
+max_distance = 40.0
+
+[[curve]]
+name = "waterfall"
+model = "custom"
+max_distance = 60.0
+points = [[0.0, 1.0], [10.0, 0.6], [30.0, 0.15], [60.0, 0.0]]
+
+[[emitter]]
+name = "npc_footsteps"
+curve = "footsteps"
+density = 0.01
+max_instances = 12
+
+[[emitter]]
+name = "gunfire"
+curve = "gunshot"
+density = 0.0002
+max_instances = 8
+
+[[emitter]]
+name = "birds"
+curve = "ambience"
+density = 0.004
+
+[[emitter]]
+name = "waterfalls"
+curve = "waterfall"
+density = 0.0001

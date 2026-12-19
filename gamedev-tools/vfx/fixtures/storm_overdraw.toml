@@ -1,0 +1,31 @@
+# Sandstorm wall: deliberately heavy - huge alpha-blended sheets that blanket the screen.
+name = "sandstorm_wall"
+duration = 3.0
+view = { center = [0.0, 1.0], extent = 8.0, resolution = [256, 256] }
+
+[[emitter]]
+name = "dust_sheets"
+max_particles = 4000
+rate = 1500.0
+shape = { kind = "box", half = [4.0, 1.0, 1.0] }
+direction = [1.0, 0.1, 0.0]
+lifetime = [2.0, 3.0]
+speed = [1.5, 3.0]
+size = [1.5, 2.5]
+blend = "alpha"
+noise = { strength = 1.5, frequency = 0.4 }
+color_over_life = [ { t = 0.0, c = [0.7, 0.55, 0.35, 0.0] }, { t = 0.3, c = [0.75, 0.6, 0.4, 0.4] }, { t = 1.0, c = [0.7, 0.55, 0.35, 0.0] } ]
+texture = "dust_sheet_4k.png"
+texture_kb = 16384
+
+[[emitter]]
+name = "grit"
+max_particles = 6000
+rate = 2500.0
+shape = { kind = "box", half = [4.0, 1.5, 1.0] }
+direction = [1.0, 0.0, 0.0]
+lifetime = [1.0, 2.0]
+speed = [4.0, 7.0]
+size = [0.02, 0.05]
+texture = "grit.png"
+texture_kb = 128

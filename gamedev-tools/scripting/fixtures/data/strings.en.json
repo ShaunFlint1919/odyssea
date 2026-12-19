@@ -1,0 +1,10 @@
+{
+  "item.iron_ore": "Iron Ore",
+  "item.iron_sword": "Iron Sword",
+  "item.ember_staff": "Ember Staff",
+  "item.tonic": "Tonic",
+  "enemy.cinder_imp": "Cinder Imp",
+  "enemy.frost_warden": "Frost Warden",
+  "ability.fire_dart": "Fire Dart",
+  "ability.ice_wall": "Ice Wall"
+}

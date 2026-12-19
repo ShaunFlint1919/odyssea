@@ -1,0 +1,9 @@
+{
+  "default_font_size": 18,
+  "samples": { "name": "Maximilian", "button": "[A]", "slot": "3" },
+  "widgets": [
+    { "id": "btn_play", "key": "menu.play", "width": 110, "height": 48, "font_size": 24, "max_lines": 1, "padding": 6 },
+    { "id": "btn_quit", "key": "menu.quit", "width": 140, "height": 48, "font_size": 24, "max_lines": 1, "padding": 6 },
+    { "id": "txt_confirm", "key": "dialog.save_confirm", "width": 300, "height": 60, "font_size": 18, "max_lines": 2, "padding": 6 }
+  ]
+}

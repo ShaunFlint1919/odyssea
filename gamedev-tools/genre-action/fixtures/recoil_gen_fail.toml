@@ -1,0 +1,9 @@
+# Impossible constraints: violent jitter but a very high controllability bar.
+shots = 32
+vertical = 0.3
+vertical_jitter = 0.4
+straight_shots = 0
+horizontal_jitter = 1.5
+smoothness = 0.0
+max_drift = 10.0
+min_score = 95.0

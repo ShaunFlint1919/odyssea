@@ -1,0 +1,15 @@
+# SHOULD FAIL: dense crowd chatter with a long inverse falloff blows the voice budget.
+audible_db = -60.0
+voice_budget = 32
+
+[[curve]]
+name = "chatter"
+model = "inverse"
+min_distance = 1.0
+max_distance = 80.0
+rolloff = 0.5
+
+[[emitter]]
+name = "crowd"
+curve = "chatter"
+density = 0.05

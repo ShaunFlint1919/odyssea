@@ -1,0 +1,7 @@
+# Wrong grid: declares 3 rows and 16 frames for a 4x4 sheet of 15 frames.
+rows = 3
+cols = 4
+frames = 16
+fps = 30.0
+pad = 1
+frame_size = [64, 64]

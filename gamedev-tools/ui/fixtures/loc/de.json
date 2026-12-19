@@ -1,0 +1,11 @@
+{
+  "menu.play": "Spielen",
+  "menu.options": "Optionen",
+  "menu.quit": "Spiel beenden",
+  "menu.continue": "Fortsetzen",
+  "hud.score": "Punkte: %d",
+  "hud.greeting": "Willkommen zurück, {name}!",
+  "hud.ammo": "{current}/{max}",
+  "dialog.tip": "<b>Tipp:</b> Drücke {button}, um zu springen.",
+  "dialog.save_confirm": "Spielstand in Platz {slot} überschreiben?"
+}

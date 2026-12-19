@@ -1,0 +1,18 @@
+[meta]
+primitives = ["palette"]
+
+[palette]
+red = "#FF0000"
+unused_grey = "#777777"
+
+[color]
+primary = "{color.secondary}"
+secondary = "{color.tertiary}"
+tertiary = "{color.primary}"
+danger = "{palette.red}"
+link = "{palette.blue}"
+
+[space]
+unit = "4px"
+mixed = "{space.unit} + 1em"
+bad_math = "{color.danger} * 2"

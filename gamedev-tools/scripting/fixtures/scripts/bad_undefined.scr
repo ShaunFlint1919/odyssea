@@ -1,0 +1,6 @@
+let health = 100;
+fn heal(amount) {
+    helth = health + amount;
+    return healt;
+}
+heal(5, 6);

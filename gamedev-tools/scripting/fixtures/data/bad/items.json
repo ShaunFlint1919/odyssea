@@ -1,0 +1,5 @@
+[
+  {"id": "iron_ore", "name": "item.iron_ore", "kind": "material", "weight": 1.5},
+  {"id": "iron_sword", "name": "item.iron_sword", "kind": "weapn", "power": 12.5, "crafted_from": ["iron_oar"]},
+  {"id": "iron_ore", "name": "Item Iron Ore", "kind": "material", "wieght": 2}
+]

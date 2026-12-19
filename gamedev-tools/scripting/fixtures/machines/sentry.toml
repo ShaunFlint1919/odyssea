@@ -1,0 +1,45 @@
+# A turret/sentry AI that is agnostic to genre: patrol, engage, retreat to
+# repair, and break when destroyed.
+name = "sentry"
+initial = "idle"
+events = ["spot", "lose", "hit", "tick", "repair"]
+
+[vars]
+hp = { init = 100, min = 0, max = 100 }
+heat = { init = 0, min = 0, max = 10 }
+
+[states.idle]
+on_enter = ["heat = 0"]
+on = [
+  { event = "spot", target = "engage", guard = "hp > 25" },
+  { event = "spot", target = "retreat", guard = "hp <= 25" },
+  { event = "hit", target = "idle", actions = ["hp = hp - 15"] },
+]
+
+[states.engage]
+on = [
+  { event = "tick", target = "overheated", guard = "heat >= 9" },
+  { event = "tick", target = "engage", guard = "heat < 9", actions = ["heat = heat + 1"] },
+  { event = "lose", target = "idle" },
+  { event = "hit", target = "destroyed", guard = "hp <= 15", actions = ["hp = 0"] },
+  { event = "hit", target = "retreat", guard = "hp > 15 and hp <= 40", actions = ["hp = hp - 15"] },
+  { event = "hit", target = "engage", guard = "hp > 40", actions = ["hp = hp - 15"] },
+]
+
+[states.overheated]
+on = [
+  { event = "tick", target = "engage", guard = "heat <= 1" },
+  { event = "tick", target = "overheated", guard = "heat > 1", actions = ["heat = heat - 2"] },
+  { event = "hit", target = "destroyed", guard = "hp <= 15", actions = ["hp = 0"] },
+  { event = "hit", target = "overheated", guard = "hp > 15", actions = ["hp = hp - 15"] },
+]
+
+[states.retreat]
+on = [
+  { event = "repair", target = "idle", actions = ["hp = min(hp + 50, 100)"] },
+  { event = "hit", target = "destroyed", guard = "hp <= 15", actions = ["hp = 0"] },
+  { event = "hit", target = "retreat", guard = "hp > 15", actions = ["hp = hp - 15"] },
+]
+
+[states.destroyed]
+final = true

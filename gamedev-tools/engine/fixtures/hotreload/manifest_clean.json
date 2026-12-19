@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hashes": {
+    "levels/cave.lvl": "72cd7638e5a7b5fe",
+    "levels/menu.lvl": "3764d6d9b6cd4fc4",
+    "materials/moss.mat": "2724922bd58e1cc1",
+    "materials/rock.mat": "2eb813dedf583739",
+    "shaders/common.glsl": "bb0846b5efbeb6b9",
+    "shaders/lit.glsl": "6419bb9d3fc5b678",
+    "textures/moss.png": "8ca0f492aa0e20f7",
+    "textures/rock.png": "5234257fbeefdbb4"
+  }
+}

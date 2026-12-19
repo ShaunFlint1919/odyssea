@@ -1,0 +1,23 @@
+# Deliberately broken: overlapping guards, a typo'd target and an orphan.
+name = "door"
+initial = "closed"
+events = ["open", "close", "kick"]
+
+[vars]
+strength = { init = 5, min = 0, max = 20 }
+
+[states.closed]
+on = [
+  { event = "open", target = "opened" },
+  { event = "kick", target = "broken", guard = "strength >= 10" },
+  { event = "kick", target = "closed", guard = "strength <= 10" },
+]
+
+[states.opened]
+on = [{ event = "close", target = "closed" }]
+
+[states.broken]
+final = true
+
+[states.secret_room]
+on = [{ event = "open", target = "closed" }]

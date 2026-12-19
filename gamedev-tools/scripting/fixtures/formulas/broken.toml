@@ -1,0 +1,13 @@
+# A sheet with real bugs: the sweep must find witnesses.
+[vars]
+level = { min = 1, max = 60, step = 1 }
+armor = { min = -20, max = 300, step = 5 }
+
+[formulas]
+# Divides by zero when level == 10.
+falloff = "100 / (level - 10)"
+# Negative armor below -100 is impossible here, but armor=-20 is fine;
+# sqrt of a negative appears for armor < 0.
+mitigation = "sqrt(armor) / 20"
+# Explodes far beyond any sane value.
+gold_curve = "exp(level * 2)"

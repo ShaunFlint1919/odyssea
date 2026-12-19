@@ -1,0 +1,37 @@
+# "Ossa Thorne" (draft patch): the knee lost blockstun and the string now leaks.
+name = "Ossa Thorne (draft)"
+
+[[moves]]
+name = "wick-jab"
+startup = 4
+active = 2
+recovery = 9
+hitstun = 12
+blockstun = 9
+damage = 30
+safe = true
+
+[[moves]]
+name = "ember-knee"
+startup = 6
+active = 3
+recovery = 14
+hitstun = 16
+blockstun = 9
+damage = 55
+safe = true
+
+[[moves]]
+name = "hook-sweep"
+startup = 9
+active = 3
+recovery = 22
+hitstun = 20
+blockstun = 14
+damage = 80
+safe = false
+
+[[strings]]
+name = "jab-knee"
+moves = ["wick-jab", "ember-knee"]
+expect = "blockstring"

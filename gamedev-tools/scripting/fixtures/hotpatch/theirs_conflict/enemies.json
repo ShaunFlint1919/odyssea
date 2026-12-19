@@ -1,0 +1,4 @@
+[
+  {"id": "cinder_imp", "name": "enemy.cinder_imp", "hp": 40, "speed": 6.5, "drops": ["iron_ore"], "abilities": ["fire_dart"], "tags": ["Enemy.Demon", "Element.Fire"]},
+  {"id": "frost_warden", "name": "enemy.frost_warden", "hp": 900, "speed": 2.0, "drops": ["iron_sword", "tonic"], "abilities": ["ice_wall", "fire_dart"], "tags": ["Enemy.Construct.Boss", "Element.Ice"]}
+]

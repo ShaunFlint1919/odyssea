@@ -1,0 +1,83 @@
+{
+  "map": "maps/front.txt",
+  "teams": [
+    "blue",
+    "red"
+  ],
+  "units": [
+    {
+      "team": "blue",
+      "pos": [
+        2,
+        2
+      ],
+      "strength": 6
+    },
+    {
+      "team": "blue",
+      "pos": [
+        3,
+        5
+      ],
+      "strength": 4
+    },
+    {
+      "team": "blue",
+      "pos": [
+        6,
+        7
+      ],
+      "strength": 3
+    },
+    {
+      "team": "red",
+      "pos": [
+        27,
+        1
+      ],
+      "strength": 5
+    },
+    {
+      "team": "red",
+      "pos": [
+        25,
+        5
+      ],
+      "strength": 6
+    },
+    {
+      "team": "red",
+      "pos": [
+        21,
+        7
+      ],
+      "strength": 2
+    }
+  ],
+  "decay": 0.2,
+  "momentum": 0.7,
+  "iterations": 80,
+  "expect": [
+    {
+      "cell": [
+        14,
+        0
+      ],
+      "owner": "blue"
+    },
+    {
+      "cell": [
+        20,
+        3
+      ],
+      "owner": "blue"
+    },
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "owner": "blue"
+    }
+  ]
+}

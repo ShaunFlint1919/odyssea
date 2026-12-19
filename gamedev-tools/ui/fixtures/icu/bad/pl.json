@@ -1,0 +1,8 @@
+{
+  "inventory.items": "{count, plural, one {Masz # przedmiot} other {Masz # przedmiotów}}",
+  "quest.reward": "{gracz} zdobywa {xp, number} PD",
+  "party.invite": "{gender, select, female {{name} zaprasza cię do drużyny} male {{name} zaprasza cię do drużyny}}",
+  "race.place": "Ukończono na {place, selectordinal, other {#.} miejscu!",
+  "save.time": "Ostatni zapis: {when, time, short}",
+  "shop.quote": "Naciśnij '{A}', aby kupić"
+}

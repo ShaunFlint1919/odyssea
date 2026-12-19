@@ -1,0 +1,34 @@
+# "Saltline" balance draft: the rifle buff makes it best everywhere and
+# leaves the SMG strictly worse at every range.
+[target]
+health = 100.0
+armor = 50.0
+armor_absorb = 0.4
+
+[[weapons]]
+name = "brine-smg"
+damage = 18.0
+rpm = 900.0
+magazine = 32
+reload_s = 1.9
+headshot_mult = 1.4
+falloff = [[8.0, 1.0], [25.0, 0.55]]
+
+[[weapons]]
+name = "gull-rifle"
+damage = 34.0
+rpm = 720.0
+magazine = 30
+reload_s = 2.0
+headshot_mult = 1.6
+falloff = [[30.0, 1.0], [80.0, 0.9]]
+
+[[weapons]]
+name = "lighthouse-dmr"
+damage = 58.0
+rpm = 200.0
+magazine = 10
+reload_s = 2.8
+headshot_mult = 2.0
+armor_pen = 0.5
+falloff = [[50.0, 1.0], [120.0, 0.85]]

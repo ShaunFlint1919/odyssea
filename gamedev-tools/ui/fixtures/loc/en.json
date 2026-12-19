@@ -1,0 +1,17 @@
+{
+  "menu": {
+    "play": "Play",
+    "options": "Options",
+    "quit": "Quit game",
+    "continue": "Continue"
+  },
+  "hud": {
+    "score": "Score: %d",
+    "greeting": "Welcome back, {name}!",
+    "ammo": "{current}/{max}"
+  },
+  "dialog": {
+    "tip": "<b>Tip:</b> press {button} to jump.",
+    "save_confirm": "Overwrite the save in slot {slot}?"
+  }
+}

@@ -1,0 +1,28 @@
+# Asset dependency graph: deps must be (re)loaded before dependents.
+[[asset]]
+path = "shaders/common.glsl"
+
+[[asset]]
+path = "shaders/lit.glsl"
+deps = ["shaders/common.glsl"]
+
+[[asset]]
+path = "textures/rock.png"
+
+[[asset]]
+path = "textures/moss.png"
+
+[[asset]]
+path = "materials/rock.mat"
+deps = ["shaders/lit.glsl", "textures/rock.png"]
+
+[[asset]]
+path = "materials/moss.mat"
+deps = ["shaders/lit.glsl", "textures/moss.png"]
+
+[[asset]]
+path = "levels/cave.lvl"
+deps = ["materials/rock.mat", "materials/moss.mat"]
+
+[[asset]]
+path = "levels/menu.lvl"

@@ -1,0 +1,20 @@
+{"traceEvents": [
+  {"name": "Frame", "ph": "X", "ts": 0, "dur": 15000, "tid": 1, "pid": 1},
+  {"name": "Update", "ph": "X", "ts": 100, "dur": 6000, "tid": 1, "pid": 1},
+  {"name": "AI", "ph": "X", "ts": 200, "dur": 2500, "tid": 1, "pid": 1},
+  {"name": "Physics", "ph": "X", "ts": 3000, "dur": 3000, "tid": 1, "pid": 1},
+  {"name": "Render", "ph": "X", "ts": 6200, "dur": 8000, "tid": 1, "pid": 1},
+  {"name": "Frame", "ph": "X", "ts": 16000, "dur": 21000, "tid": 1, "pid": 1},
+  {"name": "Update", "ph": "X", "ts": 16100, "dur": 14000, "tid": 1, "pid": 1},
+  {"name": "AI", "ph": "X", "ts": 16200, "dur": 2000, "tid": 1, "pid": 1},
+  {"name": "Physics", "ph": "X", "ts": 18300, "dur": 11000, "tid": 1, "pid": 1},
+  {"name": "Render", "ph": "X", "ts": 30200, "dur": 6500, "tid": 1, "pid": 1},
+  {"name": "Frame", "ph": "B", "ts": 38000, "tid": 1, "pid": 1},
+  {"name": "Update", "ph": "B", "ts": 38100, "tid": 1, "pid": 1},
+  {"name": "Update", "ph": "E", "ts": 44000, "tid": 1, "pid": 1},
+  {"name": "Render", "ph": "B", "ts": 44100, "tid": 1, "pid": 1},
+  {"name": "Render", "ph": "E", "ts": 52000, "tid": 1, "pid": 1},
+  {"name": "Frame", "ph": "E", "ts": 52500, "tid": 1, "pid": 1},
+  {"name": "AssetStream", "ph": "X", "ts": 500, "dur": 40000, "tid": 2, "pid": 1},
+  {"name": "Decompress", "ph": "X", "ts": 1000, "dur": 12000, "tid": 2, "pid": 1}
+]}

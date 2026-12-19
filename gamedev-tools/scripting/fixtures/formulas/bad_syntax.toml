@@ -1,0 +1,6 @@
+[vars]
+x = { min = 0, max = 1 }
+
+[formulas]
+ok = "x * 2"
+typo = "x * (2 + "

@@ -1,0 +1,28 @@
+# Theme with low-contrast pairs and red/green team colors.
+[colors]
+bg = "#2A2A2A"
+text = "#E0E0E0"
+hint = "#6C6C6C"
+health = "#D23C3C"
+stamina = "#5E8C31"
+placeholder = "#FFFFFF33"
+
+[[pairs]]
+name = "body text"
+fg = "text"
+bg = "bg"
+
+[[pairs]]
+name = "hint text"
+fg = "hint"
+bg = "bg"
+
+[[pairs]]
+name = "input placeholder"
+fg = "placeholder"
+bg = "bg"
+
+[[distinct]]
+name = "resource bars"
+colors = ["health", "stamina"]
+min_delta_e = 15

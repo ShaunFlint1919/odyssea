@@ -1,0 +1,17 @@
+{
+  "menu": {
+    "play": "Jouer",
+    "options": "Options",
+    "quit": "Quitter le jeu",
+    "continue": "Continuer"
+  },
+  "hud": {
+    "score": "Score : %d",
+    "greeting": "Bon retour, {name} !",
+    "ammo": "{current}/{max}"
+  },
+  "dialog": {
+    "tip": "<b>Astuce :</b> appuyez sur {button} pour sauter.",
+    "save_confirm": "Écraser la sauvegarde de l’emplacement {slot} ?"
+  }
+}

@@ -1,0 +1,7 @@
+# Steady 220 Hz sine pad: loop-friendly material for aud-loop-finder / aud-adpcm.
+wave = "sine"
+freq_hz = 220.0
+attack_s = 0.0
+sustain_s = 3.0
+decay_s = 0.0
+volume_db = -12.0

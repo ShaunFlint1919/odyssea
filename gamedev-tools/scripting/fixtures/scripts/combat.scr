@@ -1,0 +1,32 @@
+// Damage resolution with crits, armor and a status effect timer.
+let armor = 12;
+let hp = 250;
+let burning = 0;
+
+fn mitigate(raw, armor) {
+    return raw * 100 / (100 + armor);
+}
+
+fn attack(power, crit) {
+    let dmg = mitigate(power, armor);
+    if crit and power > 20 {
+        dmg = dmg * 2;
+    }
+    return host.damage("boss", dmg);
+}
+
+let turn = 0;
+while hp > 0 and turn < 50 {
+    let crit = turn % 4 == 3;
+    hp -= attack(18 + turn, crit);
+    if turn == 5 {
+        burning = 3;
+    }
+    if burning > 0 {
+        hp -= 4;
+        burning -= 1;
+    }
+    turn += 1;
+}
+print("boss defeated on turn " + turn);
+return turn;

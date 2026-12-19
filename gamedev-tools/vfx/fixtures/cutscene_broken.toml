@@ -1,0 +1,23 @@
+# Broken edit: overlapping cameras, a 5-frame flash cut, a black gap, drifting subs,
+# an unreadable subtitle, a missing asset and an event after the end.
+name = "ch2_ambush_rough"
+fps = 30.0
+duration = 10.0
+min_cut_frames = 12
+assets = ["cam_wide", "cam_low", "cam_flash", "anim_bandit_draw", "vo_bandit_01"]
+
+camera = [
+  { start = 0.0, end = 3.0, asset = "cam_wide" },
+  { start = 2.5, end = 5.0, asset = "cam_low" },
+  { start = 5.0, end = 5.1666667, asset = "cam_flash" },
+  { start = 6.0, end = 10.0, asset = "cam_dolly_missing" },
+]
+anim = [
+  { start = 0.0, end = 4.0, asset = "anim_bandit_draw", lane = "bandit" },
+  { start = 3.0, end = 6.0, asset = "anim_bandit_draw", lane = "bandit" },
+]
+audio = [ { start = 2.0, end = 4.0, asset = "vo_bandit_01", line = "B01" } ]
+subtitle = [
+  { start = 2.4, end = 3.0, line = "B01", text = "Hand over the relic and nobody else needs to get hurt tonight, traveller." },
+]
+event = [ { time = 11.0, name = "fade_out" } ]

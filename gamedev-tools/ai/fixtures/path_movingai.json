@@ -1,0 +1,8 @@
+{
+  "map": "maps/bench.map",
+  "cases": [
+    {"start": [2, 4], "goal": [11, 7], "optimal": 10.8284},
+    {"start": [2, 4], "goal": [7, 3], "optimal": 12.8284},
+    {"start": [0, 0], "goal": [11, 0], "optimal": 11.0}
+  ]
+}

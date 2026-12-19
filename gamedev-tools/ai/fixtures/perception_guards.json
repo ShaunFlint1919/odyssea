@@ -1,0 +1,17 @@
+{
+  "map": "maps/guards.txt",
+  "observers": {
+    "north_guard": {"pos": [1, 1], "facing_deg": 0, "fov_deg": 90, "range": 12, "hearing": 5},
+    "east_guard": {"pos": [18, 6], "facing_deg": 180, "fov_deg": 120, "range": 12, "hearing": 4}
+  },
+  "cases": [
+    {"name": "sees player down the north corridor", "observer": "north_guard", "target": [10, 1], "expect": "seen"},
+    {"name": "wall hides player in the west room", "observer": "north_guard", "target": [5, 3], "expect": "unnoticed"},
+    {"name": "hears loud player in the west room", "observer": "north_guard", "target": [5, 3], "noise": 2.0, "expect": "heard"},
+    {"name": "quiet footsteps too far to hear", "observer": "north_guard", "target": [5, 3], "noise": 0.5, "expect": "unnoticed"},
+    {"name": "sees player along the south corridor", "observer": "east_guard", "target": [10, 6], "expect": "seen"},
+    {"name": "player north of guard is outside the cone", "observer": "east_guard", "target": [18, 1], "expect": "unnoticed"},
+    {"name": "player beyond sight range", "observer": "east_guard", "target": [5, 6], "expect": "unnoticed"},
+    {"name": "pillar blocks diagonal view", "observer": "east_guard", "target": [7, 4], "expect": "unnoticed"}
+  ]
+}

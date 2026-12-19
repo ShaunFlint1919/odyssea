@@ -1,0 +1,10 @@
+{
+  "map": "maps/guards.txt",
+  "observers": {
+    "north_guard": {"pos": [1, 1], "facing_deg": 0, "fov_deg": 90, "range": 12, "hearing": 5}
+  },
+  "cases": [
+    {"name": "designer thinks the guard sees through the wall", "observer": "north_guard", "target": [5, 3], "expect": "seen"},
+    {"name": "designer thinks the guard has eyes in the back", "observer": "north_guard", "target": [1, 6], "expect": "seen"}
+  ]
+}

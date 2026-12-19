@@ -1,0 +1,9 @@
+{
+  "map": "maps/weighted.txt",
+  "connectivity": 4,
+  "cases": [
+    {"start": [0, 0], "goal": [14, 6], "optimal": 24.0},
+    {"start": [7, 6], "goal": [0, 6], "optimal": 15.0},
+    {"start": [14, 0], "goal": [0, 3], "optimal": 22.0}
+  ]
+}
