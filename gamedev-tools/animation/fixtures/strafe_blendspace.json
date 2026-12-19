@@ -1,0 +1,18 @@
+{
+  "name": "strafe",
+  "axes": [
+    {"name": "velocity_x", "min": -1.0, "max": 1.0},
+    {"name": "velocity_z", "min": -1.0, "max": 1.0}
+  ],
+  "samples": [
+    {"clip": "idle",          "pos": [0.0, 0.0]},
+    {"clip": "walk_fwd",      "pos": [0.0, 1.0]},
+    {"clip": "walk_back",     "pos": [0.0, -1.0]},
+    {"clip": "strafe_left",   "pos": [-1.0, 0.0]},
+    {"clip": "strafe_right",  "pos": [1.0, 0.0]},
+    {"clip": "walk_fwd_l",    "pos": [-1.0, 1.0]},
+    {"clip": "walk_fwd_r",    "pos": [1.0, 1.0]},
+    {"clip": "walk_back_l",   "pos": [-1.0, -1.0]},
+    {"clip": "walk_back_r",   "pos": [1.0, -1.0]}
+  ]
+}

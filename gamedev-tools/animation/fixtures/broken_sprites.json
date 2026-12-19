@@ -1,0 +1,25 @@
+{
+  "sheet": {"name": "enemy", "frame_count": 12},
+  "tick_ms": 16.667,
+  "animations": [
+    {
+      "name": "walk", "mode": "loop", "range": [0, 5],
+      "frames": [
+        {"index": 0, "duration_ms": 100}, {"index": 1, "duration_ms": 100},
+        {"index": 3, "duration_ms": 100}, {"index": 4, "duration_ms": 0},
+        {"index": 5, "duration_ms": 100}, {"index": 0, "duration_ms": 100}
+      ]
+    },
+    {
+      "name": "bite", "mode": "once",
+      "frames": [
+        {"index": 6, "duration_ms": 50.001},
+        {"index": 7, "duration_ms": 50.001, "hitbox": true},
+        {"index": 8, "duration_ms": 50.001},
+        {"index": 14, "duration_ms": 50.001}
+      ],
+      "attack_windows": [{"start_ms": 120.0, "end_ms": 180.0}, {"start_ms": 150.0, "end_ms": 400.0}]
+    },
+    {"name": "pulse", "mode": "ping_pong", "frames": [{"index": 9, "duration_ms": 100}]}
+  ]
+}

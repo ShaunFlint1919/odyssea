@@ -1,0 +1,40 @@
+{
+  "rules": {
+    "required_by_tag": {
+      "locomotion": ["footstep_l", "footstep_r"],
+      "combat": ["hit"]
+    },
+    "contact_events": {"footstep_l": "LeftFootContact", "footstep_r": "RightFootContact"},
+    "tolerance": 0.04,
+    "known_events": ["footstep_l", "footstep_r", "hit"]
+  },
+  "clips": [
+    {
+      "name": "walk",
+      "length": 2.0,
+      "source": "walk.bvh",
+      "contact_joints": {"LeftFootContact": "LeftFoot", "RightFootContact": "RightFoot"},
+      "tags": ["locomotion"],
+      "events": [
+        {"name": "footstep_r", "time": 0.22},
+        {"name": "footstep_r", "time": 0.23},
+        {"name": "footstep_l", "time": 0.95},
+        {"name": "footstep_r", "time": 1.22},
+        {"name": "footstep_l", "time": 2.4},
+        {"name": "fottstep_l", "time": 1.72}
+      ]
+    },
+    {
+      "name": "slash",
+      "length": 0.8,
+      "tags": ["combat"],
+      "events": [{"name": "hit", "time": -0.1}]
+    },
+    {
+      "name": "kick",
+      "length": 0.6,
+      "tags": ["combat"],
+      "events": []
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "joints": [
+    {"name": "pelvis",     "parent": null, "offset": [0.0, 0.95, 0.0]},
+    {"name": "spine_01",   "parent": 0,    "offset": [0.0, 0.105, 0.0]},
+    {"name": "head",       "parent": 1,    "offset": [0.0, 0.525, 0.0]},
+    {"name": "upperarm_l", "parent": 1,    "offset": [0.189, 0.441, 0.0]},
+    {"name": "upperarm_r", "parent": 1,    "offset": [-0.189, 0.441, 0.0]},
+    {"name": "thigh_l",    "parent": 0,    "offset": [0.105, 0.0, 0.0]},
+    {"name": "calf_l",     "parent": 5,    "offset": [0.0, -0.4725, 0.0]},
+    {"name": "foot_l",     "parent": 6,    "offset": [0.0, -0.4725, 0.0]},
+    {"name": "thigh_r",    "parent": 0,    "offset": [-0.105, 0.0, 0.0]},
+    {"name": "calf_r",     "parent": 8,    "offset": [0.0, -0.4725, 0.0]},
+    {"name": "foot_r",     "parent": 9,    "offset": [0.0, -0.4725, 0.0]},
+    {"name": "ik_foot_root", "parent": null, "offset": [0.0, 0.0, 0.0]}
+  ]
+}

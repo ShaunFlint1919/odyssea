@@ -1,0 +1,25 @@
+{
+  "textures": [
+    { "name": "terrain_albedo", "width": 2048, "height": 2048, "format": "BC7", "layers": 4 },
+    { "name": "terrain_normal", "width": 2048, "height": 2048, "format": "BC7", "layers": 4 },
+    { "name": "props_atlas", "width": 1024, "height": 1024, "format": "BC7", "count": 6 },
+    { "name": "ui", "width": 1024, "height": 512, "format": "RGBA8", "mips": false, "streamable": false }
+  ],
+  "meshes": [
+    { "name": "terrain", "vertices": 66049, "triangles": 131072, "materials": 1 },
+    { "name": "rocks", "vertices": 1200, "triangles": 2000, "instances": 40, "materials": 1, "instanced": true },
+    { "name": "trees", "vertices": 3000, "triangles": 4200, "instances": 60, "materials": 2, "instanced": true },
+    { "name": "player", "vertices": 9000, "triangles": 12000, "materials": 3, "vertex_stride": 56 },
+    { "name": "water", "vertices": 4096, "triangles": 8192, "casts_shadows": false, "transparent_coverage": 0.25 }
+  ],
+  "render_targets": [
+    { "name": "gbuffer_albedo", "format": "RGBA8" },
+    { "name": "gbuffer_normal", "format": "RGBA16F" },
+    { "name": "hdr", "format": "RGBA16F" },
+    { "name": "shadow_map", "format": "RGBA8", "width": 2048, "height": 2048 },
+    { "name": "bloom", "format": "RGBA16F", "scale": 0.5 }
+  ],
+  "particles": [
+    { "name": "dust", "max_particles": 2000, "screen_coverage": 0.1, "layers": 2 }
+  ]
+}

@@ -1,0 +1,21 @@
+# Custom platform tiers for gfx-gpu-budget.
+[[tier]]
+name = "handheld"
+width = 1280
+height = 800
+vram_mb = 1024.0
+draw_calls = 800
+triangles = 1_000_000
+overdraw = 2.5
+shadow_cascades = 2
+texture_lod_bias = 1
+
+[[tier]]
+name = "desktop"
+width = 1920
+height = 1080
+vram_mb = 6144.0
+draw_calls = 4000
+triangles = 6_000_000
+overdraw = 3.5
+shadow_cascades = 4

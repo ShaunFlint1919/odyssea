@@ -1,0 +1,14 @@
+{
+  "name": "broken_skeleton",
+  "frame_time": 0.0333333,
+  "joints": [
+    {"name": "Hips", "parent": null, "offset": [0, 90, 0], "channels": ["Xposition", "Yposition", "Zposition", "Yrotation"]},
+    {"name": "Spine", "parent": 0, "offset": [0, 10, 0], "channels": ["Xrotation"]},
+    {"name": "Spine", "parent": 1, "offset": [0, 20, 0], "channels": ["Xrotation"]},
+    {"name": "Prop", "parent": null, "offset": [30, 0, 0], "channels": []}
+  ],
+  "frames": [
+    [0, 90, 0, 0, 0, 0],
+    [0, 90, 1, 2, 1, 1]
+  ]
+}

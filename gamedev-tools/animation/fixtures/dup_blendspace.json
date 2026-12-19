@@ -1,0 +1,9 @@
+{
+  "name": "dupes",
+  "axes": [{"name": "speed", "min": 0.0, "max": 4.0}],
+  "samples": [
+    {"clip": "walk", "pos": [1.0]},
+    {"clip": "walk_alt", "pos": [1.0]},
+    {"clip": "run", "pos": [4.0]}
+  ]
+}

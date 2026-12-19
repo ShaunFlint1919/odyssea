@@ -1,0 +1,60 @@
+# Deliberately broken state machine for anim-fsm-lint.
+name = "combat_broken"
+entry = "Idle"
+
+[[parameters]]
+name = "speed"
+type = "float"
+
+[[parameters]]
+name = "attacking"
+type = "bool"
+
+[[parameters]]
+name = "stamina"
+type = "int"
+
+[[states]]
+name = "Idle"
+loop = true
+
+[[states]]
+name = "Attack"
+duration = 0.5
+
+[[states]]
+name = "Block"
+loop = true
+
+[[states]]
+name = "Taunt"
+duration = 1.0
+
+# contradictory: speed > 5 and speed < 2
+[[transitions]]
+from = "Idle"
+to = "Attack"
+blend = 0.8
+conditions = [ { param = "speed", op = ">", value = 5.0 }, { param = "speed", op = "<", value = 2.0 } ]
+
+# shadowed by the next one: identical conditions
+[[transitions]]
+from = "Idle"
+to = "Block"
+conditions = [ { param = "attacking", op = "==", value = true } ]
+
+[[transitions]]
+from = "Idle"
+to = "Attack"
+conditions = [ { param = "attacking", op = "==", value = true } ]
+
+# unknown parameter + bad operator on bool
+[[transitions]]
+from = "Block"
+to = "Idle"
+conditions = [ { param = "stagger", op = ">", value = 1.0 }, { param = "attacking", op = ">", value = 1.0 } ]
+
+# instant transition to a state that does not exist
+[[transitions]]
+from = "Block"
+to = "Parry"

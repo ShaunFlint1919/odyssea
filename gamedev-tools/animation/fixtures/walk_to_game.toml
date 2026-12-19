@@ -1,0 +1,18 @@
+# BVH mocap skeleton (cm) -> game rig (m). Expect a uniform ~0.0105 scale.
+source = "walk.bvh"
+target = "game_rig.json"
+required = ["pelvis", "spine_01", "head", "thigh_l", "calf_l", "foot_l", "thigh_r", "calf_r", "foot_r"]
+scale_tolerance = 0.15
+
+[map]
+Hips = "pelvis"
+Spine = "spine_01"
+Head = "head"
+LeftArm = "upperarm_l"
+RightArm = "upperarm_r"
+LeftUpLeg = "thigh_l"
+LeftLeg = "calf_l"
+LeftFoot = "foot_l"
+RightUpLeg = "thigh_r"
+RightLeg = "calf_r"
+RightFoot = "foot_r"

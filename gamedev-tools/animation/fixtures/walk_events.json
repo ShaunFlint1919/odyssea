@@ -1,0 +1,57 @@
+{
+  "rules": {
+    "required_by_tag": {
+      "locomotion": ["footstep_l", "footstep_r"],
+      "combat": ["hit", "sfx_swing"]
+    },
+    "contact_events": {
+      "footstep_l": "LeftFootContact",
+      "footstep_r": "RightFootContact"
+    },
+    "tolerance": 0.04,
+    "duplicate_window": 0.02,
+    "known_events": ["footstep_l", "footstep_r", "hit", "sfx_swing", "vfx_dust"]
+  },
+  "clips": [
+    {
+      "name": "walk",
+      "length": 2.0,
+      "source": "walk.bvh",
+      "contact_joints": {"LeftFootContact": "LeftFoot", "RightFootContact": "RightFoot"},
+      "contact_height": 0.5,
+      "tags": ["locomotion"],
+      "events": [
+        {"name": "footstep_r", "time": 0.22},
+        {"name": "vfx_dust", "time": 0.25},
+        {"name": "footstep_l", "time": 0.72},
+        {"name": "footstep_r", "time": 1.22},
+        {"name": "footstep_l", "time": 1.71}
+      ]
+    },
+    {
+      "name": "slash",
+      "length": 0.8,
+      "fps": 10,
+      "tags": ["combat"],
+      "events": [
+        {"name": "sfx_swing", "time": 0.15},
+        {"name": "hit", "time": 0.35}
+      ]
+    },
+    {
+      "name": "jog_loop",
+      "length": 0.6,
+      "fps": 10,
+      "loop": true,
+      "tags": ["locomotion"],
+      "curves": {
+        "LeftFootContact":  [1, 1, 0, 0, 0, 0, 0],
+        "RightFootContact": [0, 0, 0, 1, 1, 0, 0]
+      },
+      "events": [
+        {"name": "footstep_l", "time": 0.0},
+        {"name": "footstep_r", "time": 0.25}
+      ]
+    }
+  ]
+}

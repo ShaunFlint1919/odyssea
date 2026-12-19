@@ -1,0 +1,16 @@
+{
+  "textures": [
+    { "name": "hero_4k", "width": 4096, "height": 4096, "format": "RGBA8", "count": 12 },
+    { "name": "skybox", "width": 2048, "height": 2048, "format": "RGBA16F", "layers": 6 }
+  ],
+  "meshes": [
+    { "name": "crowd", "vertices": 20000, "triangles": 30000, "instances": 400, "materials": 4 },
+    { "name": "city", "vertices": 2000000, "triangles": 3500000, "materials": 120 }
+  ],
+  "render_targets": [
+    { "name": "hdr", "format": "RGBA16F", "msaa": 4 }
+  ],
+  "particles": [
+    { "name": "smoke", "max_particles": 50000, "screen_coverage": 0.6, "layers": 6 }
+  ]
+}

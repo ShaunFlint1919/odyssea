@@ -1,0 +1,10 @@
+{
+  "name": "speed",
+  "axes": [{"name": "speed", "min": 0.0, "max": 6.0}],
+  "samples": [
+    {"clip": "idle", "pos": [0.0]},
+    {"clip": "walk", "pos": [1.2]},
+    {"clip": "jog",  "pos": [3.5]},
+    {"clip": "run",  "pos": [6.0]}
+  ]
+}

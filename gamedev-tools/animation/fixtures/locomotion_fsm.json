@@ -1,0 +1,27 @@
+{
+  "name": "locomotion",
+  "parameters": [
+    {"name": "speed", "type": "float"},
+    {"name": "grounded", "type": "bool"},
+    {"name": "jump", "type": "trigger"}
+  ],
+  "entry": "Idle",
+  "states": [
+    {"name": "Idle", "clip": "idle", "loop": true, "duration": 2.0},
+    {"name": "Walk", "clip": "walk", "loop": true, "duration": 1.0},
+    {"name": "Run", "clip": "run", "loop": true, "duration": 0.7},
+    {"name": "JumpStart", "clip": "jump_start", "duration": 0.3},
+    {"name": "Fall", "clip": "fall", "loop": true, "duration": 0.5},
+    {"name": "Land", "clip": "land", "duration": 0.4}
+  ],
+  "transitions": [
+    {"from": "Idle", "to": "Walk", "conditions": [{"param": "speed", "op": ">", "value": 0.1}], "blend": 0.2},
+    {"from": "Walk", "to": "Idle", "conditions": [{"param": "speed", "op": "<=", "value": 0.1}], "blend": 0.2},
+    {"from": "Walk", "to": "Run", "conditions": [{"param": "speed", "op": ">", "value": 3.0}], "blend": 0.25},
+    {"from": "Run", "to": "Walk", "conditions": [{"param": "speed", "op": "<=", "value": 3.0}], "blend": 0.25},
+    {"from": "*", "to": "JumpStart", "conditions": [{"param": "jump"}, {"param": "grounded", "op": "==", "value": true}], "blend": 0.1},
+    {"from": "JumpStart", "to": "Fall", "exit_time": 0.9, "blend": 0.1},
+    {"from": "Fall", "to": "Land", "conditions": [{"param": "grounded", "op": "==", "value": true}], "blend": 0.05},
+    {"from": "Land", "to": "Idle", "exit_time": 1.0, "blend": 0.2}
+  ]
+}

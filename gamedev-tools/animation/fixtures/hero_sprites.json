@@ -1,0 +1,42 @@
+{
+  "sheet": {"name": "hero", "frame_count": 20},
+  "tick_ms": 16.667,
+  "animations": [
+    {
+      "name": "idle", "mode": "ping_pong", "range": [0, 3],
+      "frames": [
+        {"index": 0, "duration_ms": 166.67},
+        {"index": 1, "duration_ms": 100.0},
+        {"index": 2, "duration_ms": 100.0},
+        {"index": 3, "duration_ms": 166.67}
+      ]
+    },
+    {
+      "name": "run", "mode": "loop", "range": [4, 9],
+      "frames": [
+        {"index": 4, "duration_ms": 83.335}, {"index": 5, "duration_ms": 83.335},
+        {"index": 6, "duration_ms": 83.335}, {"index": 7, "duration_ms": 83.335},
+        {"index": 8, "duration_ms": 83.335}, {"index": 9, "duration_ms": 83.335}
+      ]
+    },
+    {
+      "name": "slash", "mode": "once", "range": [10, 15],
+      "frames": [
+        {"index": 10, "duration_ms": 50.001},
+        {"index": 11, "duration_ms": 50.001},
+        {"index": 12, "duration_ms": 33.334, "hitbox": true},
+        {"index": 13, "duration_ms": 33.334, "hitbox": true},
+        {"index": 14, "duration_ms": 100.002},
+        {"index": 15, "duration_ms": 133.336}
+      ],
+      "attack_windows": [{"start_ms": 100.0, "end_ms": 170.0}]
+    },
+    {
+      "name": "hurt", "mode": "once", "range": [16, 19],
+      "frames": [
+        {"index": 16, "duration_ms": 66.668}, {"index": 17, "duration_ms": 66.668},
+        {"index": 18, "duration_ms": 66.668}, {"index": 19, "duration_ms": 200.004}
+      ]
+    }
+  ]
+}

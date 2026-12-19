@@ -1,0 +1,17 @@
+# Broken mapping: swapped sides, duplicate target, wrong hierarchy, missing bones.
+source = "walk.bvh"
+target = "game_rig.json"
+required = ["pelvis", "head", "foot_l", "foot_r"]
+scale_tolerance = 0.15
+
+[map]
+Hips = "pelvis"
+Spine = "spine_01"
+Head = "upperarm_l"
+LeftArm = "upperarm_r"
+RightArm = "upperarm_r"
+LeftUpLeg = "thigh_l"
+LeftLeg = "foot_l"
+LeftFoot = "calf_l"
+RightUpLeg = "thigh_r"
+RightToe = "toe_r"
