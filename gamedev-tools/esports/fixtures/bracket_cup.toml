@@ -1,0 +1,20 @@
+name = "Saltmarsh Cup"
+format = "single"
+[[teams]]
+name = "Ember Quill"
+seed = 1
+[[teams]]
+name = "Granite Choir"
+seed = 2
+[[teams]]
+name = "Neon Shepherds"
+seed = 3
+[[teams]]
+name = "Ivory Rafters"
+seed = 4
+[[teams]]
+name = "Cobalt Wolves"
+seed = 5
+[[teams]]
+name = "Sable Kites"
+seed = 6

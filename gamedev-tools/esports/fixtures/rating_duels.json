@@ -1,0 +1,6036 @@
+{
+  "matches": [
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 0
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 1
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 2
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 3
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 4
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 5
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 6
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "b",
+      "period": 7
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 8
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 9
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot024"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot002"
+      ],
+      "b": [
+        "pilot001"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot004"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot021"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot008"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot010"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot019"
+      ],
+      "b": [
+        "pilot009"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot028"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 10
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot003"
+      ],
+      "b": [
+        "pilot011"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot017"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot013"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot016"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot010"
+      ],
+      "b": [
+        "pilot008"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot018"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot011"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot018"
+      ],
+      "b": [
+        "pilot027"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot006"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot026"
+      ],
+      "b": [
+        "pilot022"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot007"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot003"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot029"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot029"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot030"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot009"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot004"
+      ],
+      "b": [
+        "pilot023"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot020"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot001"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot025"
+      ],
+      "b": [
+        "pilot017"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot012"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot020"
+      ],
+      "b": [
+        "pilot002"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot030"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot013"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot022"
+      ],
+      "b": [
+        "pilot015"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot006"
+      ],
+      "b": [
+        "pilot012"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot021"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot019"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot007"
+      ],
+      "b": [
+        "pilot014"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot023"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot005"
+      ],
+      "b": [
+        "pilot026"
+      ],
+      "winner": "a",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot024"
+      ],
+      "b": [
+        "pilot005"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot014"
+      ],
+      "b": [
+        "pilot028"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot027"
+      ],
+      "b": [
+        "pilot025"
+      ],
+      "winner": "b",
+      "period": 11
+    },
+    {
+      "a": [
+        "pilot015"
+      ],
+      "b": [
+        "pilot016"
+      ],
+      "winner": "b",
+      "period": 11
+    }
+  ],
+  "true_skill": {
+    "pilot001": -0.9721,
+    "pilot002": -0.6858,
+    "pilot003": -0.8487,
+    "pilot004": -0.1474,
+    "pilot005": 0.8076,
+    "pilot006": -0.9667,
+    "pilot007": 0.0407,
+    "pilot008": 1.1699,
+    "pilot009": 0.3716,
+    "pilot010": -0.5501,
+    "pilot011": -1.3508,
+    "pilot012": 1.1381,
+    "pilot013": 2.199,
+    "pilot014": 1.1188,
+    "pilot015": -0.6145,
+    "pilot016": 0.096,
+    "pilot017": 0.3733,
+    "pilot018": 1.7896,
+    "pilot019": -0.9911,
+    "pilot020": -0.4495,
+    "pilot021": -0.8288,
+    "pilot022": -0.9495,
+    "pilot023": -1.0001,
+    "pilot024": -0.1253,
+    "pilot025": 0.4418,
+    "pilot026": -0.1598,
+    "pilot027": -0.2477,
+    "pilot028": -1.3589,
+    "pilot029": 0.0523,
+    "pilot030": -1.0666
+  }
+}

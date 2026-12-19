@@ -1,0 +1,46 @@
+{
+ "matches": [
+  {
+   "a": [
+    "Vex Morrow",
+    "Ana Lisk"
+   ],
+   "b": [
+    "Cato Fen",
+    "Ruth Ivey"
+   ],
+   "winner": "a",
+   "period": 0
+  },
+  {
+   "a": [
+    "Vex Morrow",
+    "Cato Fen"
+   ],
+   "b": [
+    "Cato Fen",
+    "Bo Strand"
+   ],
+   "winner": "b",
+   "period": 1
+  },
+  {
+   "a": [
+    "Ana Lisk"
+   ],
+   "b": [
+    "Ruth Ivey"
+   ],
+   "winner": "draw",
+   "period": 0
+  },
+  {
+   "a": [],
+   "b": [
+    "Bo Strand"
+   ],
+   "winner": "a",
+   "period": 2
+  }
+ ]
+}

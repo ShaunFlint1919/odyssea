@@ -1,0 +1,484 @@
+{
+ "teams": {
+  "Garnet": [
+   "Aster",
+   "Brin",
+   "Corvo",
+   "Dela",
+   "Eskel"
+  ],
+  "Indigo": [
+   "Fenn",
+   "Gisla",
+   "Harrow",
+   "Ione",
+   "Jory"
+  ]
+ },
+ "duration_s": 1500.0,
+ "winner": "Indigo",
+ "events": [
+  {
+   "t": 53.86,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Harrow"
+  },
+  {
+   "t": 57.9,
+   "kind": "kill",
+   "actor": "Jory",
+   "victim": "Corvo"
+  },
+  {
+   "t": 59.84,
+   "kind": "kill",
+   "actor": "Jory",
+   "victim": "Brin"
+  },
+  {
+   "t": 63.81,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Aster"
+  },
+  {
+   "t": 65.42,
+   "kind": "kill",
+   "actor": "Jory",
+   "victim": "Eskel"
+  },
+  {
+   "t": 1.0,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Harrow"
+  },
+  {
+   "t": 148.04,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Corvo"
+  },
+  {
+   "t": 149.25,
+   "kind": "kill",
+   "actor": "Gisla",
+   "victim": "Aster"
+  },
+  {
+   "t": 151.25,
+   "kind": "kill",
+   "actor": "Nobody",
+   "victim": "Eskel"
+  },
+  {
+   "t": 155.69,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Dela"
+  },
+  {
+   "t": 163.69,
+   "kind": "objective",
+   "team": "Indigo",
+   "name": "relic"
+  },
+  {
+   "t": 268.66,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Aster"
+  },
+  {
+   "t": 273.11,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Brin"
+  },
+  {
+   "t": 275.84,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Eskel"
+  },
+  {
+   "t": 278.19,
+   "kind": "kill",
+   "actor": "Jory",
+   "victim": "Dela"
+  },
+  {
+   "t": 280.08,
+   "kind": "kill",
+   "actor": "Corvo",
+   "victim": "Gisla"
+  },
+  {
+   "t": 283.98,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Corvo"
+  },
+  {
+   "t": 296.57,
+   "kind": "objective",
+   "team": "Indigo",
+   "name": "tower"
+  },
+  {
+   "t": 370.58,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Aster"
+  },
+  {
+   "t": 375.79,
+   "kind": "kill",
+   "actor": "Brin",
+   "victim": "Fenn"
+  },
+  {
+   "t": 425.5,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Dela"
+  },
+  {
+   "t": 431.48,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Fenn"
+  },
+  {
+   "t": 436.93,
+   "kind": "kill",
+   "actor": "Jory",
+   "victim": "Eskel"
+  },
+  {
+   "t": 441.51,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Ione"
+  },
+  {
+   "t": 445.02,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Gisla"
+  },
+  {
+   "t": 447.1,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Corvo"
+  },
+  {
+   "t": 523.19,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Brin"
+  },
+  {
+   "t": 524.88,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Gisla"
+  },
+  {
+   "t": 527.13,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Jory"
+  },
+  {
+   "t": 599.36,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Brin"
+  },
+  {
+   "t": 601.28,
+   "kind": "kill",
+   "actor": "Eskel",
+   "victim": "Gisla"
+  },
+  {
+   "t": 603.49,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Dela"
+  },
+  {
+   "t": 608.4,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Eskel"
+  },
+  {
+   "t": 612.23,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Fenn"
+  },
+  {
+   "t": 617.09,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Harrow"
+  },
+  {
+   "t": 706.94,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Eskel"
+  },
+  {
+   "t": 711.85,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Jory"
+  },
+  {
+   "t": 716.14,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Dela"
+  },
+  {
+   "t": 718.65,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Brin"
+  },
+  {
+   "t": 726.65,
+   "kind": "objective",
+   "team": "Indigo",
+   "name": "relic"
+  },
+  {
+   "t": 824.35,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Eskel"
+  },
+  {
+   "t": 829.73,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Dela"
+  },
+  {
+   "t": 833.14,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Fenn"
+  },
+  {
+   "t": 838.73,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Ione"
+  },
+  {
+   "t": 840.64,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Gisla"
+  },
+  {
+   "t": 911.24,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Dela"
+  },
+  {
+   "t": 1021.45,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Dela"
+  },
+  {
+   "t": 1026.09,
+   "kind": "kill",
+   "actor": "Corvo",
+   "victim": "Jory"
+  },
+  {
+   "t": 1102.57,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Jory"
+  },
+  {
+   "t": 1105.42,
+   "kind": "kill",
+   "actor": "Corvo",
+   "victim": "Fenn"
+  },
+  {
+   "t": 1108.14,
+   "kind": "kill",
+   "actor": "Dela",
+   "victim": "Harrow"
+  },
+  {
+   "t": 1109.96,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Brin"
+  },
+  {
+   "t": 1112.94,
+   "kind": "kill",
+   "actor": "Dela",
+   "victim": "Gisla"
+  },
+  {
+   "t": 1120.94,
+   "kind": "objective",
+   "team": "Garnet",
+   "name": "relic"
+  },
+  {
+   "t": 1186.16,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Corvo"
+  },
+  {
+   "t": 1188.49,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Eskel"
+  },
+  {
+   "t": 1193.79,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Harrow"
+  },
+  {
+   "t": 1198.15,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Aster"
+  },
+  {
+   "t": 1203.85,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Brin"
+  },
+  {
+   "t": 1208.94,
+   "kind": "kill",
+   "actor": "Dela",
+   "victim": "Gisla"
+  },
+  {
+   "t": 1216.94,
+   "kind": "objective",
+   "team": "Indigo",
+   "name": "tower"
+  },
+  {
+   "t": 1259.96,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Fenn"
+  },
+  {
+   "t": 1261.83,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Brin"
+  },
+  {
+   "t": 1264.71,
+   "kind": "kill",
+   "actor": "Aster",
+   "victim": "Ione"
+  },
+  {
+   "t": 1270.18,
+   "kind": "kill",
+   "actor": "Gisla",
+   "victim": "Corvo"
+  },
+  {
+   "t": 1275.72,
+   "kind": "kill",
+   "actor": "Gisla",
+   "victim": "Eskel"
+  },
+  {
+   "t": 1368.87,
+   "kind": "kill",
+   "actor": "Ione",
+   "victim": "Brin"
+  },
+  {
+   "t": 1371.04,
+   "kind": "kill",
+   "actor": "Corvo",
+   "victim": "Ione"
+  },
+  {
+   "t": 1376.45,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Aster"
+  },
+  {
+   "t": 1380.38,
+   "kind": "kill",
+   "actor": "Gisla",
+   "victim": "Eskel"
+  },
+  {
+   "t": 1384.96,
+   "kind": "kill",
+   "actor": "Corvo",
+   "victim": "Harrow"
+  },
+  {
+   "t": 1387.06,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Corvo"
+  },
+  {
+   "t": 1389.13,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Dela"
+  },
+  {
+   "t": 1397.13,
+   "kind": "objective",
+   "team": "Indigo",
+   "name": "tower"
+  },
+  {
+   "t": 1435.51,
+   "kind": "kill",
+   "actor": "Harrow",
+   "victim": "Corvo"
+  },
+  {
+   "t": 1439.03,
+   "kind": "kill",
+   "actor": "Dela",
+   "victim": "Harrow"
+  },
+  {
+   "t": 1445.02,
+   "kind": "kill",
+   "actor": "Fenn",
+   "victim": "Dela"
+  }
+ ]
+}

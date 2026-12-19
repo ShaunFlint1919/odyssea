@@ -1,0 +1,170 @@
+{
+  "players": [
+    {
+      "name": "Rook Lantern",
+      "rating": 2210.0
+    },
+    {
+      "name": "Mira Vale",
+      "rating": 2180.0
+    },
+    {
+      "name": "Juno Ashgrove",
+      "rating": 2150.0
+    },
+    {
+      "name": "Tobin Reed",
+      "rating": 2105.0
+    },
+    {
+      "name": "Kestrel Imai",
+      "rating": 2090.0
+    },
+    {
+      "name": "Orrin Sallow",
+      "rating": 2050.0
+    },
+    {
+      "name": "Pell Marsh",
+      "rating": 2010.0
+    },
+    {
+      "name": "Wren Okafor",
+      "rating": 1985.0
+    },
+    {
+      "name": "Dace Holloway",
+      "rating": 1950.0
+    },
+    {
+      "name": "Ilka Brandt",
+      "rating": 1920.0
+    },
+    {
+      "name": "Soren Quill",
+      "rating": 1890.0
+    },
+    {
+      "name": "Tamsin Rook",
+      "rating": 1860.0
+    },
+    {
+      "name": "Yusuf Calder",
+      "rating": 1800.0
+    }
+  ],
+  "rounds": [
+    {
+      "pairings": [
+        {
+          "a": "Rook Lantern",
+          "b": "Pell Marsh",
+          "result": "1-0"
+        },
+        {
+          "a": "Wren Okafor",
+          "b": "Mira Vale",
+          "result": "0-1"
+        },
+        {
+          "a": "Juno Ashgrove",
+          "b": "Dace Holloway",
+          "result": "1-0"
+        },
+        {
+          "a": "Ilka Brandt",
+          "b": "Tobin Reed",
+          "result": "0-1"
+        },
+        {
+          "a": "Kestrel Imai",
+          "b": "Soren Quill",
+          "result": "1-0"
+        },
+        {
+          "a": "Tamsin Rook",
+          "b": "Orrin Sallow",
+          "result": "0-1"
+        }
+      ],
+      "byes": [
+        "Yusuf Calder"
+      ]
+    },
+    {
+      "pairings": [
+        {
+          "a": "Tobin Reed",
+          "b": "Rook Lantern",
+          "result": "0-1"
+        },
+        {
+          "a": "Mira Vale",
+          "b": "Kestrel Imai",
+          "result": "0-1"
+        },
+        {
+          "a": "Orrin Sallow",
+          "b": "Juno Ashgrove",
+          "result": "1/2"
+        },
+        {
+          "a": "Pell Marsh",
+          "b": "Yusuf Calder",
+          "result": "1-0"
+        },
+        {
+          "a": "Ilka Brandt",
+          "b": "Wren Okafor",
+          "result": "0-1"
+        },
+        {
+          "a": "Dace Holloway",
+          "b": "Soren Quill",
+          "result": "1-0"
+        }
+      ],
+      "byes": [
+        "Tamsin Rook"
+      ]
+    },
+    {
+      "pairings": [
+        {
+          "a": "Rook Lantern",
+          "b": "Kestrel Imai",
+          "result": "1-0"
+        },
+        {
+          "a": "Juno Ashgrove",
+          "b": "Mira Vale",
+          "result": "0-1"
+        },
+        {
+          "a": "Tobin Reed",
+          "b": "Orrin Sallow",
+          "result": "1/2"
+        },
+        {
+          "a": "Dace Holloway",
+          "b": "Pell Marsh",
+          "result": "0-1"
+        },
+        {
+          "a": "Wren Okafor",
+          "b": "Tamsin Rook",
+          "result": "1/2"
+        },
+        {
+          "a": "Yusuf Calder",
+          "b": "Ilka Brandt",
+          "result": "0-1"
+        }
+      ],
+      "byes": [
+        "Soren Quill"
+      ]
+    }
+  ],
+  "bye_points": 1.0
+}

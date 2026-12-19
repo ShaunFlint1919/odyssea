@@ -1,0 +1,652 @@
+{
+ "feeds": [
+  {
+   "name": "main",
+   "delay_s": 120.0,
+   "shows": [
+    "*"
+   ]
+  },
+  {
+   "name": "minimap-overlay",
+   "delay_s": 10.0,
+   "shows": [
+    "position",
+    "kill"
+   ]
+  },
+  {
+   "name": "caster-tablet",
+   "delay_s": 45.0,
+   "shows": [
+    "economy",
+    "strategy"
+   ]
+  }
+ ],
+ "kinds": {
+  "ability": {
+   "window_s": 45.0,
+   "until_round_end": true,
+   "public": false
+  },
+  "economy": {
+   "window_s": null,
+   "until_round_end": true,
+   "public": false
+  },
+  "kill": {
+   "window_s": null,
+   "until_round_end": false,
+   "public": true
+  },
+  "position": {
+   "window_s": 30.0,
+   "until_round_end": true,
+   "public": false
+  },
+  "strategy": {
+   "window_s": null,
+   "until_round_end": true,
+   "public": false
+  }
+ },
+ "events": [
+  {
+   "t": 1.0,
+   "kind": "economy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0001"
+  },
+  {
+   "t": 1.0,
+   "kind": "economy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0002"
+  },
+  {
+   "t": 3.86,
+   "kind": "strategy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0003"
+  },
+  {
+   "t": 5.52,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 6.22,
+   "id": "ev0004"
+  },
+  {
+   "t": 9.26,
+   "kind": "strategy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0005"
+  },
+  {
+   "t": 14.56,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 29.25,
+   "id": "ev0006"
+  },
+  {
+   "t": 15.41,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0007"
+  },
+  {
+   "t": 22.06,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0008"
+  },
+  {
+   "t": 25.87,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0009"
+  },
+  {
+   "t": 28.48,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 44.89,
+   "id": "ev0010"
+  },
+  {
+   "t": 30.12,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 30.58,
+   "id": "ev0011"
+  },
+  {
+   "t": 31.69,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0012"
+  },
+  {
+   "t": 46.73,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0013"
+  },
+  {
+   "t": 47.3,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0014"
+  },
+  {
+   "t": 49.27,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": 61.44,
+   "id": "ev0015"
+  },
+  {
+   "t": 52.02,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0016"
+  },
+  {
+   "t": 56.76,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": 70.37,
+   "id": "ev0017"
+  },
+  {
+   "t": 56.93,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0018"
+  },
+  {
+   "t": 64.72,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0019"
+  },
+  {
+   "t": 75.97,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": 89.34,
+   "id": "ev0020"
+  },
+  {
+   "t": 76.13,
+   "kind": "round_end",
+   "team": null,
+   "public_at": null,
+   "id": "ev0021"
+  },
+  {
+   "t": 92.13,
+   "kind": "economy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0022"
+  },
+  {
+   "t": 92.13,
+   "kind": "economy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0023"
+  },
+  {
+   "t": 92.22,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0024"
+  },
+  {
+   "t": 95.75,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0025"
+  },
+  {
+   "t": 99.07,
+   "kind": "strategy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0026"
+  },
+  {
+   "t": 99.95,
+   "kind": "strategy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0027"
+  },
+  {
+   "t": 104.5,
+   "kind": "kill",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0028"
+  },
+  {
+   "t": 107.17,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0029"
+  },
+  {
+   "t": 109.55,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0030"
+  },
+  {
+   "t": 117.58,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0031"
+  },
+  {
+   "t": 121.01,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0032"
+  },
+  {
+   "t": 132.03,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0033"
+  },
+  {
+   "t": 132.98,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0034"
+  },
+  {
+   "t": 138.62,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0035"
+  },
+  {
+   "t": 140.64,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 147.66,
+   "id": "ev0036"
+  },
+  {
+   "t": 144.32,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0037"
+  },
+  {
+   "t": 165.51,
+   "kind": "kill",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0038"
+  },
+  {
+   "t": 174.46,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0039"
+  },
+  {
+   "t": 181.17,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 200.68,
+   "id": "ev0040"
+  },
+  {
+   "t": 184.38,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0041"
+  },
+  {
+   "t": 187.09,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0042"
+  },
+  {
+   "t": 196.45,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0043"
+  },
+  {
+   "t": 199.97,
+   "kind": "round_end",
+   "team": null,
+   "public_at": null,
+   "id": "ev0044"
+  },
+  {
+   "t": 215.97,
+   "kind": "economy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0045"
+  },
+  {
+   "t": 215.97,
+   "kind": "economy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0046"
+  },
+  {
+   "t": 216.93,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": 234.04,
+   "id": "ev0047"
+  },
+  {
+   "t": 217.74,
+   "kind": "strategy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0048"
+  },
+  {
+   "t": 218.92,
+   "kind": "strategy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0049"
+  },
+  {
+   "t": 237.69,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0050"
+  },
+  {
+   "t": 252.6,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 261.02,
+   "id": "ev0051"
+  },
+  {
+   "t": 255.34,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0052"
+  },
+  {
+   "t": 262.35,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0053"
+  },
+  {
+   "t": 271.78,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0054"
+  },
+  {
+   "t": 277.63,
+   "kind": "kill",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0055"
+  },
+  {
+   "t": 283.11,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0056"
+  },
+  {
+   "t": 284.5,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0057"
+  },
+  {
+   "t": 285.72,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0058"
+  },
+  {
+   "t": 286.18,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 296.81,
+   "id": "ev0059"
+  },
+  {
+   "t": 288.59,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 303.63,
+   "id": "ev0060"
+  },
+  {
+   "t": 290.95,
+   "kind": "kill",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0061"
+  },
+  {
+   "t": 290.97,
+   "kind": "round_end",
+   "team": null,
+   "public_at": null,
+   "id": "ev0062"
+  },
+  {
+   "t": 306.97,
+   "kind": "economy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0063"
+  },
+  {
+   "t": 306.97,
+   "kind": "economy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0064"
+  },
+  {
+   "t": 312.83,
+   "kind": "strategy",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0065"
+  },
+  {
+   "t": 316.78,
+   "kind": "strategy",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0066"
+  },
+  {
+   "t": 316.8,
+   "kind": "kill",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0067"
+  },
+  {
+   "t": 320.12,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0068"
+  },
+  {
+   "t": 323.63,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0069"
+  },
+  {
+   "t": 328.82,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0070"
+  },
+  {
+   "t": 333.44,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0071"
+  },
+  {
+   "t": 339.71,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 343.34,
+   "id": "ev0072"
+  },
+  {
+   "t": 340.11,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0073"
+  },
+  {
+   "t": 344.52,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": null,
+   "id": "ev0074"
+  },
+  {
+   "t": 351.38,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0075"
+  },
+  {
+   "t": 352.64,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0076"
+  },
+  {
+   "t": 362.95,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0077"
+  },
+  {
+   "t": 365.11,
+   "kind": "kill",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0078"
+  },
+  {
+   "t": 365.64,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": null,
+   "id": "ev0079"
+  },
+  {
+   "t": 371.35,
+   "kind": "position",
+   "team": "Garnet",
+   "public_at": 374.3,
+   "id": "ev0080"
+  },
+  {
+   "t": 381.63,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 386.85,
+   "id": "ev0081"
+  },
+  {
+   "t": 382.7,
+   "kind": "ability",
+   "team": "Garnet",
+   "public_at": 396.38,
+   "id": "ev0082"
+  },
+  {
+   "t": 382.73,
+   "kind": "position",
+   "team": "Indigo",
+   "public_at": 395.75,
+   "id": "ev0083"
+  },
+  {
+   "t": 414.96,
+   "kind": "ability",
+   "team": "Indigo",
+   "public_at": 428.29,
+   "id": "ev0084"
+  },
+  {
+   "t": 420.21,
+   "kind": "round_end",
+   "team": null,
+   "public_at": null,
+   "id": "ev0085"
+  }
+ ],
+ "round_end_kind": "round_end"
+}

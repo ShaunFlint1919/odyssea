@@ -1,0 +1,28 @@
+start_date = "2026-05-02"
+days_between_rounds = 3
+slots = ["17:00", "19:30"]
+parallel = 2
+double = true
+min_rest_days = 2
+max_consecutive = 2
+
+[[teams]]
+name = "Harbor Foxes"
+venue = "Pier Hall"
+[[teams]]
+name = "Iron Lilies"
+venue = "Pier Hall"
+unavailable = ["2026-05-05"]
+[[teams]]
+name = "Saffron Drift"
+[[teams]]
+name = "North Gale"
+unavailable = ["2026-05-02", "2026-05-11"]
+[[teams]]
+name = "Plum Circuit"
+[[teams]]
+name = "Glass Owls"
+venue = "Glasshouse"
+[[teams]]
+name = "Ochre Lanterns"
+unavailable = ["2026-05-08"]

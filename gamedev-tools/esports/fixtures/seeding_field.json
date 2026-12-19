@@ -1,0 +1,107 @@
+{
+ "best_of": 3,
+ "final_best_of": 5,
+ "protected": 4,
+ "teams": [
+  {
+   "name": "Copper Herons",
+   "rating": 1905,
+   "seed": 1
+  },
+  {
+   "name": "Velvet Anvils",
+   "rating": 1880,
+   "seed": 2
+  },
+  {
+   "name": "Static Orchard",
+   "rating": 1862,
+   "seed": 3
+  },
+  {
+   "name": "Lantern Moths",
+   "rating": 1850,
+   "seed": 4
+  },
+  {
+   "name": "Quiet Thunder",
+   "rating": 1831,
+   "seed": 5
+  },
+  {
+   "name": "Paper Comets",
+   "rating": 1820,
+   "seed": 6
+  },
+  {
+   "name": "Mossback Union",
+   "rating": 1800,
+   "seed": 7
+  },
+  {
+   "name": "Tidal Ledger",
+   "rating": 1790,
+   "seed": 8
+  },
+  {
+   "name": "Brass Sparrows",
+   "rating": 1772,
+   "seed": 9
+  },
+  {
+   "name": "Hollow Pines",
+   "rating": 1760,
+   "seed": 10
+  },
+  {
+   "name": "Ember Quill",
+   "rating": 1748,
+   "seed": 11
+  },
+  {
+   "name": "Granite Choir",
+   "rating": 1731,
+   "seed": 12
+  },
+  {
+   "name": "Neon Shepherds",
+   "rating": 1720,
+   "seed": 13
+  },
+  {
+   "name": "Ivory Rafters",
+   "rating": 1702,
+   "seed": 14
+  },
+  {
+   "name": "Cobalt Wolves",
+   "rating": 1690,
+   "seed": 15
+  },
+  {
+   "name": "Sable Kites",
+   "rating": 1671,
+   "seed": 16
+  },
+  {
+   "name": "Rust Harriers",
+   "rating": 1660,
+   "seed": 17
+  },
+  {
+   "name": "Opal Garrison",
+   "rating": 1642,
+   "seed": 18
+  },
+  {
+   "name": "Juniper Static",
+   "rating": 1630,
+   "seed": 19
+  },
+  {
+   "name": "Fable Engines",
+   "rating": 1611,
+   "seed": 20
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Driftwood Invitational",
+  "format": "double",
+  "grand_final_reset": true,
+  "teams": [
+    {"name": "Copper Herons", "rating": 1820},
+    {"name": "Velvet Anvils", "rating": 1790},
+    {"name": "Static Orchard", "rating": 1745},
+    {"name": "Lantern Moths", "rating": 1700},
+    {"name": "Quiet Thunder", "rating": 1690},
+    {"name": "Paper Comets", "rating": 1655},
+    {"name": "Mossback Union"},
+    {"name": "Tidal Ledger"},
+    {"name": "Brass Sparrows"},
+    {"name": "Hollow Pines"}
+  ]
+}

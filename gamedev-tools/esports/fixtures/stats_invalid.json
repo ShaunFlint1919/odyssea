@@ -1,0 +1,1216 @@
+{
+ "matches": [
+  {
+   "id": "m001",
+   "map": "Orbit",
+   "duration_s": 1552.0,
+   "teams": [
+    {
+     "name": "Quiet Thunder",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Ash20",
+       "kills": 7.0,
+       "deaths": 8.0,
+       "assists": 4.0,
+       "damage": 5525.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Bex21",
+       "kills": 9.0,
+       "deaths": 11.0,
+       "assists": 9.0,
+       "damage": 6233.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Cy22",
+       "kills": 8.0,
+       "deaths": 13.0,
+       "assists": 7.0,
+       "damage": 5880.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Dov23",
+       "kills": 8.0,
+       "deaths": 7.0,
+       "assists": 7.0,
+       "damage": 5270.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Eir24",
+       "kills": 9.0,
+       "deaths": 9.0,
+       "assists": 12.0,
+       "damage": 7046.0,
+       "objectives": 0.0
+      }
+     ]
+    },
+    {
+     "name": "Paper Comets",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay25",
+       "kills": 12.0,
+       "deaths": 11.0,
+       "assists": 14.0,
+       "damage": 9117.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus26",
+       "kills": 9.0,
+       "deaths": 12.0,
+       "assists": 6.0,
+       "damage": 7078.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Hal27",
+       "kills": 12.0,
+       "deaths": 7.0,
+       "assists": 8.0,
+       "damage": 8587.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Ivo28",
+       "kills": 15.0,
+       "deaths": 8.0,
+       "assists": 12.0,
+       "damage": 11652.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Jun29",
+       "kills": 13.0,
+       "deaths": 13.0,
+       "assists": 13.0,
+       "damage": 10105.0,
+       "objectives": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m002",
+   "map": "Canal",
+   "duration_s": 0,
+   "teams": [
+    {
+     "name": "Paper Comets",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Fay25",
+       "kills": 9.0,
+       "deaths": 7.0,
+       "assists": 9.0,
+       "damage": 7037.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Gus26",
+       "kills": 6.0,
+       "deaths": 9.0,
+       "assists": 3.0,
+       "damage": 4669.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Hal27",
+       "kills": 11.0,
+       "deaths": 8.0,
+       "assists": 16.0,
+       "damage": 8721.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Ivo28",
+       "kills": 13.0,
+       "deaths": 12.0,
+       "assists": 10.0,
+       "damage": 10314.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Jun29",
+       "kills": 7.0,
+       "deaths": 12.0,
+       "assists": 10.0,
+       "damage": 6081.0,
+       "objectives": 5.0
+      }
+     ]
+    },
+    {
+     "name": "Copper Herons",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Ash0",
+       "kills": 7.0,
+       "deaths": 11.0,
+       "assists": 10.0,
+       "damage": 6351.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Bex1",
+       "kills": 9.0,
+       "deaths": 6.0,
+       "assists": 11.0,
+       "damage": 7043.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Cy2",
+       "kills": 6.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 5663.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Dov3",
+       "kills": 5.0,
+       "deaths": 7.0,
+       "assists": 4.0,
+       "damage": 4240.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Eir4",
+       "kills": 8.0,
+       "deaths": 11.0,
+       "assists": 11.0,
+       "damage": 6356.0,
+       "objectives": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m003",
+   "map": "Orbit",
+   "duration_s": 1438.0,
+   "teams": [
+    {
+     "name": "Velvet Anvils",
+     "side": "defense",
+     "won": true,
+     "players": [
+      {
+       "name": "Fay5",
+       "kills": 14.0,
+       "deaths": 8.0,
+       "assists": 19.0,
+       "damage": 9255.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Gus6",
+       "kills": 15.0,
+       "deaths": 7.0,
+       "assists": 19.0,
+       "damage": 10779.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Hal7",
+       "kills": 9.0,
+       "deaths": 9.0,
+       "assists": 6.0,
+       "damage": 7643.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Ivo8",
+       "kills": 11.0,
+       "deaths": 12.0,
+       "assists": 14.0,
+       "damage": 8780.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun9",
+       "kills": 10.0,
+       "deaths": 13.0,
+       "assists": 12.0,
+       "damage": 6586.0,
+       "objectives": 4.0
+      }
+     ]
+    },
+    {
+     "name": "Lantern Moths",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay5",
+       "kills": 9.0,
+       "deaths": 9.0,
+       "assists": 5.0,
+       "damage": 7849.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus16",
+       "kills": 9.0,
+       "deaths": 12.0,
+       "assists": 7.0,
+       "damage": 6441.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Hal17",
+       "kills": 6.0,
+       "deaths": 7.0,
+       "assists": 6.0,
+       "damage": 5316.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Ivo18",
+       "kills": 9.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 6789.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Jun19",
+       "kills": 10.0,
+       "deaths": 9.0,
+       "assists": 12.0,
+       "damage": 6511.0,
+       "objectives": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m004",
+   "map": "Canal",
+   "duration_s": 1099.0,
+   "teams": [
+    {
+     "name": "Paper Comets",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay25",
+       "kills": 7.0,
+       "deaths": 5.0,
+       "assists": 8.0,
+       "damage": 6003.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Gus26",
+       "kills": 4.0,
+       "deaths": 6.0,
+       "assists": 3.0,
+       "damage": 3275.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Hal27",
+       "kills": 8.0,
+       "deaths": 5.0,
+       "assists": 9.0,
+       "damage": 6402.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Ivo28",
+       "kills": 5.0,
+       "deaths": 9.0,
+       "assists": 4.0,
+       "damage": 4901.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun29",
+       "kills": 8.0,
+       "deaths": 8.0,
+       "assists": 6.0,
+       "damage": 5681.0,
+       "objectives": 0.0
+      }
+     ]
+    },
+    {
+     "name": "Static Orchard",
+     "side": "defense",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash10",
+       "kills": 6.0,
+       "deaths": 5.0,
+       "assists": 6.0,
+       "damage": 4481.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Bex11",
+       "kills": 5.0,
+       "deaths": 5.0,
+       "assists": 4.0,
+       "damage": 4163.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Cy12",
+       "kills": 7.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 5091.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Dov13",
+       "kills": 11.0,
+       "deaths": 5.0,
+       "assists": 12.0,
+       "damage": 8912.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Eir14",
+       "kills": 14.0,
+       "deaths": 5.0,
+       "assists": 15.0,
+       "damage": 10854.0,
+       "objectives": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m005",
+   "map": "Canal",
+   "duration_s": 1467.0,
+   "teams": [
+    {
+     "name": "Copper Herons",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash0",
+       "kills": 7.0,
+       "deaths": 10.0,
+       "assists": 8.0,
+       "damage": 5249.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Bex1",
+       "kills": 9.0,
+       "deaths": 5.0,
+       "assists": 8.0,
+       "damage": 6127.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Cy2",
+       "kills": 15.0,
+       "deaths": 9.0,
+       "assists": 11.0,
+       "damage": 9759.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Dov3",
+       "kills": 16.0,
+       "deaths": 10.0,
+       "assists": 20.0,
+       "damage": 12113.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Eir4",
+       "kills": 14.0,
+       "deaths": 9.0,
+       "assists": 14.0,
+       "damage": 9696.0,
+       "objectives": 1.0
+      }
+     ]
+    },
+    {
+     "name": "Velvet Anvils",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay5",
+       "kills": 5.0,
+       "deaths": 8.0,
+       "assists": 4.0,
+       "damage": 3671.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Gus6",
+       "kills": 9.0,
+       "deaths": 7.0,
+       "assists": 6.0,
+       "damage": 6110.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Hal7",
+       "kills": 7.0,
+       "deaths": 13.0,
+       "assists": 6.0,
+       "damage": 5616.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Ivo8",
+       "kills": 10.0,
+       "deaths": 13.0,
+       "assists": 15.0,
+       "damage": 7000.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Jun9",
+       "kills": 10.0,
+       "deaths": 10.0,
+       "assists": 7.0,
+       "damage": 7334.0,
+       "objectives": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m006",
+   "map": "Orbit",
+   "duration_s": 1114.0,
+   "teams": [
+    {
+     "name": "Static Orchard",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Ash10",
+       "kills": 6.0,
+       "deaths": 9.0,
+       "assists": 7.0,
+       "damage": 4645.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Bex11",
+       "kills": 7.0,
+       "deaths": 9.0,
+       "assists": 10.0,
+       "damage": 4871.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Cy12",
+       "kills": 5.0,
+       "deaths": 10.0,
+       "assists": 7.0,
+       "damage": 3799.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Dov13",
+       "kills": 9.0,
+       "deaths": 11.0,
+       "assists": 11.0,
+       "damage": 7406.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Eir14",
+       "kills": 7.0,
+       "deaths": 9.0,
+       "assists": 5.0,
+       "damage": 6245.0,
+       "objectives": 1.0
+      }
+     ]
+    },
+    {
+     "name": "Velvet Anvils",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Fay5",
+       "kills": 7.0,
+       "deaths": 5.0,
+       "assists": 8.0,
+       "damage": 6274.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus6",
+       "kills": 8.0,
+       "deaths": 9.0,
+       "assists": 11.0,
+       "damage": 5603.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Hal7",
+       "kills": 8.0,
+       "deaths": 9.0,
+       "assists": 8.0,
+       "damage": 6017.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Ivo8",
+       "kills": 10.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 7651.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Jun9",
+       "kills": 7.0,
+       "deaths": 9.0,
+       "assists": 8.0,
+       "damage": 4878.0,
+       "objectives": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m007",
+   "map": "Orbit",
+   "duration_s": 1058.0,
+   "teams": [
+    {
+     "name": "Velvet Anvils",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Fay5",
+       "kills": 5.0,
+       "deaths": 8.0,
+       "assists": 6.0,
+       "damage": 3701.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Gus6",
+       "kills": 10.0,
+       "deaths": 7.0,
+       "assists": 7.0,
+       "damage": 7633.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Hal7",
+       "kills": 9.0,
+       "deaths": 7.0,
+       "assists": 10.0,
+       "damage": 7257.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Ivo8",
+       "kills": 8.0,
+       "deaths": 6.0,
+       "assists": 11.0,
+       "damage": 5616.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun9",
+       "kills": 9.0,
+       "deaths": 10.0,
+       "assists": 8.0,
+       "damage": 6606.0,
+       "objectives": 3.0
+      }
+     ]
+    },
+    {
+     "name": "Lantern Moths",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay15",
+       "kills": 4.0,
+       "deaths": 4.0,
+       "assists": 6.0,
+       "damage": 3608.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus16",
+       "kills": 4.0,
+       "deaths": 9.0,
+       "assists": 2.0,
+       "damage": 2887.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Hal17",
+       "kills": 8.0,
+       "deaths": 7.0,
+       "assists": 9.0,
+       "damage": 6352.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Ivo18",
+       "kills": 4.0,
+       "deaths": 5.0,
+       "assists": 4.0,
+       "damage": 4100.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun19",
+       "kills": 8.0,
+       "deaths": 11.0,
+       "assists": 4.0,
+       "damage": 5280.0,
+       "objectives": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m008",
+   "map": "Canal",
+   "duration_s": 1348.0,
+   "teams": [
+    {
+     "name": "Copper Herons",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash0",
+       "kills": 12.0,
+       "deaths": 9.0,
+       "assists": 7.0,
+       "damage": 9427.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Bex1",
+       "kills": 10.0,
+       "deaths": 7.0,
+       "assists": 11.0,
+       "damage": 7327.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Cy2",
+       "kills": 13.0,
+       "deaths": 12.0,
+       "assists": 11.0,
+       "damage": 10414.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Dov3",
+       "kills": 12.0,
+       "deaths": 6.0,
+       "assists": 17.0,
+       "damage": 9068.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Eir4",
+       "kills": 9.0,
+       "deaths": 10.0,
+       "assists": 12.0,
+       "damage": 6888.0,
+       "objectives": 2.0
+      }
+     ]
+    },
+    {
+     "name": "Quiet Thunder",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Ash20",
+       "kills": 6.0,
+       "deaths": 10.0,
+       "assists": 4.0,
+       "damage": 4585.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Bex21",
+       "kills": 5.0,
+       "deaths": 10.0,
+       "assists": 5.0,
+       "damage": 3745.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Cy22",
+       "kills": 6.0,
+       "deaths": 12.0,
+       "assists": 6.0,
+       "damage": 5569.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Dov23",
+       "kills": 11.0,
+       "deaths": 8.0,
+       "assists": 9.0,
+       "damage": 9023.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Eir24",
+       "kills": 10.0,
+       "deaths": 7.0,
+       "assists": 12.0,
+       "damage": 7797.0,
+       "objectives": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m009",
+   "map": "Foundry",
+   "duration_s": 1158.0,
+   "teams": [
+    {
+     "name": "Paper Comets",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay25",
+       "kills": 6.0,
+       "deaths": 9.0,
+       "assists": 8.0,
+       "damage": 4796.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus26",
+       "kills": 8.0,
+       "deaths": 6.0,
+       "assists": 11.0,
+       "damage": 6684.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Hal27",
+       "kills": 9.0,
+       "deaths": 5.0,
+       "assists": 9.0,
+       "damage": 7072.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Ivo28",
+       "kills": 6.0,
+       "deaths": 10.0,
+       "assists": 5.0,
+       "damage": 4767.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Jun29",
+       "kills": 6.0,
+       "deaths": 8.0,
+       "assists": 4.0,
+       "damage": 5014.0,
+       "objectives": 0.0
+      }
+     ]
+    },
+    {
+     "name": "Copper Herons",
+     "side": "defense",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash0",
+       "kills": 9.0,
+       "deaths": 5.0,
+       "assists": 6.0,
+       "damage": 7466.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Bex1",
+       "kills": 10.0,
+       "deaths": 6.0,
+       "assists": 5.0,
+       "damage": 7240.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Cy2",
+       "kills": 10.0,
+       "deaths": 9.0,
+       "assists": 10.0,
+       "damage": 8264.0,
+       "objectives": 5.0
+      },
+      {
+       "name": "Dov3",
+       "kills": 7.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 5606.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Eir4",
+       "kills": 9.0,
+       "deaths": 9.0,
+       "assists": 8.0,
+       "damage": 6202.0,
+       "objectives": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m010",
+   "map": "Orbit",
+   "duration_s": 1561.0,
+   "teams": [
+    {
+     "name": "Quiet Thunder",
+     "side": "attack",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash20",
+       "kills": 9.0,
+       "deaths": 5.0,
+       "assists": 10.0,
+       "damage": 5963.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Bex21",
+       "kills": 15.0,
+       "deaths": 11.0,
+       "assists": 13.0,
+       "damage": 9831.0,
+       "objectives": 4.0
+      },
+      {
+       "name": "Cy22",
+       "kills": 15.0,
+       "deaths": 11.0,
+       "assists": 14.0,
+       "damage": 10914.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Dov23",
+       "kills": 14.0,
+       "deaths": 15.0,
+       "assists": 16.0,
+       "damage": 10046.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Eir24",
+       "kills": 13.0,
+       "deaths": 10.0,
+       "assists": 10.0,
+       "damage": 8526.0,
+       "objectives": 3.0
+      }
+     ]
+    },
+    {
+     "name": "Paper Comets",
+     "side": "defense",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay25",
+       "kills": 9.0,
+       "deaths": 9.0,
+       "assists": 10.0,
+       "damage": 7183.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Gus26",
+       "kills": 8.0,
+       "deaths": 7.0,
+       "assists": 4.0,
+       "damage": 6380.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Hal27",
+       "kills": 7.0,
+       "deaths": 7.0,
+       "assists": 8.0,
+       "damage": 6136.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Ivo28",
+       "kills": 7.0,
+       "deaths": 8.0,
+       "assists": 9.0,
+       "damage": 6259.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Jun29",
+       "kills": 13.0,
+       "deaths": 15.0,
+       "assists": 17.0,
+       "damage": 8945.0,
+       "objectives": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m011",
+   "map": "Canal",
+   "duration_s": 1003.0,
+   "teams": [
+    {
+     "name": "Static Orchard",
+     "side": "defense",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash10",
+       "kills": 5.0,
+       "deaths": 6.0,
+       "assists": 5.0,
+       "damage": 4395.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Bex11",
+       "kills": 10.0,
+       "deaths": 4.0,
+       "assists": 9.0,
+       "damage": 8069.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Cy12",
+       "kills": 6.0,
+       "deaths": 6.0,
+       "assists": 6.0,
+       "damage": 5621.0,
+       "objectives": 3.0
+      },
+      {
+       "name": "Dov13",
+       "kills": 6.0,
+       "deaths": 6.0,
+       "assists": 4.0,
+       "damage": 4725.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Eir14",
+       "kills": 10.0,
+       "deaths": 8.0,
+       "assists": 11.0,
+       "damage": 8457.0,
+       "objectives": 0.0
+      }
+     ]
+    },
+    {
+     "name": "Lantern Moths",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay15",
+       "kills": 3.0,
+       "deaths": 5.0,
+       "assists": 2.0,
+       "damage": 2829.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Gus16",
+       "kills": 6.0,
+       "deaths": 4.0,
+       "assists": 6.0,
+       "damage": 5689.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Hal17",
+       "kills": 5.0,
+       "deaths": 8.0,
+       "assists": 3.0,
+       "damage": 3927.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Ivo18",
+       "kills": 8.0,
+       "deaths": 9.0,
+       "assists": 12.0,
+       "damage": 6387.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun19",
+       "kills": 8.0,
+       "deaths": 5.0,
+       "assists": 9.0,
+       "damage": 6596.0,
+       "objectives": 2.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m012",
+   "map": "Orbit",
+   "duration_s": 1176.0,
+   "teams": [
+    {
+     "name": "Quiet Thunder",
+     "side": "defense",
+     "won": true,
+     "players": [
+      {
+       "name": "Ash20",
+       "kills": 6.0,
+       "deaths": 8.0,
+       "assists": 8.0,
+       "damage": 4117.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Bex21",
+       "kills": 10.0,
+       "deaths": 9.0,
+       "assists": 14.0,
+       "damage": 8108.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Cy22",
+       "kills": 9.0,
+       "deaths": 6.0,
+       "assists": 12.0,
+       "damage": 6211.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Dov23",
+       "kills": 14.0,
+       "deaths": 10.0,
+       "assists": 8.0,
+       "damage": 10369.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Eir24",
+       "kills": 15.0,
+       "deaths": 12.0,
+       "assists": 19.0,
+       "damage": 10558.0,
+       "objectives": 4.0
+      }
+     ]
+    },
+    {
+     "name": "Lantern Moths",
+     "side": "attack",
+     "won": false,
+     "players": [
+      {
+       "name": "Fay15",
+       "kills": 8.0,
+       "deaths": 6.0,
+       "assists": 7.0,
+       "damage": 5806.0,
+       "objectives": 2.0
+      },
+      {
+       "name": "Gus16",
+       "kills": 6.0,
+       "deaths": 5.0,
+       "assists": 7.0,
+       "damage": 5752.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Hal17",
+       "kills": 6.0,
+       "deaths": 6.0,
+       "assists": 5.0,
+       "damage": 5272.0,
+       "objectives": 1.0
+      },
+      {
+       "name": "Ivo18",
+       "kills": 9.0,
+       "deaths": 12.0,
+       "assists": 6.0,
+       "damage": 7516.0,
+       "objectives": 0.0
+      },
+      {
+       "name": "Jun19",
+       "kills": 7.0,
+       "deaths": 8.0,
+       "assists": 5.0,
+       "damage": 4977.0,
+       "objectives": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

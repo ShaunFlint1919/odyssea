@@ -1,0 +1,42 @@
+# Flat targets the bell-shaped MMR population cannot meet.
+# Six-tier ladder, 4 divisions each (24 divisions x 50 MMR from 600).
+players = 4000
+days = 60
+activity_min = 0.1
+activity_max = 0.9
+skill_mean = 1500.0
+skill_sd = 300.0
+start_mmr = 1200.0
+k = 24.0
+placement_k = 80.0
+placement_games = 10
+mmr_floor = 600.0
+division_mmr = 50.0
+base_gain = 20.0
+gain_per_mmr = 0.1
+min_gain = 8.0
+max_gain = 40.0
+protection_games = 3
+decay_from_tier = 4
+decay_after_days = 7
+decay_points = 15.0
+tolerance_pct = 5.0
+
+[[tiers]]
+name = "Slate"
+target_pct = 16.7
+[[tiers]]
+name = "Bronze"
+target_pct = 16.7
+[[tiers]]
+name = "Silver"
+target_pct = 16.7
+[[tiers]]
+name = "Gold"
+target_pct = 16.7
+[[tiers]]
+name = "Platinum"
+target_pct = 16.7
+[[tiers]]
+name = "Apex"
+target_pct = 16.7

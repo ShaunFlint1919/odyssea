@@ -1,0 +1,104 @@
+{
+ "format": "single",
+ "teams": [
+  "Ember Quill",
+  "Granite Choir",
+  "Neon Shepherds",
+  "Ivory Rafters",
+  "Cobalt Wolves",
+  "Sable Kites"
+ ],
+ "matches": [
+  {
+   "id": "W1-1",
+   "side": "W",
+   "round": 1,
+   "stage": 1,
+   "a": {
+    "seed": 1
+   },
+   "b": {
+    "seed": 8
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W1-2",
+   "side": "W",
+   "round": 1,
+   "stage": 1,
+   "a": {
+    "seed": 4
+   },
+   "b": {
+    "seed": 5
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W1-3",
+   "side": "W",
+   "round": 1,
+   "stage": 1,
+   "a": {
+    "seed": 2
+   },
+   "b": {
+    "seed": 7
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W1-4",
+   "side": "W",
+   "round": 1,
+   "stage": 1,
+   "a": {
+    "seed": 3
+   },
+   "b": {
+    "seed": 5
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W2-1",
+   "side": "W",
+   "round": 2,
+   "stage": 2,
+   "a": {
+    "winner": 0
+   },
+   "b": {
+    "winner": 1
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W2-2",
+   "side": "W",
+   "round": 2,
+   "stage": 2,
+   "a": {
+    "winner": 1
+   },
+   "b": {
+    "winner": 3
+   },
+   "if_necessary": false
+  },
+  {
+   "id": "W3-1",
+   "side": "W",
+   "round": 3,
+   "stage": 3,
+   "a": {
+    "winner": 4
+   },
+   "b": {
+    "winner": 5
+   },
+   "if_necessary": false
+  }
+ ]
+}

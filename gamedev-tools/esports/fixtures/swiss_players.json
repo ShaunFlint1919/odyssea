@@ -1,0 +1,58 @@
+{
+ "bye_points": 1.0,
+ "players": [
+  {
+   "name": "Rook Lantern",
+   "rating": 2210
+  },
+  {
+   "name": "Mira Vale",
+   "rating": 2180
+  },
+  {
+   "name": "Juno Ashgrove",
+   "rating": 2150
+  },
+  {
+   "name": "Tobin Reed",
+   "rating": 2105
+  },
+  {
+   "name": "Kestrel Imai",
+   "rating": 2090
+  },
+  {
+   "name": "Orrin Sallow",
+   "rating": 2050
+  },
+  {
+   "name": "Pell Marsh",
+   "rating": 2010
+  },
+  {
+   "name": "Wren Okafor",
+   "rating": 1985
+  },
+  {
+   "name": "Dace Holloway",
+   "rating": 1950
+  },
+  {
+   "name": "Ilka Brandt",
+   "rating": 1920
+  },
+  {
+   "name": "Soren Quill",
+   "rating": 1890
+  },
+  {
+   "name": "Tamsin Rook",
+   "rating": 1860
+  },
+  {
+   "name": "Yusuf Calder",
+   "rating": 1800
+  }
+ ],
+ "rounds": []
+}

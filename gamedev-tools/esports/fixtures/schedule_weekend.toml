@@ -1,0 +1,76 @@
+# Two-stream weekend for an EU/NA/APAC invitational. Times are UTC.
+min_turnaround_min = 60
+changeover_min = 15
+max_matches_per_team_per_day = 2
+
+[regions.EU]
+utc_offset_h = 1.0
+window = [15.0, 24.0]
+[regions.NA]
+utc_offset_h = -5.0
+window = [11.0, 25.0]
+[regions.APAC]
+utc_offset_h = 9.0
+window = [16.0, 27.0]
+
+[[teams]]
+name = "Copper Herons"
+region = "EU"
+[[teams]]
+name = "Velvet Anvils"
+region = "EU"
+[[teams]]
+name = "Static Orchard"
+region = "NA"
+[[teams]]
+name = "Lantern Moths"
+region = "NA"
+[[teams]]
+name = "Quiet Thunder"
+region = "APAC"
+[[teams]]
+name = "Paper Comets"
+region = "APAC"
+
+[[matches]]
+id = "QF1"
+stream = "alpha"
+start = "2026-06-06T16:00"
+duration_min = 120
+teams = ["Copper Herons", "Static Orchard"]
+[[matches]]
+id = "QF2"
+stream = "beta"
+start = "2026-06-06T16:00"
+duration_min = 120
+teams = ["Velvet Anvils", "Lantern Moths"]
+[[matches]]
+id = "QF3"
+stream = "alpha"
+start = "2026-06-06T19:15"
+duration_min = 120
+teams = ["Copper Herons", "Lantern Moths"]
+[[matches]]
+id = "QF4"
+stream = "beta"
+start = "2026-06-06T19:15"
+duration_min = 120
+teams = ["Velvet Anvils", "Static Orchard"]
+[[matches]]
+id = "AP1"
+stream = "alpha"
+start = "2026-06-06T09:00"
+duration_min = 120
+teams = ["Quiet Thunder", "Paper Comets"]
+[[matches]]
+id = "SF1"
+stream = "alpha"
+start = "2026-06-07T17:00"
+duration_min = 150
+teams = ["Copper Herons", "Velvet Anvils"]
+[[matches]]
+id = "SF2"
+stream = "beta"
+start = "2026-06-07T17:00"
+duration_min = 150
+teams = ["Static Orchard", "Lantern Moths"]

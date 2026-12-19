@@ -1,0 +1,45 @@
+{
+ "best_of": 1,
+ "teams": [
+  {
+   "name": "Copper Herons",
+   "rating": 1850,
+   "seed": 1
+  },
+  {
+   "name": "Velvet Anvils",
+   "rating": 1835,
+   "seed": 2
+  },
+  {
+   "name": "Static Orchard",
+   "rating": 1820,
+   "seed": 8
+  },
+  {
+   "name": "Lantern Moths",
+   "rating": 1805,
+   "seed": 4
+  },
+  {
+   "name": "Quiet Thunder",
+   "rating": 1790,
+   "seed": 5
+  },
+  {
+   "name": "Paper Comets",
+   "rating": 1775,
+   "seed": 7
+  },
+  {
+   "name": "Mossback Union",
+   "rating": 1760,
+   "seed": 3
+  },
+  {
+   "name": "Tidal Ledger",
+   "rating": 1745,
+   "seed": 6
+  }
+ ]
+}
