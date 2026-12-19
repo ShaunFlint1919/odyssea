@@ -1,0 +1,25 @@
+{
+  "entities": [
+    {"id": "velmoor", "kind": "location", "name": "Velmoor", "tags": ["town"], "danger": 0},
+    {"id": "skarrow", "kind": "location", "name": "Skarrow Ford", "tags": ["village"], "danger": 1},
+    {"id": "cairn", "kind": "location", "name": "the Old Cairn", "tags": ["ruin"], "danger": 3},
+    {"id": "mire", "kind": "location", "name": "Lantern Mire", "tags": ["wild"], "danger": 2},
+    {"id": "peak", "kind": "location", "name": "Cinder Peak", "tags": ["wild"], "danger": 4},
+
+    {"id": "issa", "kind": "npc", "name": "Issa the Smith", "location": "velmoor", "faction": "guild", "tags": ["trader"]},
+    {"id": "brannoc", "kind": "npc", "name": "Brannoc", "location": "velmoor", "faction": "watch"},
+    {"id": "mavrel", "kind": "npc", "name": "Mavrel the Herbwife", "location": "skarrow", "faction": "folk", "tags": ["healer"]},
+    {"id": "teodric", "kind": "npc", "name": "Old Teodric", "location": "skarrow", "faction": "folk", "alive": false},
+    {"id": "ulfa", "kind": "npc", "name": "Ulfa Greycloak", "location": "mire", "faction": "outlaws"},
+    {"id": "orsk", "kind": "npc", "name": "Orsk", "location": "cairn", "faction": "outlaws", "tags": ["captive"]},
+
+    {"id": "flute", "kind": "item", "name": "Bone Flute", "location": "cairn"},
+    {"id": "chart", "kind": "item", "name": "Star Chart", "location": "peak"},
+    {"id": "moss", "kind": "item", "name": "Glowmoss", "location": "mire"},
+    {"id": "ledger", "kind": "item", "name": "Ferry Ledger", "location": "skarrow"},
+
+    {"id": "wyrm", "kind": "monster", "name": "Umber Wyrm", "location": "peak", "faction": "beasts"},
+    {"id": "hounds", "kind": "monster", "name": "Ash Hounds", "location": "mire", "faction": "beasts"},
+    {"id": "wight", "kind": "monster", "name": "Cairn Wight", "location": "cairn", "faction": "dead"}
+  ]
+}

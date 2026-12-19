@@ -1,0 +1,3 @@
+# substrings the game must never emit
+rat
+kel

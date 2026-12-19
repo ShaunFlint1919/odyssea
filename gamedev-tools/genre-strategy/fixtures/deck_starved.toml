@@ -1,0 +1,45 @@
+# "Gilded Overreach": too few resources and a top-heavy curve. Should fail.
+name = "Gilded Overreach"
+opening_hand = 7
+draws_per_turn = 1
+on_the_play = true
+resource_tag = "shard"
+
+[mulligan]
+min_resources = 2
+max_resources = 5
+max_mulligans = 2
+max_rate = 0.25
+
+[efficiency]
+turns = 5
+min_ratio = 0.6
+
+[[cards]]
+name = "Gilt Shard"
+count = 11
+tags = ["shard"]
+
+[[cards]]
+name = "Vault Behemoth"
+count = 12
+cost = 6
+tags = ["creature", "finisher"]
+
+[[cards]]
+name = "Coinstorm"
+count = 10
+cost = 5
+tags = ["spell", "removal"]
+
+[[cards]]
+name = "Ledger Imp"
+count = 7
+cost = 2
+tags = ["creature"]
+
+[[checks]]
+tag = "shard"
+at_least = 3
+by_turn = 3
+min_prob = 0.75

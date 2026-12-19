@@ -1,0 +1,57 @@
+# "Hollow Spire": 8 floors of original enemies and relics.
+name = "Hollow Spire"
+floors = 8
+rooms_per_floor = 5
+combat_chance = 0.55
+item_chance = 0.25
+rest_heal = 0.25
+floor_heal = 0.3
+boss_mult = 1.7
+min_win_rate = 0.2
+max_win_rate = 0.6
+max_item_lift = 0.25
+
+[player]
+hp = 100
+atk = 11
+def = 2
+crit = 0.08
+
+[enemy]
+hp = 18
+atk = 6
+def = 0
+hp_growth = 1.14
+atk_growth = 1.09
+def_per_floor = 0.4
+variance = 0.25
+
+[[items]]
+name = "Whetstone Charm"
+weight = 3
+atk = 2
+
+[[items]]
+name = "Barnacle Plate"
+weight = 3
+def = 1.5
+
+[[items]]
+name = "Heartmoss"
+weight = 3
+max_hp = 15
+
+[[items]]
+name = "Lamp Oil Draught"
+weight = 4
+heal = 30
+
+[[items]]
+name = "Owl-Eye Lens"
+weight = 2
+crit = 0.1
+
+[[items]]
+name = "Leech Hook"
+weight = 2
+lifesteal = 0.12

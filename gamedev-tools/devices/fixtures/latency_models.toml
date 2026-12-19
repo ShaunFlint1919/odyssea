@@ -1,0 +1,50 @@
+# Input-to-photon pipelines. budget_ms is a p95 budget.
+[[model]]
+name = "console-60-vsync"
+poll_hz = 250
+transport_ms = 2.0
+transport_jitter_ms = 2.0
+os_ms = 0.5
+tick_hz = 60
+sim_ms = 4.0
+render_cpu_ms = 5.0
+gpu_ms = 12.0
+queued_frames = 1
+refresh_hz = 60
+vsync = true
+display_ms = 8.0
+pixel_response_ms = 4.0
+budget_ms = 110.0
+
+[[model]]
+name = "pc-144-novsync"
+poll_hz = 1000
+transport_ms = 0.5
+os_ms = 0.3
+tick_hz = 144
+sim_ms = 1.5
+render_cpu_ms = 2.0
+gpu_ms = 4.5
+queued_frames = 0
+refresh_hz = 144
+vsync = false
+display_ms = 1.0
+pixel_response_ms = 2.0
+budget_ms = 30.0
+
+[[model]]
+name = "mobile-touch-60"
+poll_hz = 120
+transport_ms = 8.0
+transport_jitter_ms = 4.0
+os_ms = 4.0
+tick_hz = 60
+sim_ms = 5.0
+render_cpu_ms = 6.0
+gpu_ms = 10.0
+queued_frames = 2
+refresh_hz = 60
+vsync = true
+display_ms = 5.0
+pixel_response_ms = 6.0
+budget_ms = 140.0

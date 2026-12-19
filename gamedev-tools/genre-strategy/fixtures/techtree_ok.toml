@@ -1,0 +1,75 @@
+# "Verdant Ascent": original 4X tech tree.
+eras = ["Kindling", "Loom", "Tide", "Spire"]
+research_rate = 12.0
+min_era_growth = 1.3
+max_era_growth = 3.0
+units = ["Fieldhand", "Slinger", "Reedboat", "Lancer", "Galleon", "Skyskiff"]
+buildings = ["Granary", "Kiln", "Weavehall", "Harbor", "Observatory", "Aerie"]
+
+[[techs]]
+id = "foraging"
+era = "Kindling"
+cost = 20
+unlocks = ["Fieldhand", "Granary"]
+
+[[techs]]
+id = "firecraft"
+era = "Kindling"
+cost = 25
+unlocks = ["Kiln"]
+
+[[techs]]
+id = "slings"
+era = "Kindling"
+cost = 30
+requires = ["foraging"]
+unlocks = ["Slinger"]
+
+[[techs]]
+id = "weaving"
+era = "Loom"
+cost = 50
+requires = ["foraging", "firecraft"]
+unlocks = ["Weavehall"]
+
+[[techs]]
+id = "reed_hulls"
+era = "Loom"
+cost = 60
+requires = ["weaving"]
+unlocks = ["Reedboat"]
+
+[[techs]]
+id = "bronze_tips"
+era = "Loom"
+cost = 55
+requires = ["firecraft", "slings"]
+unlocks = ["Lancer"]
+
+[[techs]]
+id = "tidal_charts"
+era = "Tide"
+cost = 110
+requires = ["reed_hulls"]
+unlocks = ["Harbor"]
+
+[[techs]]
+id = "keelcraft"
+era = "Tide"
+cost = 130
+requires = ["tidal_charts", "bronze_tips"]
+unlocks = ["Galleon"]
+
+[[techs]]
+id = "star_lenses"
+era = "Spire"
+cost = 240
+requires = ["tidal_charts"]
+unlocks = ["Observatory"]
+
+[[techs]]
+id = "windsails"
+era = "Spire"
+cost = 300
+requires = ["star_lenses", "keelcraft"]
+unlocks = ["Skyskiff", "Aerie"]

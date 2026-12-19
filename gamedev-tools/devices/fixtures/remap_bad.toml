@@ -1,0 +1,30 @@
+# FAILING fixture: conflict, reserved button, unmapped action, bad key, incomplete preset.
+[[action]]
+name = "move"
+pad = "stick_l"
+keyboard = "WASD"
+
+[[action]]
+name = "jump"
+pad = "face_south"
+keyboard = "Space"
+
+[[action]]
+name = "dodge"
+pad = "face_south"
+keyboard = "Space"
+
+[[action]]
+name = "screenshot"
+pad = "capture"
+keyboard = "F12"
+
+[[action]]
+name = "block"
+hold = true
+keyboard = "q"
+
+[[preset]]
+name = "left-hand"
+hand = "left"
+bindings = { jump = "shoulder_l", fly = "dpad_up" }

@@ -1,0 +1,67 @@
+# Original creature set "Mirefolk". Cost model: roughly 0.5/attack, 0.5/health, keyword values.
+tolerance = 0.75
+
+[[cards]]
+name = "Bog Wisp"
+cost = 1
+attack = 1
+health = 1
+
+[[cards]]
+name = "Reedling"
+cost = 2
+attack = 2
+health = 2
+
+[[cards]]
+name = "Lantern Newt"
+cost = 2
+attack = 1
+health = 2
+keywords = ["glimmer"]
+
+[[cards]]
+name = "Peat Hound"
+cost = 3
+attack = 3
+health = 2
+keywords = ["swift"]
+
+[[cards]]
+name = "Moss Bulwark"
+cost = 3
+attack = 1
+health = 5
+
+[[cards]]
+name = "Silt Strider"
+cost = 4
+attack = 3
+health = 4
+keywords = ["glimmer"]
+
+[[cards]]
+name = "Heron Knight"
+cost = 4
+attack = 4
+health = 3
+keywords = ["swift"]
+
+[[cards]]
+name = "Drowned Oak"
+cost = 5
+attack = 4
+health = 6
+
+[[cards]]
+name = "Fen Matriarch"
+cost = 6
+attack = 5
+health = 5
+keywords = ["swift", "glimmer"]
+
+[[cards]]
+name = "Marsh Leviathan"
+cost = 7
+attack = 7
+health = 7

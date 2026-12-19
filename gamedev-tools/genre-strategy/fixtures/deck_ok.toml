@@ -1,0 +1,81 @@
+# "Ember Tide": a midrange deck of original cards.
+name = "Ember Tide"
+opening_hand = 7
+draws_per_turn = 1
+on_the_play = true
+resource_tag = "shard"
+
+[mulligan]
+min_resources = 2
+max_resources = 5
+max_mulligans = 2
+max_rate = 0.25
+
+[efficiency]
+turns = 5
+min_ratio = 0.6
+
+[[cards]]
+name = "Cinder Shard"
+count = 17
+tags = ["shard"]
+
+[[cards]]
+name = "Kiln Sprite"
+count = 4
+cost = 1
+tags = ["creature"]
+
+[[cards]]
+name = "Ashfall Scout"
+count = 4
+cost = 2
+tags = ["creature"]
+
+[[cards]]
+name = "Brand of Tallow"
+count = 3
+cost = 2
+tags = ["spell", "removal"]
+
+[[cards]]
+name = "Smoulder Warden"
+count = 4
+cost = 3
+tags = ["creature"]
+
+[[cards]]
+name = "Glassblower's Oath"
+count = 3
+cost = 3
+tags = ["spell", "removal"]
+
+[[cards]]
+name = "Pyre Colossus"
+count = 3
+cost = 5
+tags = ["creature", "finisher"]
+
+[[cards]]
+name = "Tidewrack Phoenix"
+count = 2
+cost = 6
+tags = ["creature", "finisher"]
+
+[[checks]]
+tag = "shard"
+at_least = 3
+by_turn = 3
+min_prob = 0.75
+
+[[checks]]
+tag = "removal"
+at_least = 1
+by_turn = 4
+min_prob = 0.75
+
+[[checks]]
+tag = "finisher"
+at_least = 1
+by_turn = 6
+min_prob = 0.6

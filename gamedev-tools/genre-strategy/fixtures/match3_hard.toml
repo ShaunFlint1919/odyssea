@@ -1,0 +1,11 @@
+# "Orchard Gate", level 9: seven colors, few moves, high target. Should fail as too hard.
+name = "Orchard Gate 9"
+width = 7
+height = 7
+colors = 7
+moves = 10
+target_score = 2500
+min_pass_rate = 0.5
+max_pass_rate = 0.95
+points_per_tile = 10
+cascade_bonus = 0.5

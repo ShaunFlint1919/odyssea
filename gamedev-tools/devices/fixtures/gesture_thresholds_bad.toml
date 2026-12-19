@@ -1,0 +1,8 @@
+# FAILING fixture: long-press fires before taps end and swipes need 250 px.
+tap_max_ms = 100.0
+slop_px = 6.0
+double_tap_gap_ms = 120.0
+long_press_ms = 150.0
+swipe_min_px = 250.0
+swipe_min_speed = 0.3
+pinch_min_ratio = 1.25

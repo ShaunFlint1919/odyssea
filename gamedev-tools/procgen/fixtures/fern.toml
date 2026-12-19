@@ -1,0 +1,9 @@
+# a stochastic fern-like plant
+axiom = "X"
+angle = 22.0
+iterations = 6
+step = 1.0
+jitter = 5.0
+[rules]
+F = [{ p = 0.8, s = "FF" }, { p = 0.2, s = "F" }]
+X = [{ p = 0.5, s = "F-[[X]+X]+F[+FX]-X" }, { p = 0.3, s = "F+[[X]-X]-F[-FX]+X" }, { p = 0.2, s = "F[+X]F[-X]X" }]

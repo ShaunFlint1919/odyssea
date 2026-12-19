@@ -1,0 +1,11 @@
+# "Orchard Gate", level 4: 8x8, five fruit colors.
+name = "Orchard Gate 4"
+width = 8
+height = 8
+colors = 5
+moves = 20
+target_score = 1200
+min_pass_rate = 0.5
+max_pass_rate = 0.95
+points_per_tile = 10
+cascade_bonus = 0.5

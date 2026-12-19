@@ -1,0 +1,23 @@
+# FAILING fixture: a 3 m long corridor with a floor-level valve and a high shelf.
+[level]
+name = "long-corridor"
+bounds = [[-1.5, -0.6], [1.5, -0.6], [1.5, 0.6], [-1.5, 0.6]]
+wall_margin = 0.3
+
+[[level.interactable]]
+name = "floor-valve"
+pos = [1.2, 0.0]
+height = 0.15
+
+[[level.interactable]]
+name = "high-shelf"
+pos = [-1.3, 0.5]
+height = 2.1
+
+[[play_area]]
+name = "standing-min-1.5x1.5"
+size = [1.5, 1.5]
+
+[[play_area]]
+name = "roomscale-2x1.5"
+size = [2.0, 1.5]

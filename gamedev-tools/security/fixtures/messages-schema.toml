@@ -1,0 +1,59 @@
+# Client -> server message contract (what the protocol intends).
+[[message]]
+name = "Move"
+[[message.field]]
+name = "dx"
+type = "float"
+min = -1.0
+max = 1.0
+[[message.field]]
+name = "dy"
+type = "float"
+min = -1.0
+max = 1.0
+[[message.field]]
+name = "sprint"
+type = "bool"
+
+[[message]]
+name = "Fire"
+[[message.field]]
+name = "weapon"
+type = "enum"
+values = ["rifle", "pistol", "knife"]
+[[message.field]]
+name = "yaw"
+type = "float"
+min = -180.0
+max = 180.0
+
+[[message]]
+name = "Chat"
+[[message.field]]
+name = "channel"
+type = "enum"
+values = ["all", "team", "whisper"]
+[[message.field]]
+name = "text"
+type = "string"
+max_len = 200
+
+[[message]]
+name = "Buy"
+[[message.field]]
+name = "item_id"
+type = "int"
+min = 1
+max = 5000
+[[message.field]]
+name = "quantity"
+type = "int"
+min = 1
+max = 99
+
+[[message]]
+name = "Inventory"
+[[message.field]]
+name = "slots"
+type = "array"
+max_len = 40

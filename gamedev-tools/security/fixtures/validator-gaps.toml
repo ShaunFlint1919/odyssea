@@ -1,0 +1,35 @@
+# Server-side checks with realistic gaps.
+[[check]]          # naive range check: NaN slips through
+message = "Move"
+field = "dx"
+min = -1.0
+max = 1.0
+[[check]]
+message = "Move"
+field = "dy"
+min = -1.0
+max = 1.0
+reject_non_finite = true
+[[check]]          # accepts an extra, unreleased weapon
+message = "Fire"
+field = "weapon"
+values = ["rifle", "pistol", "knife", "railgun_dev"]
+# Fire.yaw: no check at all
+[[check]]
+message = "Chat"
+field = "channel"
+values = ["all", "team", "whisper"]
+[[check]]          # length checked, control characters not
+message = "Chat"
+field = "text"
+max_len = 200
+[[check]]
+message = "Buy"
+field = "item_id"
+min = 1
+max = 5000
+[[check]]          # lower bound only: negative-free but unbounded quantity
+message = "Buy"
+field = "quantity"
+min = 1
+# Inventory.slots: no check at all

@@ -1,0 +1,12 @@
+; Rusted Hatch (block wedged in a corner)
+######
+#$   #
+#  @.#
+######
+
+; Narrow Vent (two blocks jammed against the same wall)
+#######
+#.    #
+#  @  #
+# $$ .#
+#######

@@ -1,0 +1,7 @@
+consonants = ["l", "n", "th", "s", "r", "m", "v", "d", "f", "h", "c"]
+vowels = ["a", "e", "i", "o", "ae", "ie"]
+liquids = ["l", "r"]
+codas = ["n", "l", "r", "s", "th"]
+patterns = [["CV", 4.0], ["CVN", 2.0], ["V", 0.6], ["CLV", 0.8]]
+forbidden = ["aa", "ee", "ii", "oo", "aeae", "hh", "ll l"]
+max_syllables = 3

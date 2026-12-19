@@ -1,0 +1,19 @@
+{
+  "origin": ["#intro# #rumour#", "[keeper:#name#]#keeper.capitalize# wipes a mug. \"#rumour.capitalize#\" #keeper.capitalize# winks."],
+  "intro": ["Psst,", "Listen close:", "Between us,", "Word is,"],
+  "rumour": [
+    "#person.a# from #place# saw #beast.a# near the #landmark#.",
+    "the #landmark# of #place# hides #treasure.s#.",
+    "#name.capitalize# owes #number# #coin.s# to the #guild#.",
+    "nobody returns from the #landmark# after dark."
+  ],
+  "person": ["tinker", "ostler", "acolyte", "outrider", "herbwife"],
+  "beast": ["ember-newt", "owlbear", "glass stag", "umber wyrm", "ash hound"],
+  "place": ["Velmoor", "Skarrow Ford", "Odrin's Reach", "the Grey Cant"],
+  "landmark": ["sunken mill", "old cairn", "salt bridge", "hollow oak"],
+  "treasure": ["silver key", "bone flute", "star chart", "ruby"],
+  "name": ["brannoc", "issa", "teodric", "mavrel", "ulfa"],
+  "number": ["three", "nine", "forty"],
+  "coin": ["crown", "penny", "mark"],
+  "guild": ["Lantern Guild", "Ferrymen", "Quiet Hand"]
+}

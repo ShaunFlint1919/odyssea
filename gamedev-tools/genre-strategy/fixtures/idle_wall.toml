@@ -1,0 +1,56 @@
+# "Moss Forge" with a missing mid-game tier: income stalls after Root Anvil and creates a wall. Should fail.
+name = "Moss Forge (no furnace)"
+start_cash = 15
+base_income = 1
+milestones = [1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9]
+max_time = 172800
+wall_ratio = 4.0
+blowout_ratio = 0.05
+min_wall_gap = 120
+
+[[generators]]
+name = "Spore Pot"
+base_cost = 10
+growth = 1.12
+rate = 0.5
+bonus_every = 25
+bonus_mult = 2
+
+[[generators]]
+name = "Lichen Bellows"
+base_cost = 120
+growth = 1.13
+rate = 4
+bonus_every = 25
+bonus_mult = 2
+
+[[generators]]
+name = "Root Anvil"
+base_cost = 1800
+growth = 1.14
+rate = 35
+bonus_every = 25
+bonus_mult = 2
+
+[[upgrades]]
+name = "Damp Cloth"
+cost = 500
+target = "Spore Pot"
+mult = 2
+
+[[upgrades]]
+name = "Bellows Leather"
+cost = 6000
+target = "Lichen Bellows"
+mult = 2
+
+[[upgrades]]
+name = "Glowworm Lamps"
+cost = 80000
+target = "all"
+mult = 1.5
+
+[prestige]
+threshold = 1e6
+bonus_per_point = 0.1
+cycles = 3

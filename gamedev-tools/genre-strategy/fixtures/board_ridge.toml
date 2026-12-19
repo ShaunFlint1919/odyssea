@@ -1,0 +1,20 @@
+# "Ridge Lines": place stones on a 6x6 grid, flanking a lone enemy stone
+# orthogonally removes it; first to four in a row wins. Self-play shows a
+# strong first-player advantage, so this check is expected to fail.
+name = "Ridge Lines"
+width = 6
+height = 6
+
+[rules]
+kind = "place"
+gravity = false
+win_line = 4
+capture = "custodial"
+max_plies = 36
+
+[selfplay]
+games = 200
+depth = 3
+random_opening = 2
+max_advantage = 0.3
+max_draw = 0.5

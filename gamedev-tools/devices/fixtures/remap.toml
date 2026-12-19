@@ -1,0 +1,76 @@
+# Action map shared by all controller families. Canonical inputs are positions.
+allow_shared = [["interact", "confirm"]]
+
+[[action]]
+name = "move"
+pad = "stick_l"
+keyboard = "WASD"
+
+[[action]]
+name = "look"
+pad = "stick_r"
+keyboard = "MouseMove"
+
+[[action]]
+name = "jump"
+pad = "face_south"
+keyboard = "Space"
+
+[[action]]
+name = "interact"
+pad = "face_west"
+keyboard = "E"
+
+[[action]]
+name = "attack"
+pad = "trigger_r"
+keyboard = "MouseLeft"
+
+[[action]]
+name = "aim"
+pad = "trigger_l"
+keyboard = "MouseRight"
+hold = true
+toggle_alt = true
+
+[[action]]
+name = "sprint"
+pad = "stick_l_click"
+keyboard = "LeftShift"
+hold = true
+toggle_alt = true
+
+[[action]]
+name = "pause"
+context = "global"
+pad = "start"
+keyboard = "Escape"
+
+[[action]]
+name = "confirm"
+context = "menu"
+pad = "face_south"
+keyboard = "Enter"
+
+[[action]]
+name = "back"
+context = "menu"
+pad = "face_east"
+keyboard = "Backspace"
+
+[[action]]
+name = "map"
+required = false
+pad = "touchpad"
+keyboard = "M"
+overrides = { xbox = "select", switch = "select" }
+
+[[preset]]
+name = "left-hand"
+hand = "left"
+bindings = { look = "dpad_left", jump = "shoulder_l", interact = "dpad_down", attack = "trigger_l", aim = "dpad_up", sprint = "dpad_right", pause = "select" }
+
+[[preset]]
+name = "right-hand"
+hand = "right"
+bindings = { move = "stick_r", look = "face_north", sprint = "shoulder_r", pause = "stick_r_click", aim = "face_east" }

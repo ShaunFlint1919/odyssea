@@ -1,0 +1,92 @@
+# Hardening policy for game server configs (sec-config-harden).
+environment_key = "environment"
+fail_on = "high"
+builtin = true
+
+[[rule]]
+id = "no-debug-in-prod"
+path = "**.debug"
+check = "eq"
+value = false
+severity = "high"
+message = "debug mode must be off in production"
+environment = "production"
+
+[[rule]]
+id = "no-cheat-commands"
+path = "gameplay.allow_cheat_commands"
+check = "eq"
+value = false
+severity = "critical"
+message = "console cheat commands enabled"
+environment = "production"
+
+[[rule]]
+id = "tls-required"
+path = "net.tls.enabled"
+check = "required"
+severity = "high"
+message = "TLS settings missing"
+
+[[rule]]
+id = "tls-min-version"
+path = "net.tls.min_version"
+check = "one_of"
+values = ["1.2", "1.3"]
+severity = "high"
+message = "TLS minimum version must be 1.2 or 1.3"
+
+[[rule]]
+id = "session-lifetime"
+path = "session.lifetime_hours"
+check = "max"
+value = 24
+severity = "medium"
+message = "sessions longer than 24h widen the token-theft window"
+
+[[rule]]
+id = "idle-timeout"
+path = "session.idle_timeout_minutes"
+check = "max"
+value = 60
+severity = "low"
+message = "idle timeout above 60 minutes"
+
+[[rule]]
+id = "log-level"
+path = "logging.level"
+check = "one_of"
+values = ["info", "warn", "error"]
+severity = "medium"
+message = "verbose logging can leak tokens and PII"
+environment = "production"
+
+[[rule]]
+id = "no-legacy-endpoints"
+path = "endpoints.legacy_*"
+check = "forbidden"
+severity = "medium"
+message = "legacy endpoint still configured"
+
+[[rule]]
+id = "rate-limit-present"
+path = "net.rate_limit.requests_per_second"
+check = "required"
+severity = "medium"
+message = "no request rate limit configured"
+
+[[rule]]
+id = "max-packet"
+path = "net.max_packet_bytes"
+check = "max"
+value = 65536
+severity = "medium"
+message = "oversized packets allow memory-amplification abuse"
+
+[[rule]]
+id = "trusted-client-time"
+path = "gameplay.trust_client_timestamps"
+check = "eq"
+value = false
+severity = "high"
+message = "server must not trust client timestamps (speed hacks)"

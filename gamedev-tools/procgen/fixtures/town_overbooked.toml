@@ -1,0 +1,15 @@
+traits = ["sociability"]
+min_sleep = 7
+[[location]]
+id = "hut"
+kind = "home"
+capacity = 10
+[[location]]
+id = "mine"
+open = [8, 16]
+capacity = 2
+[[role]]
+name = "miner"
+workplace = "mine"
+hours = [6, 18]
+count = 4

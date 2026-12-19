@@ -1,0 +1,7 @@
+{
+  "templates": [
+    {"id": "bad", "text": "{giver} wants {thing.colour}",
+     "slots": [{"name": "giver", "kind": "npc", "where": ["alive", "ne:later", "sparkly"]}],
+     "objective": {"type": "fetch", "target": "thing"}}
+  ]
+}

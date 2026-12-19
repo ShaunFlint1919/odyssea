@@ -1,0 +1,15 @@
+# Hand-authored board that already contains a match in its first row. Should fail.
+name = "Hand-made 1"
+width = 5
+height = 5
+colors = 4
+moves = 10
+target_score = 100
+min_pass_rate = 0.0
+board = [
+  "AAABC",
+  "BCDAB",
+  "CDABC",
+  "DABCD",
+  "ABCDA",
+]

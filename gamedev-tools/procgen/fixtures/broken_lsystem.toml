@@ -1,0 +1,5 @@
+axiom = "F]"
+angle = 30.0
+[rules]
+F = "F[+F"
+XY = "F"

@@ -1,0 +1,71 @@
+# "Brackwater Locks" with an overtuned final boss: no affordable build can stop it. Should fail.
+name = "Brackwater Locks"
+start_gold = 320
+lives = 20
+allowed_leaks = 0
+path = [[0, 2], [12, 2], [12, 8], [2, 8], [2, 14], [16, 14]]
+slots = [[6, 4], [10, 5], [14, 5], [7, 6], [4, 10], [0, 11], [5, 12], [9, 12], [13, 16], [4, 5]]
+
+[[towers]]
+name = "Needle Spire"
+cost = 60
+dps = 8
+range = 3.0
+
+[[towers]]
+name = "Ember Mortar"
+cost = 140
+dps = 22
+range = 2.5
+
+[[towers]]
+name = "Lockkeeper Coil"
+cost = 220
+dps = 30
+range = 3.5
+
+[[waves]]
+count = 8
+hp = 35
+speed = 1.5
+spacing = 1.0
+reward = 15
+
+[[waves]]
+count = 10
+hp = 70
+speed = 1.5
+spacing = 1.0
+reward = 15
+bonus = 50
+
+[[waves]]
+count = 12
+hp = 110
+speed = 1.6
+spacing = 0.9
+reward = 12
+bonus = 50
+
+[[waves]]
+count = 6
+hp = 300
+speed = 1.0
+spacing = 2.0
+reward = 30
+bonus = 80
+
+[[waves]]
+count = 16
+hp = 120
+speed = 2.0
+spacing = 0.7
+reward = 12
+bonus = 80
+
+[[waves]]
+count = 1
+hp = 4000
+speed = 0.8
+spacing = 0.0
+reward = 300

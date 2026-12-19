@@ -1,0 +1,8 @@
+{"npcs": [
+  {"id": "npc1", "name": "Dorva", "role": "smith", "home": "rowhouse", "traits": {},
+   "schedule": ["rowhouse","rowhouse","rowhouse","forge","rowhouse","rowhouse","rowhouse","forge","forge","forge","forge","forge","forge","forge","forge","forge","tavern","tavern","tavern","tavern","tavern","tavern","rowhouse","rowhouse"]},
+  {"id": "npc2", "name": "Kell", "role": "bard", "home": "lofts", "traits": {},
+   "schedule": ["lofts","lofts","lofts"]},
+  {"id": "npc3", "name": "Tamsa", "role": "trader", "home": "lofts", "traits": {},
+   "schedule": ["lofts","lofts","lofts","lofts","lofts","lofts","lofts","lofts","rowhouse","market","market","market","market","market","market","market","market","casino","lofts","lofts","lofts","lofts","lofts","lofts"]}
+]}

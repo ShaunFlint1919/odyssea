@@ -1,0 +1,35 @@
+# FAILING fixture: HUD pinned to raw screen edges in landscape, overlapping buttons.
+name = "hud-edge-pinned"
+orientation = "landscape"
+min_touch = 44
+
+[[element]]
+name = "menu"
+anchor = "top-left"
+offset = [6, 6]
+size = [40, 40]
+interactive = true
+respect_safe_area = false
+
+[[element]]
+name = "minimap"
+anchor = "left"
+offset = [0, 0]
+size = [120, 120]
+respect_safe_area = false
+
+[[element]]
+name = "fire"
+anchor = "bottom-right"
+offset = [10, 10]
+size = [88, 88]
+interactive = true
+respect_safe_area = false
+
+[[element]]
+name = "reload"
+anchor = "bottom-right"
+offset = [60, 20]
+size = [60, 60]
+interactive = true
+respect_safe_area = false

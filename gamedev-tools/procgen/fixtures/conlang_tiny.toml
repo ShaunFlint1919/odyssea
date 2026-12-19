@@ -1,0 +1,5 @@
+# too small to name 48 concepts without homophones -> exit 1
+consonants = ["t"]
+vowels = ["a", "o"]
+patterns = [["CV", 1.0]]
+max_syllables = 1

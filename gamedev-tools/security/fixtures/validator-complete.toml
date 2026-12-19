@@ -1,0 +1,46 @@
+# Server-side checks: complete coverage of messages-schema.toml.
+[[check]]
+message = "Move"
+field = "dx"
+min = -1.0
+max = 1.0
+reject_non_finite = true
+[[check]]
+message = "Move"
+field = "dy"
+min = -1.0
+max = 1.0
+reject_non_finite = true
+[[check]]
+message = "Fire"
+field = "weapon"
+values = ["rifle", "pistol", "knife"]
+[[check]]
+message = "Fire"
+field = "yaw"
+min = -180.0
+max = 180.0
+reject_non_finite = true
+[[check]]
+message = "Chat"
+field = "channel"
+values = ["all", "team", "whisper"]
+[[check]]
+message = "Chat"
+field = "text"
+max_len = 200
+reject_control = true
+[[check]]
+message = "Buy"
+field = "item_id"
+min = 1
+max = 5000
+[[check]]
+message = "Buy"
+field = "quantity"
+min = 1
+max = 99
+[[check]]
+message = "Inventory"
+field = "slots"
+max_len = 40

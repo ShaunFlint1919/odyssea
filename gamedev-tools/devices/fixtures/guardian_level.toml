@@ -1,0 +1,29 @@
+# Room-scale puzzle room. Origin = player start; coordinates in metres (x, z).
+[level]
+name = "puzzle-room"
+bounds = [[-0.9, -0.7], [0.9, -0.7], [0.9, 0.7], [-0.9, 0.7]]
+wall_margin = 0.25
+
+[[level.interactable]]
+name = "lever"
+pos = [0.5, 0.3]
+height = 1.1
+
+[[level.interactable]]
+name = "keypad"
+pos = [-0.4, 0.4]
+height = 1.4
+
+[[play_area]]
+name = "roomscale-2x1.5"
+size = [2.0, 1.5]
+
+[[play_area]]
+name = "l-shaped-living-room"
+polygon = [[0, 0], [3.0, 0], [3.0, 1.0], [1.6, 1.0], [1.6, 3.0], [0, 3.0]]
+
+[[play_area]]
+name = "seated"
+size = [1.0, 1.0]
+seated = true
+required = false

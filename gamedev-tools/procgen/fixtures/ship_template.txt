@@ -1,0 +1,10 @@
+; custom half-template: . empty  # solid  ? body/empty  * body/solid  o body
+.....
+....?
+...?#
+...?o
+..??o
+.??*o
+???*o
+.?.*o
+...??

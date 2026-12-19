@@ -1,0 +1,33 @@
+{
+  "format": "gdt-integrity-1",
+  "root": "db8b18d263ef31a6bad63b40724c83ea4c0cba8a6f28cc058494a1b8b34b7b01",
+  "files": [
+    {
+      "path": "levels/caves.cfg",
+      "size": 22,
+      "sha256": "315140da779e54e9fa174fb937f4cad102988ebecb3b7beccb56c037a63c4427"
+    },
+    {
+      "path": "levels/forest.cfg",
+      "size": 25,
+      "sha256": "a92a7c90e0ef2ebd6df457788b743054a08320f2d7f7449d2ed83f70afb69aef"
+    },
+    {
+      "path": "scripts/combat.lua",
+      "size": 30,
+      "sha256": "7d921b7a0a6b3559cd3775d4914b26623065d9809b8d885839bcf28f0dd74f8d"
+    },
+    {
+      "path": "textures/atlas.bin",
+      "size": 4096,
+      "sha256": "49f6cae3f0c85df26bb36f43311a05914726cc7cc1f057922652dbd2cae0cbbd"
+    },
+    {
+      "path": "weapons.csv",
+      "size": 33,
+      "sha256": "8fe199d089011fa869b314fac4d25604c4d476e742d884791402cc8000705584"
+    }
+  ],
+  "key_id": "b9d8a13bac0e7873",
+  "mac": "54244836cdeca64a4a339f51f32321ad82de14ec0bf2b2e86fd76564afc5ae8c"
+}

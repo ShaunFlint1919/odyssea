@@ -1,0 +1,6 @@
+max_speed = 7.0
+max_accel = 40.0
+teleport_dist = 5.0
+max_air_ms = 1500.0
+tolerance = 1.1
+flag_score = 3.0

@@ -1,0 +1,20 @@
+[[rarity]]
+name = "legendary"
+weight = 1
+prefixes = 3
+
+[[base]]
+name = "Stick"
+slot = "weapon"
+stats = { damage = 1 }
+
+[[affix]]
+name = "Pointy"
+kind = "prefix"
+group = "dmg"
+stats = { damage = [5, 2] }
+[[affix]]
+name = "Pointy"
+kind = "infix"
+group = "dmg2"
+stats = { damage = [1, 2] }

@@ -1,0 +1,18 @@
+# "Pebble Drop": stones fall to the bottom of a 4x4 rack, three in a row wins.
+# Too small: the first player wins almost every game. Should fail.
+name = "Pebble Drop"
+width = 4
+height = 4
+
+[rules]
+kind = "place"
+gravity = true
+win_line = 3
+max_plies = 16
+
+[selfplay]
+games = 200
+depth = 10
+random_opening = 0
+max_advantage = 0.3
+max_draw = 0.5

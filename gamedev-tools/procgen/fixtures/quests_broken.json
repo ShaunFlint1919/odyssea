@@ -1,0 +1,7 @@
+[
+  {"id": "q1", "giver": "teodric", "objective": {"type": "fetch", "target": "flute", "to": "teodric"}},
+  {"id": "q2", "giver": "issa", "objective": {"type": "fetch", "target": "dragon_egg", "to": "issa"}},
+  {"id": "q3", "giver": "brannoc", "objective": {"type": "rescue", "target": "brannoc"}},
+  {"id": "q4", "giver": "ulfa", "objective": {"type": "kill", "target": "orsk"}},
+  {"id": "q4", "giver": "wyrm", "objective": {"type": "deliver", "target": "hounds", "to": "hounds"}}
+]

@@ -1,0 +1,17 @@
+# FAILING fixture: 30 Hz sim, triple buffering and a TV with heavy processing.
+[[model]]
+name = "tv-30-triple-buffer"
+poll_hz = 125
+transport_ms = 4.0
+transport_jitter_ms = 4.0
+os_ms = 1.0
+tick_hz = 30
+sim_ms = 10.0
+render_cpu_ms = 12.0
+gpu_ms = 28.0
+queued_frames = 2
+refresh_hz = 60
+vsync = true
+display_ms = 45.0
+pixel_response_ms = 8.0
+budget_ms = 120.0

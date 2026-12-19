@@ -1,0 +1,89 @@
+# FAILING fixture: a machine-gun buzz that breaks gap, rate, frequency,
+# duty-cycle and clipping limits on every platform.
+name = "overload"
+sample_rate = 2000
+
+[[event]]
+kind = "continuous"
+start_ms = 0
+duration_ms = 1800
+amplitude = [[0, 1.0], [1800, 1.0]]
+frequency = [[0, 400], [1800, 30]]
+
+[[event]]
+kind = "transient"
+start_ms = 100
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 115
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 130
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 145
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 160
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 175
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 190
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 205
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 220
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 235
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 250
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 265
+intensity = 1.0
+sharpness = 1.0
+
+[[event]]
+kind = "transient"
+start_ms = 280
+intensity = 1.0
+sharpness = 1.0

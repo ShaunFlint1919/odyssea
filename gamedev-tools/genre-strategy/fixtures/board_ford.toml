@@ -1,0 +1,43 @@
+# "Ford Crossing": two rows of waders each; step forward or sideways onto empty
+# water, capture diagonally forward. First wader to reach the far bank wins.
+name = "Ford Crossing"
+width = 6
+height = 6
+
+[rules]
+kind = "move"
+reach_goal = true
+setup_rows = 2
+max_plies = 120
+
+[[moves]]
+dx = 0
+dy = 1
+mode = "move"
+
+[[moves]]
+dx = 1
+dy = 0
+mode = "move"
+
+[[moves]]
+dx = -1
+dy = 0
+mode = "move"
+
+[[moves]]
+dx = 1
+dy = 1
+mode = "capture"
+
+[[moves]]
+dx = -1
+dy = 1
+mode = "capture"
+
+[selfplay]
+games = 200
+depth = 3
+random_opening = 2
+max_advantage = 0.3
+max_draw = 0.5

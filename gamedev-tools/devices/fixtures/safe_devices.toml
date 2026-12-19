@@ -1,0 +1,28 @@
+# Device profiles in portrait points (illustrative, not vendor-exact).
+[[device]]
+name = "phone-notch"
+width = 390
+height = 844
+corner_radius = 47
+safe = { top = 47, bottom = 34 }
+cutouts = [{ x = 115, y = 0, w = 160, h = 33 }]
+
+[[device]]
+name = "phone-punch-hole"
+width = 412
+height = 915
+corner_radius = 30
+safe = { top = 32, bottom = 16 }
+cutouts = [{ x = 192, y = 8, w = 28, h = 24 }]
+
+[[device]]
+name = "phone-classic-16x9"
+width = 375
+height = 667
+
+[[device]]
+name = "tablet-4x3"
+width = 820
+height = 1180
+corner_radius = 18
+safe = { top = 24, bottom = 20 }

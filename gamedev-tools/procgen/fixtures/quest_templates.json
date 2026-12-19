@@ -1,0 +1,33 @@
+{
+  "templates": [
+    {"id": "fetch", "weight": 3,
+     "text": "{giver} in {giver.location} needs the {item} recovered from {item.location}.",
+     "slots": [
+       {"name": "giver", "kind": "npc", "where": ["alive", "not_tag:captive"]},
+       {"name": "item", "kind": "item", "where": ["not_same_loc:giver", "min_danger:1"]}
+     ],
+     "objective": {"type": "fetch", "target": "item", "to": "giver"}},
+    {"id": "hunt", "weight": 2,
+     "text": "{giver} offers a bounty: slay the {beast} that haunts {beast.location}.",
+     "slots": [
+       {"name": "giver", "kind": "npc", "where": ["alive", "not_tag:captive"]},
+       {"name": "beast", "kind": "monster", "where": ["alive", "faction_ne:giver", "min_danger:2"]}
+     ],
+     "objective": {"type": "kill", "target": "beast"}},
+    {"id": "rescue", "weight": 1,
+     "text": "{giver} begs you to free {captive} from {captive.location}.",
+     "slots": [
+       {"name": "giver", "kind": "npc", "where": ["alive", "not_tag:captive"]},
+       {"name": "captive", "kind": "npc", "where": ["alive", "tag:captive", "ne:giver", "not_same_loc:giver"]}
+     ],
+     "objective": {"type": "rescue", "target": "captive", "to": "giver"}},
+    {"id": "courier", "weight": 2,
+     "text": "{giver} asks you to carry the {item} to {recipient} in {recipient.location}.",
+     "slots": [
+       {"name": "giver", "kind": "npc", "where": ["alive", "not_tag:captive"]},
+       {"name": "item", "kind": "item", "where": ["same_loc:giver"]},
+       {"name": "recipient", "kind": "npc", "where": ["alive", "ne:giver", "not_same_loc:giver", "max_danger:2"]}
+     ],
+     "objective": {"type": "deliver", "target": "item", "to": "recipient"}}
+  ]
+}

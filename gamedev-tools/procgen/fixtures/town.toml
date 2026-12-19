@@ -1,0 +1,77 @@
+traits = ["sociability", "piety", "greed", "curiosity", "night_owl", "diligence"]
+min_sleep = 7
+
+[[location]]
+id = "rowhouse"
+kind = "home"
+capacity = 4
+[[location]]
+id = "millcottage"
+kind = "home"
+capacity = 3
+[[location]]
+id = "lofts"
+kind = "home"
+capacity = 4
+
+[[location]]
+id = "forge"
+kind = "work"
+open = [6, 19]
+capacity = 3
+affinity = { diligence = 0.4 }
+[[location]]
+id = "market"
+kind = "square"
+open = [7, 18]
+capacity = 12
+affinity = { greed = 0.9, curiosity = 0.4 }
+[[location]]
+id = "shrine"
+kind = "temple"
+open = [5, 21]
+capacity = 8
+affinity = { piety = 1.1 }
+[[location]]
+id = "tavern"
+kind = "tavern"
+open = [12, 2]
+capacity = 6
+affinity = { sociability = 1.0, night_owl = 0.3 }
+[[location]]
+id = "library"
+kind = "study"
+open = [9, 17]
+capacity = 3
+affinity = { curiosity = 1.0 }
+
+[[role]]
+name = "smith"
+workplace = "forge"
+hours = [8, 16]
+count = 2
+bias = { diligence = 0.3 }
+[[role]]
+name = "trader"
+workplace = "market"
+hours = [8, 17]
+count = 3
+bias = { greed = 0.25, sociability = 0.15 }
+[[role]]
+name = "keeper"
+workplace = "tavern"
+hours = [16, 1]
+count = 1
+bias = { sociability = 0.3, night_owl = 0.4 }
+[[role]]
+name = "acolyte"
+workplace = "shrine"
+hours = [6, 12]
+count = 2
+bias = { piety = 0.35 }
+[[role]]
+name = "scribe"
+workplace = "library"
+hours = [9, 15]
+count = 1
+bias = { curiosity = 0.3 }

@@ -1,0 +1,45 @@
+# Landscape HUD anchored to the safe area.
+name = "hud-landscape"
+orientation = "landscape"
+min_touch = 44
+
+[[element]]
+name = "pause"
+anchor = "top-right"
+offset = [12, 12]
+size = [44, 44]
+interactive = true
+
+[[element]]
+name = "health"
+anchor = "top-left"
+offset = [12, 12]
+size = [180, 28]
+
+[[element]]
+name = "joystick"
+anchor = "bottom-left"
+offset = [24, 16]
+size = [140, 140]
+interactive = true
+
+[[element]]
+name = "fire"
+anchor = "bottom-right"
+offset = [24, 24]
+size = [88, 88]
+interactive = true
+
+[[element]]
+name = "jump"
+anchor = "bottom-right"
+offset = [124, 24]
+size = [64, 64]
+interactive = true
+
+[[element]]
+name = "vignette"
+anchor = "center"
+size = [200, 40]
+critical = false
+respect_safe_area = false

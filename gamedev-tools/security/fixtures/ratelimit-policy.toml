@@ -1,0 +1,27 @@
+block_ratio = 0.2
+min_rejects = 5
+
+[default]
+algo = "fixed_window"
+window_ms = 1000
+max = 20
+
+[endpoints.chat]
+algo = "sliding_window"
+window_ms = 10000
+max = 8
+
+[endpoints.login]
+algo = "sliding_window"
+window_ms = 60000
+max = 5
+
+[endpoints.move]
+algo = "token_bucket"
+capacity = 30.0
+refill_per_s = 15.0
+
+[endpoints.shop]
+algo = "token_bucket"
+capacity = 5.0
+refill_per_s = 1.0

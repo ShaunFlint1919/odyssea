@@ -1,0 +1,32 @@
+environment = "production"
+
+[server]
+name = "eu-west-1"
+debug = true
+bind = "0.0.0.0:7777"
+
+[admin]
+bind = "0.0.0.0:9000"
+password = "changeme"
+
+[net]
+max_packet_bytes = 1048576
+[net.tls]
+enabled = false
+min_version = "1.0"
+
+[session]
+lifetime_hours = 720
+idle_timeout_minutes = 240
+token_secret = "hunter2"
+
+[gameplay]
+allow_cheat_commands = true
+trust_client_timestamps = true
+
+[endpoints]
+legacy_login = "/v0/login"
+
+[logging]
+level = "trace"
+sink = "http://logs.example.net/ingest"
